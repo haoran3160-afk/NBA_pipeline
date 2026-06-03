@@ -1,0 +1,11 @@
+player,avg_points,team,pos,age,avg_rebounds,avg_assists,avg_fg_pct,avg_3p_pct
+Joel Embiid,33.0758,PHI,C,29,10.1515,4.1515,0.548,0.33
+Luka Doncic,32.3939,DAL,PG,24,8.6212,8.0152,0.496,0.342
+Damian Lillard,32.1724,POR,PG,32,4.7759,7.3276,0.463,0.371
+Shai Gilgeous-Alexander,31.3971,OKC,PG,24,4.8382,5.4559,0.51,0.345
+Giannis Antetokounmpo,31.0952,MIL,PF,28,11.7778,5.6984,0.553,0.275
+Jayson Tatum,30.0676,BOS,SF,25,8.7703,4.6216,0.466,0.35
+Stephen Curry,29.4286,GSW,PG,35,6.0893,6.2857,0.493,0.427
+Kevin Durant,29.0638,PHX,PF,34,6.6596,5.0,0.56,0.404
+LeBron James,28.9091,LAL,SF,38,8.3091,6.8182,0.5,0.321
+Donovan Mitchell,28.2647,CLE,SG,26,4.25,4.4265,0.484,0.386

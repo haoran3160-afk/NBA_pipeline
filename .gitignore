@@ -1,0 +1,52 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local build and temporary folders
+tmp/
+stock_project_latex/
+交付包/
+
+# Local duplicated notebook artifact
+code_NBAproject_executed.ipynb
+
+# Local course notes that are not part of the public project
+nba_project_optimization_*.md
+stock_project_*.md
+outputs/reports/optimization_*.md
+outputs/reports/nba_project_walkthrough.md
+outputs/reports/cross_season_prediction_work_statement.md
+
+# Internal generation scripts not needed for the public reproducible pipeline
+scripts/*
+!scripts/
+!scripts/build_nba_notebook.py
+
+# Generated preview folders and earlier local deliverables
+outputs/final/*
+!outputs/final/
+!outputs/final/report/
+outputs/final/report/*
+!outputs/final/report/GROUP_24_NBAproject.pdf
+
+# Older generated presentation/output folders kept locally only
+outputs/presentation/
+outputs/figures_nature/
+outputs/figures_paper/
+outputs/figures/original_reference_contact_sheet.png
+
+# Local LaTeX/PDF auxiliary files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fls
+*.fdb_latexmk
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc

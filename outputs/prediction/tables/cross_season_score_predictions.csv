@@ -1,0 +1,991 @@
+player,team,pos,position_group,model,actual_best_player_score,predicted_best_player_score,error,abs_error,actual_rank,predicted_rank
+A.J. Green,Mil,G,Guard,Ridge Regression,0.250388,0.243399,-0.006989,0.006989,281,278
+A.J. Lawson,Tor,G,Guard,Ridge Regression,0.185749,0.176533,-0.009216,0.009216,392,399
+AJ Johnson,Was,G,Guard,Ridge Regression,0.117836,0.112087,-0.005749,0.005749,487,486
+Aaron Gordon,Den,F,Forward,Ridge Regression,0.375427,0.368194,-0.007233,0.007233,93,92
+Aaron Holiday,Hou,G,Guard,Ridge Regression,0.180671,0.172093,-0.008578,0.008578,405,407
+Aaron Nesmith,Ind,G-F,Forward,Ridge Regression,0.30525,0.299909,-0.005342,0.005342,185,182
+Aaron Wiggins,Okc,G,Guard,Ridge Regression,0.260229,0.252651,-0.007578,0.007578,261,263
+Ace Bailey,Uta,F,Forward,Ridge Regression,0.31907,0.312719,-0.006351,0.006351,159,157
+Adem Bona,Phi,F,Forward,Ridge Regression,0.226536,0.220963,-0.005573,0.005573,326,323
+Adou Thiero,Lal,G,Guard,Ridge Regression,0.129432,0.121171,-0.008261,0.008261,475,475
+Ajay Mitchell,Okc,G,Guard,Ridge Regression,0.340917,0.331725,-0.009192,0.009192,133,136
+Al Horford,Gol,C-F,Center,Ridge Regression,0.303938,0.298421,-0.005517,0.005517,190,187
+Alex Caruso,Okc,G,Guard,Ridge Regression,0.241344,0.231947,-0.009397,0.009397,297,303
+Alexandre Sarr,Was,C,Center,Ridge Regression,0.438146,0.433884,-0.004262,0.004262,46,44
+Alijah Martin,Tor,G,Guard,Ridge Regression,0.121418,0.114864,-0.006554,0.006554,484,483
+Alperen Sengun,Hou,C,Center,Ridge Regression,0.492841,0.487522,-0.005319,0.005319,18,18
+Amari Williams,Bos,F-C,Center,Ridge Regression,0.123547,0.117991,-0.005556,0.005556,481,478
+Amen Thompson,Hou,G-F,Forward,Ridge Regression,0.452151,0.444778,-0.007373,0.007373,38,38
+Amir Coffey,Mil,G-F,Forward,Ridge Regression,0.127719,0.119613,-0.008106,0.008106,476,476
+Andre Drummond,Phi,C,Center,Ridge Regression,0.285659,0.281423,-0.004236,0.004236,216,214
+Andre Jackson Jr.,Mil,G,Guard,Ridge Regression,0.125466,0.119047,-0.006419,0.006419,477,477
+Andrew Nembhard,Ind,G-F,Forward,Ridge Regression,0.378341,0.370979,-0.007362,0.007362,90,90
+Andrew Wiggins,Mia,F,Forward,Ridge Regression,0.378858,0.371401,-0.007457,0.007457,87,87
+Anfernee Simons,Bos,G,Guard,Ridge Regression,0.305147,0.29693,-0.008217,0.008217,186,189
+Anthony Black,Orl,G,Guard,Ridge Regression,0.358377,0.350681,-0.007696,0.007696,115,115
+Anthony Davis,Dal,F-C,Center,Ridge Regression,0.51608,0.511597,-0.004483,0.004483,13,11
+Anthony Edwards,Min,G,Guard,Ridge Regression,0.52024,0.510513,-0.009727,0.009727,11,13
+Anthony Gill,Was,F,Forward,Ridge Regression,0.227774,0.219174,-0.0086,0.0086,321,327
+Antonio Reeves,Cha,G,Guard,Ridge Regression,0.152206,0.142217,-0.00999,0.00999,453,454
+Ariel Hukporti,Nyk,C,Center,Ridge Regression,0.154931,0.148648,-0.006284,0.006284,451,450
+Asa Newell,Atl,F,Forward,Ridge Regression,0.206214,0.197322,-0.008892,0.008892,363,367
+Ausar Thompson,Det,G-F,Forward,Ridge Regression,0.359874,0.350025,-0.009849,0.009849,112,117
+Austin Reaves,Lal,G,Guard,Ridge Regression,0.448423,0.440914,-0.007509,0.007509,41,41
+Ayo Dosunmu,Chi,G,Guard,Ridge Regression,0.346672,0.338068,-0.008603,0.008603,128,128
+Bam Adebayo,Mia,C-F,Center,Ridge Regression,0.484399,0.476952,-0.007448,0.007448,20,20
+Baylor Scheierman,Bos,G,Guard,Ridge Regression,0.212615,0.204791,-0.007825,0.007825,350,352
+Ben Saraf,Bro,G,Guard,Ridge Regression,0.202752,0.198184,-0.004568,0.004568,370,365
+Ben Sheppard,Ind,G,Guard,Ridge Regression,0.22654,0.219043,-0.007497,0.007497,325,329
+Bennedict Mathurin,Ind,G-F,Forward,Ridge Regression,0.334412,0.330076,-0.004336,0.004336,142,138
+Bez Mbeng,Uta,G,Guard,Ridge Regression,0.314055,0.304103,-0.009952,0.009952,165,175
+Bilal Coulibaly,Was,G,Guard,Ridge Regression,0.334177,0.32689,-0.007288,0.007288,143,144
+Bismack Biyombo,San,C,Center,Ridge Regression,0.106845,0.098255,-0.00859,0.00859,490,491
+Blake Hinson,Uta,F,Forward,Ridge Regression,0.289769,0.27992,-0.00985,0.00985,210,216
+Blake Wesley,Por,G,Guard,Ridge Regression,0.181141,0.174132,-0.007009,0.007009,404,403
+Bobby Portis,Mil,F,Forward,Ridge Regression,0.342852,0.335187,-0.007665,0.007665,130,131
+Bobi Klintman,Det,F,Forward,Ridge Regression,0.114728,0.10856,-0.006168,0.006168,488,489
+Bogdan Bogdanovic,Lac,G,Guard,Ridge Regression,0.207145,0.201968,-0.005177,0.005177,360,356
+Bones Hyland,Min,G,Guard,Ridge Regression,0.251299,0.242685,-0.008614,0.008614,278,281
+Branden Carlson,Okc,C,Center,Ridge Regression,0.229921,0.222524,-0.007396,0.007396,319,321
+Brandin Podziemski,Gol,G,Guard,Ridge Regression,0.349752,0.341599,-0.008154,0.008154,125,126
+Brandon Ingram,Tor,F,Forward,Ridge Regression,0.423031,0.417182,-0.005848,0.005848,50,50
+Brandon Miller,Cha,F,Forward,Ridge Regression,0.406043,0.399402,-0.00664,0.00664,67,66
+Brandon Williams,Dal,G,Guard,Ridge Regression,0.313516,0.306163,-0.007352,0.007352,167,168
+Brice Sensabaugh,Uta,F,Forward,Ridge Regression,0.309811,0.302085,-0.007726,0.007726,178,178
+Bronny James,Lal,G,Guard,Ridge Regression,0.142897,0.134207,-0.00869,0.00869,463,464
+Brook Lopez,Lac,C,Center,Ridge Regression,0.274251,0.268287,-0.005964,0.005964,237,235
+Brooks Barnhizer,Okc,G,Guard,Ridge Regression,0.12016,0.113505,-0.006655,0.006655,485,485
+Bruce Brown,Den,G-F,Forward,Ridge Regression,0.251697,0.244081,-0.007616,0.007616,275,276
+Bryce McGowens,Nor,G,Guard,Ridge Regression,0.236407,0.228058,-0.008349,0.008349,308,312
+Bub Carrington,Was,G,Guard,Ridge Regression,0.268313,0.26363,-0.004683,0.004683,251,247
+Buddy Hield,Gol,G,Guard,Ridge Regression,0.237968,0.229683,-0.008285,0.008285,304,306
+CJ McCollum,Atl,G,Guard,Ridge Regression,0.392824,0.384867,-0.007956,0.007956,77,77
+Cade Cunningham,Det,G,Guard,Ridge Regression,0.528371,0.520041,-0.00833,0.00833,8,9
+Caleb Love,Por,G,Guard,Ridge Regression,0.250787,0.244109,-0.006677,0.006677,280,275
+Caleb Martin,Dal,F,Forward,Ridge Regression,0.182929,0.175501,-0.007428,0.007428,402,401
+Cam Christie,Lac,G,Guard,Ridge Regression,0.132523,0.125474,-0.007049,0.007049,472,472
+Cam Spencer,Mem,G,Guard,Ridge Regression,0.319361,0.311102,-0.008259,0.008259,158,160
+Cam Thomas,Bro,G,Guard,Ridge Regression,0.279458,0.275131,-0.004328,0.004328,228,224
+Cam Whitmore,Was,F,Forward,Ridge Regression,0.250379,0.242779,-0.007601,0.007601,282,280
+Cameron Johnson,Den,F,Forward,Ridge Regression,0.308408,0.301291,-0.007117,0.007117,180,181
+Cameron Payne,Phi,G,Guard,Ridge Regression,0.260092,0.251066,-0.009026,0.009026,262,267
+Caris LeVert,Det,G,Guard,Ridge Regression,0.240702,0.23401,-0.006692,0.006692,300,297
+Carter Bryant,San,F,Forward,Ridge Regression,0.172781,0.166091,-0.006691,0.006691,422,422
+Cason Wallace,Okc,G,Guard,Ridge Regression,0.302807,0.291294,-0.011513,0.011513,193,199
+Cedric Coward,Mem,G,Guard,Ridge Regression,0.334092,0.328513,-0.005579,0.005579,144,140
+Chaney Johnson,Bro,G-F,Forward,Ridge Regression,0.280359,0.273112,-0.007247,0.007247,226,226
+Chaz Lanier,Det,G,Guard,Ridge Regression,0.118628,0.110968,-0.00766,0.00766,486,487
+Chet Holmgren,Okc,C-F,Center,Ridge Regression,0.450094,0.445542,-0.004552,0.004552,39,37
+Chris Paul,Lac,G,Guard,Ridge Regression,0.159331,0.15349,-0.005841,0.005841,444,445
+Chris Youngblood,Okc,G,Guard,Ridge Regression,0.124975,0.117271,-0.007703,0.007703,479,482
+Christian Braun,Den,G,Guard,Ridge Regression,0.312171,0.305957,-0.006214,0.006214,174,169
+Christian Koloko,Atl,C,Center,Ridge Regression,0.161989,0.157117,-0.004871,0.004871,440,437
+Clint Capela,Hou,C,Center,Ridge Regression,0.216975,0.21057,-0.006406,0.006406,343,341
+Coby White,Chi,G,Guard,Ridge Regression,0.351236,0.346123,-0.005112,0.005112,123,120
+Cody Williams,Uta,F,Forward,Ridge Regression,0.246954,0.240437,-0.006517,0.006517,291,289
+Cole Anthony,Mil,G,Guard,Ridge Regression,0.218674,0.213504,-0.00517,0.00517,339,337
+Collin Gillespie,Pho,G,Guard,Ridge Regression,0.341982,0.333342,-0.00864,0.00864,131,133
+Collin Murray-Boyles,Tor,F,Forward,Ridge Regression,0.30294,0.295496,-0.007443,0.007443,192,192
+Collin Sexton,Cha,G,Guard,Ridge Regression,0.31283,0.304735,-0.008095,0.008095,169,173
+Cooper Flagg,Dal,F,Forward,Ridge Regression,0.462022,0.455069,-0.006953,0.006953,32,32
+Corey Kispert,Atl,F,Forward,Ridge Regression,0.235419,0.228742,-0.006677,0.006677,312,308
+Cormac Ryan,Mil,G,Guard,Ridge Regression,0.319407,0.309902,-0.009506,0.009506,157,161
+Craig Porter,Cle,G,Guard,Ridge Regression,0.236073,0.229178,-0.006895,0.006895,309,307
+Curtis Jones,Den,G,Guard,Ridge Regression,0.152146,0.143617,-0.00853,0.00853,454,452
+D'Angelo Russell,Dal,G,Guard,Ridge Regression,0.253999,0.248671,-0.005328,0.005328,272,269
+DaRon Holmes II,Den,F,Forward,Ridge Regression,0.169106,0.160967,-0.00814,0.00814,430,429
+Daeqwon Plowden,Sac,G-F,Forward,Ridge Regression,0.262108,0.254694,-0.007414,0.007414,258,260
+Dalen Terry,Chi,F,Forward,Ridge Regression,0.178325,0.170227,-0.008098,0.008098,409,409
+Dalton Knecht,Lal,F,Forward,Ridge Regression,0.165057,0.156964,-0.008094,0.008094,435,438
+Daniel Gafford,Dal,F-C,Center,Ridge Regression,0.336297,0.330235,-0.006062,0.006062,138,137
+Daniss Jenkins,Det,G,Guard,Ridge Regression,0.262106,0.25475,-0.007357,0.007357,259,259
+Danny Wolf,Bro,F,Forward,Ridge Regression,0.268244,0.263624,-0.00462,0.00462,252,248
+Darius Garland,Cle,G,Guard,Ridge Regression,0.36539,0.358866,-0.006524,0.006524,108,109
+David Jones Garcia,San,F,Forward,Ridge Regression,0.181622,0.172315,-0.009307,0.009307,403,406
+Davion Mitchell,Mia,G,Guard,Ridge Regression,0.306902,0.299437,-0.007465,0.007465,182,183
+Day'Ron Sharpe,Bro,C,Center,Ridge Regression,0.312686,0.305131,-0.007555,0.007555,172,171
+De'Aaron Fox,San,G,Guard,Ridge Regression,0.41416,0.40526,-0.0089,0.0089,59,61
+De'Andre Hunter,Cle,F-G,Forward,Ridge Regression,0.301379,0.295525,-0.005853,0.005853,195,191
+De'Anthony Melton,Gol,G,Guard,Ridge Regression,0.313638,0.304701,-0.008937,0.008937,166,174
+DeAndre Jordan,Nor,C,Center,Ridge Regression,0.240237,0.2356,-0.004637,0.004637,302,295
+DeJon Jarreau,Mem,G,Guard,Ridge Regression,0.251421,0.248756,-0.002665,0.002665,276,268
+DeMar DeRozan,Sac,G-F,Forward,Ridge Regression,0.388369,0.37934,-0.009029,0.009029,80,81
+Dean Wade,Cle,F-C,Center,Ridge Regression,0.240976,0.233625,-0.00735,0.00735,299,300
+Deandre Ayton,Lal,C,Center,Ridge Regression,0.359788,0.353777,-0.006011,0.006011,113,113
+Dejounte Murray,Nor,G,Guard,Ridge Regression,0.401297,0.393648,-0.007649,0.007649,71,71
+Deni Avdija,Por,F,Forward,Ridge Regression,0.474347,0.469778,-0.004569,0.004569,24,24
+Dennis Schroder,Sac,G,Guard,Ridge Regression,0.311338,0.305478,-0.00586,0.00586,176,170
+Derik Queen,Nor,C,Center,Ridge Regression,0.347899,0.343449,-0.00445,0.00445,127,124
+Derrick Jones Jr.,Lac,F,Forward,Ridge Regression,0.296039,0.288758,-0.007281,0.007281,202,202
+Derrick White,Bos,G,Guard,Ridge Regression,0.416514,0.410468,-0.006046,0.006046,56,55
+Desmond Bane,Orl,G,Guard,Ridge Regression,0.408444,0.400446,-0.007998,0.007998,65,65
+Devin Booker,Pho,G,Guard,Ridge Regression,0.455699,0.448896,-0.006803,0.006803,35,34
+Devin Carter,Sac,G,Guard,Ridge Regression,0.259896,0.252933,-0.006963,0.006963,263,262
+Devin Vassell,San,G-F,Forward,Ridge Regression,0.334997,0.327033,-0.007964,0.007964,140,143
+Dillon Brooks,Pho,G-F,Forward,Ridge Regression,0.36756,0.35938,-0.00818,0.00818,103,106
+Domantas Sabonis,Sac,F-C,Center,Ridge Regression,0.417425,0.413684,-0.003741,0.003741,53,51
+Dominick Barlow,Phi,F,Forward,Ridge Regression,0.271363,0.264009,-0.007354,0.007354,248,246
+Donovan Clingan,Por,C,Center,Ridge Regression,0.427695,0.424143,-0.003553,0.003553,49,49
+Donovan Mitchell,Cle,G,Guard,Ridge Regression,0.521995,0.510599,-0.011396,0.011396,10,12
+Donte DiVincenzo,Min,G,Guard,Ridge Regression,0.336578,0.328127,-0.008452,0.008452,137,142
+Dorian Finney-Smith,Hou,F,Forward,Ridge Regression,0.146096,0.140878,-0.005219,0.005219,460,456
+Doug McDermott,Sac,F,Forward,Ridge Regression,0.176935,0.169362,-0.007573,0.007573,411,413
+Drake Powell,Bro,G-F,Forward,Ridge Regression,0.185121,0.178858,-0.006263,0.006263,396,390
+Draymond Green,Gol,F,Forward,Ridge Regression,0.28872,0.28541,-0.00331,0.00331,213,209
+Drew Eubanks,Sac,F-C,Center,Ridge Regression,0.209846,0.202768,-0.007078,0.007078,356,355
+Drew Timme,Lal,F,Forward,Ridge Regression,0.162871,0.153853,-0.009017,0.009017,439,442
+Dru Smith,Mia,G,Guard,Ridge Regression,0.243243,0.23337,-0.009873,0.009873,295,301
+Duncan Robinson,Det,F,Forward,Ridge Regression,0.295862,0.287554,-0.008308,0.008308,203,205
+Duop Reath,Por,C,Center,Ridge Regression,0.157556,0.148711,-0.008845,0.008845,448,449
+Dwight Powell,Dal,F-C,Center,Ridge Regression,0.19747,0.189873,-0.007597,0.007597,375,375
+Dylan Cardwell,Sac,C,Center,Ridge Regression,0.298941,0.294356,-0.004585,0.004585,198,194
+Dylan Harper,San,G,Guard,Ridge Regression,0.316486,0.308571,-0.007915,0.007915,163,162
+Dyson Daniels,Atl,G,Guard,Ridge Regression,0.404183,0.394709,-0.009474,0.009474,68,68
+E.J. Liddell,Bro,F,Forward,Ridge Regression,0.204846,0.198271,-0.006575,0.006575,367,364
+Egor Demin,Bro,G,Guard,Ridge Regression,0.27195,0.265666,-0.006285,0.006285,247,242
+Elijah Harkless,Uta,G,Guard,Ridge Regression,0.226812,0.219477,-0.007335,0.007335,323,325
+Ethan Thompson,Ind,G,Guard,Ridge Regression,0.211405,0.205173,-0.006232,0.006232,352,350
+Evan Mobley,Cle,C,Center,Ridge Regression,0.471889,0.467609,-0.00428,0.00428,28,26
+Franz Wagner,Orl,F,Forward,Ridge Regression,0.41807,0.409998,-0.008072,0.008072,52,57
+GG Jackson,Mem,F,Forward,Ridge Regression,0.312759,0.306608,-0.006151,0.006151,170,166
+Gabe Vincent,Lal,G,Guard,Ridge Regression,0.158717,0.151584,-0.007132,0.007132,445,446
+Garrison Mathews,Ind,G,Guard,Ridge Regression,0.186964,0.17807,-0.008894,0.008894,389,396
+Gary Harris,Mil,G,Guard,Ridge Regression,0.155878,0.147038,-0.008839,0.008839,450,451
+Gary Payton II,Gol,G,Guard,Ridge Regression,0.272428,0.262645,-0.009783,0.009783,245,252
+Gary Trent Jr.,Mil,G,Guard,Ridge Regression,0.199093,0.191136,-0.007958,0.007958,374,374
+Giannis Antetokounmpo,Mil,F,Forward,Ridge Regression,0.577591,0.570085,-0.007506,0.007506,5,5
+Goga Bitadze,Orl,C-F,Center,Ridge Regression,0.279151,0.271532,-0.007618,0.007618,229,227
+Gradey Dick,Tor,G-F,Forward,Ridge Regression,0.192705,0.184128,-0.008577,0.008577,380,380
+Grant Williams,Cha,F,Forward,Ridge Regression,0.239908,0.233761,-0.006146,0.006146,303,298
+Grayson Allen,Pho,G,Guard,Ridge Regression,0.371662,0.361854,-0.009807,0.009807,97,101
+Guerschon Yabusele,Nyk,F,Forward,Ridge Regression,0.134471,0.128141,-0.00633,0.00633,471,470
+Gui Santos,Gol,F,Forward,Ridge Regression,0.274164,0.266347,-0.007816,0.007816,238,240
+Harrison Barnes,San,F,Forward,Ridge Regression,0.259102,0.251535,-0.007567,0.007567,266,265
+Herbert Jones,Nor,F,Forward,Ridge Regression,0.283642,0.275591,-0.008051,0.008051,222,223
+Hugo Gonzalez,Bos,G,Guard,Ridge Regression,0.187597,0.179327,-0.00827,0.00827,386,389
+Hunter Tyson,Den,F,Forward,Ridge Regression,0.114709,0.109542,-0.005167,0.005167,489,488
+Immanuel Quickley,Tor,G,Guard,Ridge Regression,0.400369,0.39079,-0.009579,0.009579,72,74
+Isaac Okoro,Chi,F-G,Forward,Ridge Regression,0.255124,0.248132,-0.006992,0.006992,269,270
+Isaiah Collier,Uta,G,Guard,Ridge Regression,0.324931,0.317555,-0.007376,0.007376,150,153
+Isaiah Crawford,Hou,F,Forward,Ridge Regression,0.121503,0.114687,-0.006816,0.006816,483,484
+Isaiah Hartenstein,Okc,C-F,Center,Ridge Regression,0.366946,0.361538,-0.005408,0.005408,104,102
+Isaiah Jackson,Ind,F,Forward,Ridge Regression,0.25944,0.253586,-0.005854,0.005854,265,261
+Isaiah Joe,Okc,G,Guard,Ridge Regression,0.284263,0.274145,-0.010118,0.010118,220,225
+Isaiah Livers,Pho,F,Forward,Ridge Regression,0.124386,0.117344,-0.007042,0.007042,480,481
+Isaiah Stewart,Det,F-C,Center,Ridge Regression,0.30782,0.30356,-0.00426,0.00426,181,176
+Ivica Zubac,Lac,C,Center,Ridge Regression,0.394275,0.391788,-0.002487,0.002487,76,73
+JD Davison,Hou,G,Guard,Ridge Regression,0.140741,0.134224,-0.006516,0.006516,464,463
+Ja Morant,Mem,G,Guard,Ridge Regression,0.400018,0.394384,-0.005635,0.005635,73,69
+Ja'Kobe Walter,Tor,G,Guard,Ridge Regression,0.245261,0.234995,-0.010266,0.010266,293,296
+Jabari Smith Jr.,Hou,F,Forward,Ridge Regression,0.37233,0.367336,-0.004994,0.004994,96,94
+Jabari Walker,Phi,F,Forward,Ridge Regression,0.185708,0.177869,-0.007838,0.007838,393,397
+Jaden Hardy,Dal,G,Guard,Ridge Regression,0.196601,0.189209,-0.007392,0.007392,376,376
+Jaden Ivey,Det,G,Guard,Ridge Regression,0.233608,0.226722,-0.006887,0.006887,315,314
+Jaden McDaniels,Min,F,Forward,Ridge Regression,0.357052,0.350148,-0.006904,0.006904,117,116
+Jae'Sean Tate,Hou,F,Forward,Ridge Regression,0.146709,0.138633,-0.008076,0.008076,458,459
+Jahmai Mashack,Mem,G,Guard,Ridge Regression,0.21416,0.208178,-0.005982,0.005982,349,347
+Jaime Jaquez Jr.,Mia,G,Guard,Ridge Regression,0.360737,0.354474,-0.006263,0.006263,111,111
+Jake LaRavia,Lal,F,Forward,Ridge Regression,0.272749,0.264286,-0.008463,0.008463,244,245
+Jakob Poeltl,Tor,C,Center,Ridge Regression,0.350303,0.342696,-0.007608,0.007608,124,125
+Jalen Brunson,Nyk,G,Guard,Ridge Regression,0.4718,0.462831,-0.00897,0.00897,29,30
+Jalen Duren,Det,C,Center,Ridge Regression,0.472726,0.466024,-0.006702,0.006702,27,27
+Jalen Green,Pho,G,Guard,Ridge Regression,0.355704,0.348423,-0.007281,0.007281,118,118
+Jalen Johnson,Atl,F,Forward,Ridge Regression,0.526836,0.520293,-0.006544,0.006544,9,8
+Jalen Pickett,Den,G,Guard,Ridge Regression,0.192268,0.185937,-0.006331,0.006331,382,379
+Jalen Slawson,Ind,F,Forward,Ridge Regression,0.30365,0.296209,-0.007442,0.007442,191,190
+Jalen Smith,Chi,F-C,Center,Ridge Regression,0.318359,0.312465,-0.005894,0.005894,160,158
+Jalen Suggs,Orl,G,Guard,Ridge Regression,0.375469,0.366661,-0.008808,0.008808,92,95
+Jalen Williams,Okc,G-F,Forward,Ridge Regression,0.406175,0.397741,-0.008434,0.008434,66,67
+Jalen Wilson,Bro,F,Forward,Ridge Regression,0.185678,0.178493,-0.007184,0.007184,394,393
+Jamal Cain,Orl,F,Forward,Ridge Regression,0.190667,0.182459,-0.008208,0.008208,383,383
+Jamal Murray,Den,G,Guard,Ridge Regression,0.501133,0.491868,-0.009264,0.009264,17,17
+Jamal Shead,Tor,G,Guard,Ridge Regression,0.237634,0.231076,-0.006559,0.006559,305,304
+Jamaree Bouyea,Pho,G,Guard,Ridge Regression,0.207503,0.199828,-0.007675,0.007675,359,361
+James Harden,Lac,G,Guard,Ridge Regression,0.492311,0.484734,-0.007576,0.007576,19,19
+Jamir Watkins,Was,F,Forward,Ridge Regression,0.259886,0.251482,-0.008404,0.008404,264,266
+Jamison Battle,Tor,F,Forward,Ridge Regression,0.152296,0.143319,-0.008977,0.008977,452,453
+Jarace Walker,Ind,F,Forward,Ridge Regression,0.293289,0.287599,-0.00569,0.00569,207,204
+Jared McCain,Phi,G,Guard,Ridge Regression,0.203598,0.196319,-0.007279,0.007279,369,371
+Jaren Jackson Jr.,Mem,F-C,Center,Ridge Regression,0.417216,0.412025,-0.005191,0.005191,54,52
+Jarred Vanderbilt,Lal,F,Forward,Ridge Regression,0.209953,0.203038,-0.006916,0.006916,354,354
+Jarrett Allen,Cle,C,Center,Ridge Regression,0.418835,0.410909,-0.007926,0.007926,51,54
+Jase Richardson,Orl,G,Guard,Ridge Regression,0.171219,0.162457,-0.008762,0.008762,426,428
+Javon Small,Mem,G,Guard,Ridge Regression,0.285933,0.278037,-0.007896,0.007896,215,218
+Javonte Green,Det,G,Guard,Ridge Regression,0.249761,0.238255,-0.011506,0.011506,286,292
+Jaxson Hayes,Lal,C-F,Center,Ridge Regression,0.279548,0.270261,-0.009288,0.009288,227,230
+Jay Huff,Ind,C,Center,Ridge Regression,0.317757,0.312413,-0.005344,0.005344,161,159
+Jaylen Brown,Bos,G-F,Forward,Ridge Regression,0.509038,0.502487,-0.006551,0.006551,14,14
+Jaylen Clark,Min,G,Guard,Ridge Regression,0.172856,0.163427,-0.009428,0.009428,421,426
+Jaylen Wells,Mem,F,Forward,Ridge Regression,0.28513,0.276771,-0.008359,0.008359,218,222
+Jaylin Williams,Okc,F,Forward,Ridge Regression,0.272893,0.267261,-0.005633,0.005633,242,237
+Jaylon Tyson,Cle,G-F,Forward,Ridge Regression,0.327014,0.319784,-0.007231,0.007231,149,148
+Jayson Tatum,Bos,F-G,Forward,Ridge Regression,0.504739,0.496981,-0.007758,0.007758,15,15
+Jeff Green,Hou,F,Forward,Ridge Regression,0.125297,0.117804,-0.007493,0.007493,478,479
+Jerami Grant,Por,F,Forward,Ridge Regression,0.351762,0.345725,-0.006037,0.006037,122,121
+Jeremiah Fears,Nor,G,Guard,Ridge Regression,0.32941,0.322001,-0.00741,0.00741,146,146
+Jeremiah Robinson-Earl,Ind,F,Forward,Ridge Regression,0.184052,0.179803,-0.004249,0.004249,399,387
+Jeremy Sochan,San,F,Forward,Ridge Regression,0.176517,0.169645,-0.006873,0.006873,413,410
+Jericho Sims,Mil,C,Center,Ridge Regression,0.235325,0.228726,-0.006599,0.006599,313,309
+Jett Howard,Orl,G,Guard,Ridge Regression,0.186444,0.178647,-0.007798,0.007798,390,392
+Jevon Carter,Orl,G,Guard,Ridge Regression,0.235605,0.227822,-0.007783,0.007783,311,313
+Jimmy Butler,Gol,F,Forward,Ridge Regression,0.456048,0.44573,-0.010318,0.010318,34,36
+Joan Beringer,Min,F,Forward,Ridge Regression,0.210031,0.201887,-0.008145,0.008145,353,357
+Jock Landale,Mem,C,Center,Ridge Regression,0.324762,0.318342,-0.006421,0.006421,151,150
+Joe Ingles,Min,F-G,Forward,Ridge Regression,0.146684,0.13629,-0.010395,0.010395,459,462
+Joel Embiid,Phi,C-F,Center,Ridge Regression,0.516132,0.51163,-0.004502,0.004502,12,10
+John Collins,Lac,F-C,Center,Ridge Regression,0.336148,0.328444,-0.007704,0.007704,139,141
+John Konchar,Mem,G,Guard,Ridge Regression,0.209285,0.199839,-0.009446,0.009446,358,360
+John Poulakidas,Dal,G,Guard,Ridge Regression,0.247911,0.239027,-0.008884,0.008884,289,290
+Johni Broome,Phi,F,Forward,Ridge Regression,0.077383,0.073736,-0.003648,0.003648,494,494
+Johnny Furphy,Ind,G,Guard,Ridge Regression,0.209699,0.203221,-0.006478,0.006478,357,353
+Jonas Valanciunas,Den,C,Center,Ridge Regression,0.282781,0.277312,-0.005469,0.005469,223,221
+Jonathan Isaac,Orl,F,Forward,Ridge Regression,0.16014,0.153579,-0.006561,0.006561,443,444
+Jonathan Kuminga,Gol,F,Forward,Ridge Regression,0.284041,0.281519,-0.002522,0.002522,221,212
+Jonathan Mogbo,Tor,F,Forward,Ridge Regression,0.137817,0.129659,-0.008158,0.008158,467,466
+Jordan Clarkson,Nyk,G,Guard,Ridge Regression,0.216404,0.209116,-0.007289,0.007289,345,344
+Jordan Goodwin,Pho,G,Guard,Ridge Regression,0.296053,0.286262,-0.009791,0.009791,201,206
+Jordan Hawkins,Nor,G,Guard,Ridge Regression,0.164053,0.157725,-0.006329,0.006329,437,436
+Jordan McLaughlin,San,G,Guard,Ridge Regression,0.138187,0.128486,-0.009702,0.009702,466,469
+Jordan Miller,Lac,G,Guard,Ridge Regression,0.27365,0.265332,-0.008318,0.008318,240,243
+Jordan Poole,Nor,G,Guard,Ridge Regression,0.285251,0.279566,-0.005685,0.005685,217,217
+Jordan Walsh,Bos,G,Guard,Ridge Regression,0.231299,0.222874,-0.008425,0.008425,316,318
+Jose Alvarado,Nor,G,Guard,Ridge Regression,0.251109,0.243348,-0.007761,0.007761,279,279
+Josh Giddey,Chi,G,Guard,Ridge Regression,0.449153,0.44448,-0.004673,0.004673,40,39
+Josh Green,Cha,G,Guard,Ridge Regression,0.175992,0.166809,-0.009182,0.009182,416,421
+Josh Hart,Nyk,G,Guard,Ridge Regression,0.36812,0.361386,-0.006733,0.006733,101,103
+Josh Minott,Bos,F,Forward,Ridge Regression,0.237047,0.22825,-0.008797,0.008797,306,310
+Josh Okogie,Hou,G,Guard,Ridge Regression,0.190497,0.181785,-0.008712,0.008712,384,384
+Jrue Holiday,Por,G,Guard,Ridge Regression,0.370438,0.363764,-0.006674,0.006674,99,98
+Julian Champagnie,San,F,Forward,Ridge Regression,0.314381,0.306978,-0.007402,0.007402,164,164
+Julian Phillips,Chi,F,Forward,Ridge Regression,0.148164,0.139047,-0.009116,0.009116,457,458
+Julian Reese,Was,F,Forward,Ridge Regression,0.357581,0.354112,-0.003469,0.003469,116,112
+Julian Strawther,Den,G,Guard,Ridge Regression,0.214727,0.206413,-0.008315,0.008315,348,349
+Julius Randle,Min,F-C,Center,Ridge Regression,0.435448,0.428489,-0.006959,0.006959,48,48
+Justin Champagnie,Was,G-F,Forward,Ridge Regression,0.299606,0.291391,-0.008215,0.008215,197,197
+Justin Edwards,Phi,F,Forward,Ridge Regression,0.209891,0.200267,-0.009624,0.009624,355,359
+Jusuf Nurkic,Uta,C,Center,Ridge Regression,0.387567,0.382595,-0.004971,0.004971,81,79
+KJ Simpson,Cha,G,Guard,Ridge Regression,0.194539,0.187818,-0.006721,0.006721,377,377
+Kam Jones,Ind,G,Guard,Ridge Regression,0.17366,0.167753,-0.005907,0.005907,420,417
+Karl-Anthony Towns,Nyk,C-F,Center,Ridge Regression,0.472862,0.467756,-0.005105,0.005105,26,25
+Karlo Matkovic,Nor,F-C,Center,Ridge Regression,0.250106,0.241986,-0.008119,0.008119,283,283
+Kasparas Jakucionis,Mia,G,Guard,Ridge Regression,0.221815,0.214152,-0.007663,0.007663,335,336
+Kawhi Leonard,Lac,F,Forward,Ridge Regression,0.557412,0.543688,-0.013724,0.013724,7,7
+Keaton Wallace,Atl,G,Guard,Ridge Regression,0.168773,0.160395,-0.008377,0.008377,432,430
+Keegan Murray,Sac,F,Forward,Ridge Regression,0.366186,0.36197,-0.004216,0.004216,105,100
+Kel'el Ware,Mia,C,Center,Ridge Regression,0.374747,0.367553,-0.007193,0.007193,94,93
+Keldon Johnson,San,F-G,Forward,Ridge Regression,0.323694,0.315278,-0.008416,0.008416,155,155
+Kelly Olynyk,San,F-C,Center,Ridge Regression,0.166856,0.158951,-0.007905,0.007905,434,434
+Kelly Oubre Jr.,Phi,F-G,Forward,Ridge Regression,0.344123,0.335651,-0.008471,0.008471,129,130
+Kennedy Chandler,Uta,G,Guard,Ridge Regression,0.359742,0.353358,-0.006384,0.006384,114,114
+Kenrich Williams,Okc,G-F,Forward,Ridge Regression,0.22488,0.216958,-0.007922,0.007922,330,331
+Kentavious Caldwell-Pope,Mem,G,Guard,Ridge Regression,0.240552,0.233734,-0.006818,0.006818,301,299
+Keon Ellis,Sac,G,Guard,Ridge Regression,0.207008,0.197083,-0.009925,0.009925,361,368
+Keshad Johnson,Mia,F,Forward,Ridge Regression,0.192733,0.183952,-0.008781,0.008781,379,382
+Kevin Durant,Hou,F,Forward,Ridge Regression,0.477129,0.471345,-0.005783,0.005783,23,22
+Kevin Huerter,Chi,G-F,Forward,Ridge Regression,0.305023,0.297995,-0.007028,0.007028,188,188
+Kevin Love,Uta,F-C,Center,Ridge Regression,0.252101,0.246617,-0.005483,0.005483,273,272
+Kevin McCullar Jr.,Nyk,G,Guard,Ridge Regression,0.1386,0.130776,-0.007824,0.007824,465,465
+Kevin Porter Jr.,Mil,G-F,Forward,Ridge Regression,0.453161,0.442849,-0.010311,0.010311,37,40
+Kevon Looney,Nor,F,Forward,Ridge Regression,0.199962,0.196178,-0.003784,0.003784,372,372
+Keyonte George,Uta,G,Guard,Ridge Regression,0.442222,0.434324,-0.007899,0.007899,44,43
+Khaman Maluach,Pho,C,Center,Ridge Regression,0.170222,0.164325,-0.005897,0.005897,427,425
+Khris Middleton,Was,F,Forward,Ridge Regression,0.27626,0.270858,-0.005402,0.005402,233,229
+Killian Hayes,Sac,G,Guard,Ridge Regression,0.206011,0.200289,-0.005722,0.005722,364,358
+Klay Thompson,Dal,G,Guard,Ridge Regression,0.266449,0.258758,-0.007691,0.007691,254,256
+Kobe Brown,Lac,F,Forward,Ridge Regression,0.144714,0.137561,-0.007153,0.007153,461,461
+Kobe Bufkin,Lal,G,Guard,Ridge Regression,0.123174,0.117541,-0.005633,0.005633,482,480
+Kobe Sanders,Lac,G,Guard,Ridge Regression,0.212542,0.204802,-0.007739,0.007739,351,351
+Koby Brea,Pho,G,Guard,Ridge Regression,0.168977,0.160189,-0.008788,0.008788,431,432
+Kon Knueppel,Cha,G-F,Forward,Ridge Regression,0.381611,0.37434,-0.007271,0.007271,84,84
+Kris Dunn,Lac,G,Guard,Ridge Regression,0.27283,0.263532,-0.009299,0.009299,243,250
+Kris Murray,Por,F,Forward,Ridge Regression,0.222138,0.215145,-0.006993,0.006993,334,334
+Kristaps Porzingis,Atl,F-C,Center,Ridge Regression,0.416518,0.410359,-0.006158,0.006158,55,56
+Kyle Anderson,Uta,F-G,Forward,Ridge Regression,0.27737,0.268887,-0.008483,0.008483,230,232
+Kyle Filipowski,Uta,C,Center,Ridge Regression,0.340199,0.333772,-0.006428,0.006428,135,132
+Kyle Kuzma,Mil,F,Forward,Ridge Regression,0.312738,0.306598,-0.00614,0.00614,171,167
+Kyle Lowry,Phi,G,Guard,Ridge Regression,0.068825,0.064767,-0.004059,0.004059,495,495
+Kyshawn George,Was,F,Forward,Ridge Regression,0.36417,0.359262,-0.004908,0.004908,110,108
+LJ Cryer,Gol,G,Guard,Ridge Regression,0.20515,0.197998,-0.007151,0.007151,366,366
+LaMelo Ball,Cha,G,Guard,Ridge Regression,0.444299,0.435353,-0.008946,0.008946,42,42
+Lachlan Olbrich,Chi,C,Center,Ridge Regression,0.15762,0.151542,-0.006078,0.006078,447,447
+Landry Shamet,Nyk,G,Guard,Ridge Regression,0.24098,0.232616,-0.008364,0.008364,298,302
+Larry Nance Jr.,Cle,F-C,Center,Ridge Regression,0.17609,0.168787,-0.007304,0.007304,415,414
+Lauri Markkanen,Uta,F-C,Center,Ridge Regression,0.502045,0.492479,-0.009566,0.009566,16,16
+LeBron James,Lal,F,Forward,Ridge Regression,0.471522,0.464196,-0.007325,0.007325,30,29
+Leaky Black,Was,F,Forward,Ridge Regression,0.257844,0.25173,-0.006115,0.006115,267,264
+Leonard Miller,Chi,F,Forward,Ridge Regression,0.321795,0.315113,-0.006681,0.006681,156,156
+Liam McNeeley,Cha,F,Forward,Ridge Regression,0.171758,0.164735,-0.007023,0.007023,425,423
+Lindy Waters III,San,F,Forward,Ridge Regression,0.130431,0.121724,-0.008706,0.008706,474,474
+Lonzo Ball,Cle,G,Guard,Ridge Regression,0.230076,0.223988,-0.006087,0.006087,318,316
+Luguentz Dort,Okc,G,Guard,Ridge Regression,0.245616,0.23854,-0.007076,0.007076,292,291
+Luka Doncic,Lal,F-G,Forward,Ridge Regression,0.63625,0.625384,-0.010866,0.010866,2,2
+Luka Garza,Bos,C,Center,Ridge Regression,0.265768,0.257496,-0.008272,0.008272,256,257
+Luke Kennard,Atl,G,Guard,Ridge Regression,0.251419,0.241684,-0.009735,0.009735,277,284
+Luke Kornet,San,C-F,Center,Ridge Regression,0.297406,0.291369,-0.006037,0.006037,200,198
+Luke Travers,Cle,F,Forward,Ridge Regression,0.135001,0.129521,-0.00548,0.00548,470,467
+Malachi Smith,Bro,G,Guard,Ridge Regression,0.275564,0.26835,-0.007214,0.007214,234,234
+Malaki Branham,Was,F,Forward,Ridge Regression,0.183362,0.174922,-0.00844,0.00844,400,402
+Malevy Leons,Gol,F,Forward,Ridge Regression,0.167189,0.159798,-0.007391,0.007391,433,433
+Malik Monk,Sac,G,Guard,Ridge Regression,0.288984,0.281817,-0.007167,0.007167,211,211
+MarJon Beauchamp,Phi,F,Forward,Ridge Regression,0.21981,0.212264,-0.007546,0.007546,337,338
+Marcus Sasser,Det,G,Guard,Ridge Regression,0.187362,0.179372,-0.00799,0.00799,388,388
+Marcus Smart,Lal,G,Guard,Ridge Regression,0.271983,0.264374,-0.007609,0.007609,246,244
+Mark Williams,Pho,C,Center,Ridge Regression,0.365435,0.357372,-0.008063,0.008063,107,110
+Marvin Bagley III,Was,F,Forward,Ridge Regression,0.311469,0.304969,-0.0065,0.0065,175,172
+Mason Plumlee,Cha,F-C,Center,Ridge Regression,0.169108,0.160221,-0.008887,0.008887,429,431
+Matas Buzelis,Chi,F,Forward,Ridge Regression,0.380792,0.376593,-0.004199,0.004199,85,83
+Matisse Thybulle,Por,G-F,Forward,Ridge Regression,0.254034,0.240976,-0.013058,0.013058,271,288
+Max Christie,Dal,G,Guard,Ridge Regression,0.284512,0.277895,-0.006618,0.006618,219,219
+Max Strus,Cle,G-F,Forward,Ridge Regression,0.294226,0.287963,-0.006263,0.006263,206,203
+Maxi Kleber,Lal,F,Forward,Ridge Regression,0.136524,0.129517,-0.007007,0.007007,468,468
+Maxime Raynaud,Sac,C,Center,Ridge Regression,0.332324,0.326739,-0.005586,0.005586,145,145
+Micah Peavy,Nor,G-F,Forward,Ridge Regression,0.172484,0.164402,-0.008082,0.008082,423,424
+Micah Potter,Ind,C,Center,Ridge Regression,0.288954,0.28143,-0.007524,0.007524,212,213
+Michael Porter Jr.,Bro,F,Forward,Ridge Regression,0.469234,0.460897,-0.008337,0.008337,31,31
+Mikal Bridges,Nyk,G-F,Forward,Ridge Regression,0.380136,0.371238,-0.008897,0.008897,86,88
+Mike Conley,Min,G,Guard,Ridge Regression,0.192785,0.186751,-0.006034,0.006034,378,378
+Miles Bridges,Cha,F,Forward,Ridge Regression,0.378629,0.372302,-0.006327,0.006327,88,86
+Miles Kelly,Dal,G,Guard,Ridge Regression,0.148791,0.14181,-0.006981,0.006981,456,455
+Miles McBride,Nyk,G,Guard,Ridge Regression,0.298517,0.289745,-0.008772,0.008772,199,200
+Mitchell Robinson,Nyk,C-F,Center,Ridge Regression,0.328456,0.321148,-0.007308,0.007308,147,147
+Mohamed Diawara,Nyk,F,Forward,Ridge Regression,0.157839,0.149777,-0.008062,0.008062,446,448
+Moritz Wagner,Orl,F-C,Center,Ridge Regression,0.226302,0.219061,-0.007241,0.007241,327,328
+Moses Moody,Gol,G,Guard,Ridge Regression,0.310338,0.301537,-0.008801,0.008801,177,180
+Mouhamed Gueye,Atl,F,Forward,Ridge Regression,0.215213,0.206865,-0.008347,0.008347,347,348
+Moussa Cisse,Dal,C,Center,Ridge Regression,0.241579,0.236645,-0.004934,0.004934,296,293
+Moussa Diabate,Cha,F,Forward,Ridge Regression,0.334737,0.328958,-0.00578,0.00578,141,139
+Myles Turner,Mil,C-F,Center,Ridge Regression,0.341305,0.33624,-0.005066,0.005066,132,129
+Myron Gardner,Mia,F,Forward,Ridge Regression,0.192275,0.184013,-0.008262,0.008262,381,381
+Nae'Qwan Tomlin,Cle,F,Forward,Ridge Regression,0.216486,0.208733,-0.007752,0.007752,344,345
+Naji Marshall,Dal,F,Forward,Ridge Regression,0.352284,0.343868,-0.008416,0.008416,121,123
+Nate Williams,Gol,G,Guard,Ridge Regression,0.205573,0.198628,-0.006945,0.006945,365,362
+Naz Reid,Min,C-F,Center,Ridge Regression,0.365997,0.35936,-0.006637,0.006637,106,107
+Neemias Queta,Bos,C,Center,Ridge Regression,0.37105,0.364785,-0.006265,0.006265,98,97
+Nic Claxton,Bro,C,Center,Ridge Regression,0.367969,0.363088,-0.004882,0.004882,102,99
+Nick Richards,Pho,C,Center,Ridge Regression,0.157494,0.153678,-0.003816,0.003816,449,443
+Nick Smith Jr.,Lal,G,Guard,Ridge Regression,0.184168,0.176266,-0.007902,0.007902,398,400
+Nickeil Alexander-Walker,Atl,G,Guard,Ridge Regression,0.41323,0.403833,-0.009398,0.009398,60,63
+Nicolas Batum,Lac,G-F,Forward,Ridge Regression,0.184868,0.176577,-0.008291,0.008291,397,398
+Nigel Hayes-Davis,Pho,F,Forward,Ridge Regression,0.092643,0.086511,-0.006132,0.006132,493,493
+Nikola Jokic,Den,C,Center,Ridge Regression,0.680209,0.670833,-0.009377,0.009377,1,1
+Nikola Jovic,Mia,F,Forward,Ridge Regression,0.224918,0.219894,-0.005024,0.005024,329,324
+Nikola Topic,Okc,G,Guard,Ridge Regression,0.172296,0.168288,-0.004008,0.004008,424,415
+Nikola Vucevic,Chi,C,Center,Ridge Regression,0.436248,0.430349,-0.0059,0.0059,47,46
+Nique Clifford,Sac,G,Guard,Ridge Regression,0.247182,0.241291,-0.005892,0.005892,290,286
+Noah Clowney,Bro,F-C,Center,Ridge Regression,0.294827,0.289116,-0.005711,0.005711,205,201
+Noah Penda,Orl,G-F,Forward,Ridge Regression,0.180572,0.174121,-0.00645,0.00645,406,404
+Nolan Traore,Bro,G,Guard,Ridge Regression,0.227444,0.222819,-0.004626,0.004626,322,320
+Norman Powell,Mia,G,Guard,Ridge Regression,0.402525,0.392857,-0.009668,0.009668,70,72
+O.G. Anunoby,Nyk,F-G,Forward,Ridge Regression,0.391358,0.382124,-0.009234,0.009234,79,80
+Obi Toppin,Ind,F,Forward,Ridge Regression,0.306227,0.298577,-0.00765,0.00765,183,186
+Ochai Agbaji,Tor,G,Guard,Ridge Regression,0.164853,0.15864,-0.006213,0.006213,436,435
+Olivier-Maxence Prosper,Mem,F,Forward,Ridge Regression,0.280752,0.270999,-0.009752,0.009752,225,228
+Onyeka Okongwu,Atl,F-C,Center,Ridge Regression,0.412211,0.405806,-0.006405,0.006405,61,60
+Oscar Tshiebwe,Uta,F-C,Center,Ridge Regression,0.288218,0.280953,-0.007265,0.007265,214,215
+Oso Ighodaro,Pho,F,Forward,Ridge Regression,0.27629,0.269064,-0.007227,0.007227,232,231
+Ousmane Dieng,Mil,F,Forward,Ridge Regression,0.282013,0.277742,-0.004271,0.004271,224,220
+P.J. Washington,Dal,F,Forward,Ridge Regression,0.365019,0.360177,-0.004842,0.004842,109,104
+PJ Hall,Cha,C,Center,Ridge Regression,0.225394,0.221751,-0.003643,0.003643,328,322
+Paolo Banchero,Orl,F,Forward,Ridge Regression,0.455225,0.451496,-0.003729,0.003729,36,33
+Pascal Siakam,Ind,F,Forward,Ridge Regression,0.473562,0.465266,-0.008296,0.008296,25,28
+Pat Connaughton,Cha,G,Guard,Ridge Regression,0.148832,0.139973,-0.008859,0.008859,455,457
+Pat Spencer,Gol,G,Guard,Ridge Regression,0.230792,0.223896,-0.006896,0.006896,317,317
+Patrick Williams,Chi,F,Forward,Ridge Regression,0.218046,0.211713,-0.006333,0.006333,341,340
+Paul George,Phi,F,Forward,Ridge Regression,0.41519,0.405067,-0.010123,0.010123,57,62
+Paul Reed,Det,F,Forward,Ridge Regression,0.304336,0.295441,-0.008895,0.008895,189,193
+Payton Pritchard,Bos,G,Guard,Ridge Regression,0.378446,0.370803,-0.007643,0.007643,89,91
+Pelle Larsson,Mia,G,Guard,Ridge Regression,0.291097,0.284323,-0.006774,0.006774,209,210
+Pete Nance,Mil,F,Forward,Ridge Regression,0.204185,0.19646,-0.007725,0.007725,368,370
+Peyton Watson,Den,G,Guard,Ridge Regression,0.353872,0.347989,-0.005883,0.005883,120,119
+Precious Achiuwa,Sac,F,Forward,Ridge Regression,0.323742,0.316605,-0.007137,0.007137,154,154
+Quentin Grimes,Phi,G,Guard,Ridge Regression,0.31317,0.306643,-0.006527,0.006527,168,165
+Quenton Jackson,Ind,G,Guard,Ridge Regression,0.249799,0.242494,-0.007305,0.007305,285,282
+Quinten Post,Gol,C,Center,Ridge Regression,0.250088,0.243615,-0.006472,0.006472,284,277
+RJ Barrett,Tor,F-G,Forward,Ridge Regression,0.397503,0.390269,-0.007235,0.007235,74,75
+Rasheer Fleming,Pho,F,Forward,Ridge Regression,0.17521,0.167842,-0.007368,0.007368,418,416
+RayJ Dennis,Ind,G,Guard,Ridge Regression,0.160513,0.156552,-0.003961,0.003961,442,440
+Rayan Rupert,Por,G-F,Forward,Ridge Regression,0.13554,0.12811,-0.00743,0.00743,469,471
+Reed Sheppard,Hou,G,Guard,Ridge Regression,0.354421,0.344263,-0.010158,0.010158,119,122
+Rob Dillingham,Min,G,Guard,Ridge Regression,0.144511,0.138361,-0.006149,0.006149,462,460
+Robert Williams III,Por,C-F,Center,Ridge Regression,0.324376,0.3176,-0.006775,0.006775,153,152
+Ron Harper Jr.,Bos,G-F,Forward,Ridge Regression,0.179848,0.171991,-0.007857,0.007857,408,408
+Ronald Holland II,Det,F,Forward,Ridge Regression,0.254221,0.245934,-0.008287,0.008287,270,273
+Royce O'Neale,Pho,F,Forward,Ridge Regression,0.301526,0.29387,-0.007656,0.007656,194,195
+Rudy Gobert,Min,C,Center,Ridge Regression,0.410604,0.406659,-0.003945,0.003945,64,59
+Rui Hachimura,Lal,F,Forward,Ridge Regression,0.276738,0.268353,-0.008385,0.008385,231,233
+Russell Westbrook,Sac,G,Guard,Ridge Regression,0.372383,0.3662,-0.006183,0.006183,95,96
+Ryan Dunn,Pho,F,Forward,Ridge Regression,0.235736,0.228127,-0.007609,0.007609,310,311
+Ryan Kalkbrenner,Cha,C,Center,Ridge Regression,0.305263,0.29865,-0.006613,0.006613,184,185
+Ryan Nembhard,Dal,G,Guard,Ridge Regression,0.224663,0.219255,-0.005408,0.005408,331,326
+Ryan Rollins,Mil,G,Guard,Ridge Regression,0.402949,0.394336,-0.008613,0.008613,69,70
+Saddiq Bey,Nor,G-F,Forward,Ridge Regression,0.387148,0.378314,-0.008835,0.008835,82,82
+Sam Hauser,Bos,F,Forward,Ridge Regression,0.266581,0.258983,-0.007598,0.007598,253,255
+Sam Merrill,Cle,G,Guard,Ridge Regression,0.300302,0.29168,-0.008622,0.008622,196,196
+Sandro Mamukelashvili,Tor,F-C,Center,Ridge Regression,0.327768,0.318854,-0.008915,0.008915,148,149
+Santi Aldama,Mem,F-C,Center,Ridge Regression,0.377833,0.37117,-0.006663,0.006663,91,89
+Scoot Henderson,Por,G,Guard,Ridge Regression,0.305102,0.299065,-0.006037,0.006037,187,184
+Scottie Barnes,Tor,F-G,Forward,Ridge Regression,0.479838,0.47353,-0.006308,0.006308,21,21
+Scotty Pippen Jr.,Mem,G,Guard,Ridge Regression,0.317632,0.308222,-0.00941,0.00941,162,163
+Seth Curry,Gol,G,Guard,Ridge Regression,0.217788,0.208453,-0.009335,0.009335,342,346
+Shaedon Sharpe,Por,G,Guard,Ridge Regression,0.381768,0.373906,-0.007862,0.007862,83,85
+Shai Gilgeous-Alexander,Okc,G,Guard,Ridge Regression,0.602467,0.589396,-0.013072,0.013072,4,4
+Sharife Cooper,Was,G,Guard,Ridge Regression,0.229407,0.222833,-0.006575,0.006575,320,319
+Sidy Cissoko,Por,G,Guard,Ridge Regression,0.185194,0.178402,-0.006792,0.006792,395,394
+Simone Fontecchio,Mia,F,Forward,Ridge Regression,0.244575,0.236478,-0.008096,0.008096,294,294
+Sion James,Cha,G,Guard,Ridge Regression,0.202439,0.196643,-0.005796,0.005796,371,369
+Spencer Jones,Den,F,Forward,Ridge Regression,0.223835,0.21535,-0.008485,0.008485,332,333
+Stephen Curry,Gol,G,Guard,Ridge Regression,0.479698,0.470205,-0.009494,0.009494,22,23
+Stephon Castle,San,G,Guard,Ridge Regression,0.396481,0.390135,-0.006346,0.006346,75,76
+Steven Adams,Hou,C,Center,Ridge Regression,0.27115,0.267724,-0.003425,0.003425,249,236
+Svi Mykhailiuk,Uta,G-F,Forward,Ridge Regression,0.24917,0.241306,-0.007864,0.007864,287,285
+T.J. McConnell,Ind,G,Guard,Ridge Regression,0.312528,0.302935,-0.009593,0.009593,173,177
+Taelon Peter,Ind,G,Guard,Ridge Regression,0.176098,0.167699,-0.008399,0.008399,414,418
+Taj Gibson,Mem,F,Forward,Ridge Regression,0.170037,0.162926,-0.007111,0.007111,428,427
+Tari Eason,Hou,F,Forward,Ridge Regression,0.308674,0.301816,-0.006858,0.006858,179,179
+Taurean Prince,Mil,F,Forward,Ridge Regression,0.248012,0.2411,-0.006912,0.006912,288,287
+Taylor Hendricks,Uta,F,Forward,Ridge Regression,0.187381,0.180311,-0.007069,0.007069,387,386
+Terance Mann,Bro,G-F,Forward,Ridge Regression,0.236484,0.230275,-0.006208,0.006208,307,305
+Terrence Shannon Jr.,Min,G-F,Forward,Ridge Regression,0.175465,0.167361,-0.008104,0.008104,417,419
+Thomas Bryant,Cle,C-F,Center,Ridge Regression,0.233805,0.226182,-0.007623,0.007623,314,315
+Tidjane Salaun,Cha,F,Forward,Ridge Regression,0.21946,0.211942,-0.007518,0.007518,338,339
+Tim Hardaway Jr.,Den,G-F,Forward,Ridge Regression,0.2952,0.286209,-0.008991,0.008991,204,207
+Tobias Harris,Det,F,Forward,Ridge Regression,0.340611,0.333017,-0.007594,0.007594,134,134
+Tolu Smith,Det,F,Forward,Ridge Regression,0.182973,0.178086,-0.004887,0.004887,401,395
+Tony Bradley,Ind,C-F,Center,Ridge Regression,0.176789,0.16953,-0.007259,0.007259,412,411
+Toumani Camara,Por,F,Forward,Ridge Regression,0.324629,0.318018,-0.006611,0.006611,152,151
+Trae Young,Atl,G,Guard,Ridge Regression,0.411689,0.403045,-0.008644,0.008644,63,64
+Trayce Jackson-Davis,Gol,F,Forward,Ridge Regression,0.206229,0.198369,-0.007859,0.007859,362,363
+Tre Johnson,Was,G,Guard,Ridge Regression,0.269292,0.263189,-0.006104,0.006104,250,251
+Tre Jones,Chi,G,Guard,Ridge Regression,0.370038,0.360098,-0.009941,0.009941,100,105
+Tre Mann,Cha,G,Guard,Ridge Regression,0.180047,0.173401,-0.006646,0.006646,407,405
+Trendon Watford,Phi,G-F,Forward,Ridge Regression,0.223753,0.218577,-0.005176,0.005176,333,330
+Trey Jemison,Nyk,C,Center,Ridge Regression,0.102301,0.095819,-0.006482,0.006482,492,492
+Trey Murphy III,Nor,F,Forward,Ridge Regression,0.458487,0.448193,-0.010294,0.010294,33,35
+Tristan Vukcevic,Was,F,Forward,Ridge Regression,0.266044,0.259458,-0.006586,0.006586,255,254
+Tristan da Silva,Orl,F,Forward,Ridge Regression,0.274353,0.2661,-0.008252,0.008252,236,241
+Ty Jerome,Mem,G-F,Forward,Ridge Regression,0.443846,0.433003,-0.010844,0.010844,43,45
+TyTy Washington Jr.,Lac,G,Guard,Ridge Regression,0.131922,0.122453,-0.009469,0.009469,473,473
+Tyler Burton,Mem,F,Forward,Ridge Regression,0.273852,0.26695,-0.006902,0.006902,239,238
+Tyler Herro,Mia,G,Guard,Ridge Regression,0.414875,0.40777,-0.007105,0.007105,58,58
+Tyler Kolek,Nyk,G,Guard,Ridge Regression,0.186148,0.178788,-0.007361,0.007361,391,391
+Tyler Smith,Dal,F,Forward,Ridge Regression,0.177038,0.169367,-0.007671,0.007671,410,412
+Tyrese Martin,Bro,F,Forward,Ridge Regression,0.221161,0.214487,-0.006673,0.006673,336,335
+Tyrese Maxey,Phi,G,Guard,Ridge Regression,0.562733,0.550201,-0.012532,0.012532,6,6
+Tyrese Proctor,Cle,G,Guard,Ridge Regression,0.188833,0.180491,-0.008341,0.008341,385,385
+Tyson Etienne,Bro,G,Guard,Ridge Regression,0.218147,0.209609,-0.008539,0.008539,340,342
+Tyus Jones,Orl,G,Guard,Ridge Regression,0.161717,0.1547,-0.007017,0.007017,441,441
+VJ Edgecombe,Phi,G,Guard,Ridge Regression,0.39159,0.38386,-0.007729,0.007729,78,78
+Victor Wembanyama,San,F-C,Center,Ridge Regression,0.625763,0.621366,-0.004397,0.004397,3,3
+Vince Williams Jr.,Mem,G,Guard,Ridge Regression,0.260433,0.255871,-0.004563,0.004563,260,258
+Vit Krejci,Atl,G,Guard,Ridge Regression,0.256476,0.247139,-0.009336,0.009336,268,271
+Walter Clayton Jr.,Uta,G,Guard,Ridge Regression,0.215266,0.209568,-0.005697,0.005697,346,343
+Wendell Carter Jr.,Orl,C-F,Center,Ridge Regression,0.338454,0.3326,-0.005854,0.005854,136,135
+Will Richard,Gol,G,Guard,Ridge Regression,0.226655,0.216399,-0.010256,0.010256,324,332
+Will Riley,Was,F,Forward,Ridge Regression,0.251999,0.244869,-0.00713,0.00713,274,274
+Yang Hansen,Por,C,Center,Ridge Regression,0.104769,0.100487,-0.004282,0.004282,491,490
+Yanic Konan Niederhauser,Lac,C,Center,Ridge Regression,0.199804,0.193137,-0.006667,0.006667,373,373
+Yuki Kawamura,Chi,G,Guard,Ridge Regression,0.162875,0.156561,-0.006313,0.006313,438,439
+Yves Missi,Nor,C,Center,Ridge Regression,0.264467,0.261166,-0.003301,0.003301,257,253
+Zaccharie Risacher,Atl,F,Forward,Ridge Regression,0.27472,0.2665,-0.008221,0.008221,235,239
+Zach Collins,Chi,F-C,Center,Ridge Regression,0.291703,0.28583,-0.005873,0.005873,208,208
+Zach Edey,Mem,C,Center,Ridge Regression,0.412082,0.411074,-0.001008,0.001008,62,53
+Zach LaVine,Sac,G,Guard,Ridge Regression,0.348041,0.34103,-0.007012,0.007012,126,127
+Zeke Nnaji,Den,F-C,Center,Ridge Regression,0.173731,0.167191,-0.00654,0.00654,419,420
+Ziaire Williams,Bro,F,Forward,Ridge Regression,0.27361,0.263595,-0.010015,0.010015,241,249
+Zion Williamson,Nor,F,Forward,Ridge Regression,0.438502,0.429863,-0.00864,0.00864,45,47
+A.J. Green,Mil,G,Guard,Random Forest Regressor,0.250388,0.239026,-0.011362,0.011362,281,274
+A.J. Lawson,Tor,G,Guard,Random Forest Regressor,0.185749,0.163493,-0.022256,0.022256,392,423
+AJ Johnson,Was,G,Guard,Random Forest Regressor,0.117836,0.122198,0.004362,0.004362,487,474
+Aaron Gordon,Den,F,Forward,Random Forest Regressor,0.375427,0.350696,-0.024731,0.024731,93,113
+Aaron Holiday,Hou,G,Guard,Random Forest Regressor,0.180671,0.172546,-0.008125,0.008125,405,402
+Aaron Nesmith,Ind,G-F,Forward,Random Forest Regressor,0.30525,0.322683,0.017433,0.017433,185,145
+Aaron Wiggins,Okc,G,Guard,Random Forest Regressor,0.260229,0.253096,-0.007133,0.007133,261,243
+Ace Bailey,Uta,F,Forward,Random Forest Regressor,0.31907,0.325951,0.006882,0.006882,159,142
+Adem Bona,Phi,F,Forward,Random Forest Regressor,0.226536,0.212463,-0.014073,0.014073,326,322
+Adou Thiero,Lal,G,Guard,Random Forest Regressor,0.129432,0.117811,-0.011621,0.011621,475,481
+Ajay Mitchell,Okc,G,Guard,Random Forest Regressor,0.340917,0.329341,-0.011576,0.011576,133,138
+Al Horford,Gol,C-F,Center,Random Forest Regressor,0.303938,0.266621,-0.037317,0.037317,190,212
+Alex Caruso,Okc,G,Guard,Random Forest Regressor,0.241344,0.210026,-0.031318,0.031318,297,328
+Alexandre Sarr,Was,C,Center,Random Forest Regressor,0.438146,0.400533,-0.037613,0.037613,46,56
+Alijah Martin,Tor,G,Guard,Random Forest Regressor,0.121418,0.120088,-0.00133,0.00133,484,477
+Alperen Sengun,Hou,C,Center,Random Forest Regressor,0.492841,0.443548,-0.049293,0.049293,18,27
+Amari Williams,Bos,F-C,Center,Random Forest Regressor,0.123547,0.107544,-0.016003,0.016003,481,489
+Amen Thompson,Hou,G-F,Forward,Random Forest Regressor,0.452151,0.432004,-0.020147,0.020147,38,31
+Amir Coffey,Mil,G-F,Forward,Random Forest Regressor,0.127719,0.130007,0.002288,0.002288,476,468
+Andre Drummond,Phi,C,Center,Random Forest Regressor,0.285659,0.259366,-0.026293,0.026293,216,226
+Andre Jackson Jr.,Mil,G,Guard,Random Forest Regressor,0.125466,0.124752,-0.000714,0.000714,477,471
+Andrew Nembhard,Ind,G-F,Forward,Random Forest Regressor,0.378341,0.357603,-0.020739,0.020739,90,101
+Andrew Wiggins,Mia,F,Forward,Random Forest Regressor,0.378858,0.358182,-0.020676,0.020676,87,99
+Anfernee Simons,Bos,G,Guard,Random Forest Regressor,0.305147,0.294387,-0.010759,0.010759,186,172
+Anthony Black,Orl,G,Guard,Random Forest Regressor,0.358377,0.355462,-0.002915,0.002915,115,107
+Anthony Davis,Dal,F-C,Center,Random Forest Regressor,0.51608,0.436851,-0.079229,0.079229,13,29
+Anthony Edwards,Min,G,Guard,Random Forest Regressor,0.52024,0.533674,0.013433,0.013433,11,6
+Anthony Gill,Was,F,Forward,Random Forest Regressor,0.227774,0.201435,-0.026339,0.026339,321,356
+Antonio Reeves,Cha,G,Guard,Random Forest Regressor,0.152206,0.136543,-0.015663,0.015663,453,462
+Ariel Hukporti,Nyk,C,Center,Random Forest Regressor,0.154931,0.149511,-0.00542,0.00542,451,440
+Asa Newell,Atl,F,Forward,Random Forest Regressor,0.206214,0.180338,-0.025876,0.025876,363,384
+Ausar Thompson,Det,G-F,Forward,Random Forest Regressor,0.359874,0.302945,-0.056929,0.056929,112,167
+Austin Reaves,Lal,G,Guard,Random Forest Regressor,0.448423,0.471327,0.022904,0.022904,41,21
+Ayo Dosunmu,Chi,G,Guard,Random Forest Regressor,0.346672,0.316824,-0.029848,0.029848,128,151
+Bam Adebayo,Mia,C-F,Center,Random Forest Regressor,0.484399,0.431242,-0.053158,0.053158,20,33
+Baylor Scheierman,Bos,G,Guard,Random Forest Regressor,0.212615,0.202453,-0.010162,0.010162,350,351
+Ben Saraf,Bro,G,Guard,Random Forest Regressor,0.202752,0.218596,0.015844,0.015844,370,308
+Ben Sheppard,Ind,G,Guard,Random Forest Regressor,0.22654,0.213622,-0.012917,0.012917,325,317
+Bennedict Mathurin,Ind,G-F,Forward,Random Forest Regressor,0.334412,0.37806,0.043648,0.043648,142,82
+Bez Mbeng,Uta,G,Guard,Random Forest Regressor,0.314055,0.268487,-0.045568,0.045568,165,207
+Bilal Coulibaly,Was,G,Guard,Random Forest Regressor,0.334177,0.297992,-0.036185,0.036185,143,170
+Bismack Biyombo,San,C,Center,Random Forest Regressor,0.106845,0.104141,-0.002704,0.002704,490,491
+Blake Hinson,Uta,F,Forward,Random Forest Regressor,0.289769,0.269623,-0.020146,0.020146,210,206
+Blake Wesley,Por,G,Guard,Random Forest Regressor,0.181141,0.167907,-0.013235,0.013235,404,414
+Bobby Portis,Mil,F,Forward,Random Forest Regressor,0.342852,0.331651,-0.011202,0.011202,130,135
+Bobi Klintman,Det,F,Forward,Random Forest Regressor,0.114728,0.108187,-0.006541,0.006541,488,488
+Bogdan Bogdanovic,Lac,G,Guard,Random Forest Regressor,0.207145,0.209677,0.002532,0.002532,360,330
+Bones Hyland,Min,G,Guard,Random Forest Regressor,0.251299,0.218114,-0.033186,0.033186,278,309
+Branden Carlson,Okc,C,Center,Random Forest Regressor,0.229921,0.203779,-0.026142,0.026142,319,347
+Brandin Podziemski,Gol,G,Guard,Random Forest Regressor,0.349752,0.336489,-0.013264,0.013264,125,128
+Brandon Ingram,Tor,F,Forward,Random Forest Regressor,0.423031,0.417501,-0.00553,0.00553,50,42
+Brandon Miller,Cha,F,Forward,Random Forest Regressor,0.406043,0.409532,0.003489,0.003489,67,51
+Brandon Williams,Dal,G,Guard,Random Forest Regressor,0.313516,0.306528,-0.006987,0.006987,167,158
+Brice Sensabaugh,Uta,F,Forward,Random Forest Regressor,0.309811,0.305993,-0.003818,0.003818,178,160
+Bronny James,Lal,G,Guard,Random Forest Regressor,0.142897,0.137739,-0.005158,0.005158,463,459
+Brook Lopez,Lac,C,Center,Random Forest Regressor,0.274251,0.247139,-0.027112,0.027112,237,258
+Brooks Barnhizer,Okc,G,Guard,Random Forest Regressor,0.12016,0.111033,-0.009127,0.009127,485,486
+Bruce Brown,Den,G-F,Forward,Random Forest Regressor,0.251697,0.241772,-0.009925,0.009925,275,269
+Bryce McGowens,Nor,G,Guard,Random Forest Regressor,0.236407,0.212691,-0.023716,0.023716,308,321
+Bub Carrington,Was,G,Guard,Random Forest Regressor,0.268313,0.267103,-0.001211,0.001211,251,210
+Buddy Hield,Gol,G,Guard,Random Forest Regressor,0.237968,0.215414,-0.022554,0.022554,304,314
+CJ McCollum,Atl,G,Guard,Random Forest Regressor,0.392824,0.404581,0.011758,0.011758,77,54
+Cade Cunningham,Det,G,Guard,Random Forest Regressor,0.528371,0.49871,-0.029661,0.029661,8,12
+Caleb Love,Por,G,Guard,Random Forest Regressor,0.250787,0.241579,-0.009208,0.009208,280,271
+Caleb Martin,Dal,F,Forward,Random Forest Regressor,0.182929,0.170688,-0.012241,0.012241,402,407
+Cam Christie,Lac,G,Guard,Random Forest Regressor,0.132523,0.132753,0.000229,0.000229,472,465
+Cam Spencer,Mem,G,Guard,Random Forest Regressor,0.319361,0.278015,-0.041346,0.041346,158,194
+Cam Thomas,Bro,G,Guard,Random Forest Regressor,0.279458,0.299865,0.020406,0.020406,228,169
+Cam Whitmore,Was,F,Forward,Random Forest Regressor,0.250379,0.23584,-0.014539,0.014539,282,281
+Cameron Johnson,Den,F,Forward,Random Forest Regressor,0.308408,0.303803,-0.004606,0.004606,180,162
+Cameron Payne,Phi,G,Guard,Random Forest Regressor,0.260092,0.223058,-0.037034,0.037034,262,299
+Caris LeVert,Det,G,Guard,Random Forest Regressor,0.240702,0.237719,-0.002983,0.002983,300,276
+Carter Bryant,San,F,Forward,Random Forest Regressor,0.172781,0.177527,0.004746,0.004746,422,392
+Cason Wallace,Okc,G,Guard,Random Forest Regressor,0.302807,0.257681,-0.045126,0.045126,193,229
+Cedric Coward,Mem,G,Guard,Random Forest Regressor,0.334092,0.344304,0.010211,0.010211,144,118
+Chaney Johnson,Bro,G-F,Forward,Random Forest Regressor,0.280359,0.255513,-0.024847,0.024847,226,235
+Chaz Lanier,Det,G,Guard,Random Forest Regressor,0.118628,0.123229,0.004601,0.004601,486,472
+Chet Holmgren,Okc,C-F,Center,Random Forest Regressor,0.450094,0.412041,-0.038053,0.038053,39,50
+Chris Paul,Lac,G,Guard,Random Forest Regressor,0.159331,0.13851,-0.02082,0.02082,444,456
+Chris Youngblood,Okc,G,Guard,Random Forest Regressor,0.124975,0.11359,-0.011385,0.011385,479,483
+Christian Braun,Den,G,Guard,Random Forest Regressor,0.312171,0.303111,-0.00906,0.00906,174,166
+Christian Koloko,Atl,C,Center,Random Forest Regressor,0.161989,0.160577,-0.001412,0.001412,440,430
+Clint Capela,Hou,C,Center,Random Forest Regressor,0.216975,0.201848,-0.015128,0.015128,343,353
+Coby White,Chi,G,Guard,Random Forest Regressor,0.351236,0.376147,0.024911,0.024911,123,87
+Cody Williams,Uta,F,Forward,Random Forest Regressor,0.246954,0.242203,-0.004751,0.004751,291,267
+Cole Anthony,Mil,G,Guard,Random Forest Regressor,0.218674,0.209513,-0.00916,0.00916,339,332
+Collin Gillespie,Pho,G,Guard,Random Forest Regressor,0.341982,0.331363,-0.010619,0.010619,131,136
+Collin Murray-Boyles,Tor,F,Forward,Random Forest Regressor,0.30294,0.270602,-0.032338,0.032338,192,205
+Collin Sexton,Cha,G,Guard,Random Forest Regressor,0.31283,0.306207,-0.006623,0.006623,169,159
+Cooper Flagg,Dal,F,Forward,Random Forest Regressor,0.462022,0.430318,-0.031703,0.031703,32,34
+Corey Kispert,Atl,F,Forward,Random Forest Regressor,0.235419,0.222179,-0.013241,0.013241,312,301
+Cormac Ryan,Mil,G,Guard,Random Forest Regressor,0.319407,0.311831,-0.007576,0.007576,157,156
+Craig Porter,Cle,G,Guard,Random Forest Regressor,0.236073,0.205812,-0.030261,0.030261,309,342
+Curtis Jones,Den,G,Guard,Random Forest Regressor,0.152146,0.137632,-0.014514,0.014514,454,460
+D'Angelo Russell,Dal,G,Guard,Random Forest Regressor,0.253999,0.246059,-0.007941,0.007941,272,261
+DaRon Holmes II,Den,F,Forward,Random Forest Regressor,0.169106,0.150727,-0.018379,0.018379,430,438
+Daeqwon Plowden,Sac,G-F,Forward,Random Forest Regressor,0.262108,0.249101,-0.013007,0.013007,258,252
+Dalen Terry,Chi,F,Forward,Random Forest Regressor,0.178325,0.153871,-0.024454,0.024454,409,434
+Dalton Knecht,Lal,F,Forward,Random Forest Regressor,0.165057,0.159589,-0.005468,0.005468,435,431
+Daniel Gafford,Dal,F-C,Center,Random Forest Regressor,0.336297,0.321481,-0.014815,0.014815,138,148
+Daniss Jenkins,Det,G,Guard,Random Forest Regressor,0.262106,0.250069,-0.012037,0.012037,259,250
+Danny Wolf,Bro,F,Forward,Random Forest Regressor,0.268244,0.265922,-0.002322,0.002322,252,214
+Darius Garland,Cle,G,Guard,Random Forest Regressor,0.36539,0.395152,0.029762,0.029762,108,62
+David Jones Garcia,San,F,Forward,Random Forest Regressor,0.181622,0.1438,-0.037822,0.037822,403,450
+Davion Mitchell,Mia,G,Guard,Random Forest Regressor,0.306902,0.272532,-0.03437,0.03437,182,202
+Day'Ron Sharpe,Bro,C,Center,Random Forest Regressor,0.312686,0.281407,-0.031279,0.031279,172,188
+De'Aaron Fox,San,G,Guard,Random Forest Regressor,0.41416,0.406185,-0.007975,0.007975,59,53
+De'Andre Hunter,Cle,F-G,Forward,Random Forest Regressor,0.301379,0.31496,0.013581,0.013581,195,152
+De'Anthony Melton,Gol,G,Guard,Random Forest Regressor,0.313638,0.312286,-0.001352,0.001352,166,153
+DeAndre Jordan,Nor,C,Center,Random Forest Regressor,0.240237,0.225536,-0.014701,0.014701,302,293
+DeJon Jarreau,Mem,G,Guard,Random Forest Regressor,0.251421,0.261236,0.009815,0.009815,276,223
+DeMar DeRozan,Sac,G-F,Forward,Random Forest Regressor,0.388369,0.388838,0.000469,0.000469,80,69
+Dean Wade,Cle,F-C,Center,Random Forest Regressor,0.240976,0.216082,-0.024894,0.024894,299,312
+Deandre Ayton,Lal,C,Center,Random Forest Regressor,0.359788,0.373987,0.014199,0.014199,113,89
+Dejounte Murray,Nor,G,Guard,Random Forest Regressor,0.401297,0.370834,-0.030462,0.030462,71,91
+Deni Avdija,Por,F,Forward,Random Forest Regressor,0.474347,0.481597,0.00725,0.00725,24,19
+Dennis Schroder,Sac,G,Guard,Random Forest Regressor,0.311338,0.302598,-0.00874,0.00874,176,168
+Derik Queen,Nor,C,Center,Random Forest Regressor,0.347899,0.321902,-0.025997,0.025997,127,147
+Derrick Jones Jr.,Lac,F,Forward,Random Forest Regressor,0.296039,0.26774,-0.028299,0.028299,202,209
+Derrick White,Bos,G,Guard,Random Forest Regressor,0.416514,0.385741,-0.030773,0.030773,56,73
+Desmond Bane,Orl,G,Guard,Random Forest Regressor,0.408444,0.417446,0.009002,0.009002,65,43
+Devin Booker,Pho,G,Guard,Random Forest Regressor,0.455699,0.468888,0.013189,0.013189,35,22
+Devin Carter,Sac,G,Guard,Random Forest Regressor,0.259896,0.244281,-0.015615,0.015615,263,265
+Devin Vassell,San,G-F,Forward,Random Forest Regressor,0.334997,0.331742,-0.003256,0.003256,140,134
+Dillon Brooks,Pho,G-F,Forward,Random Forest Regressor,0.36756,0.379887,0.012327,0.012327,103,81
+Domantas Sabonis,Sac,F-C,Center,Random Forest Regressor,0.417425,0.377991,-0.039434,0.039434,53,83
+Dominick Barlow,Phi,F,Forward,Random Forest Regressor,0.271363,0.25504,-0.016323,0.016323,248,237
+Donovan Clingan,Por,C,Center,Random Forest Regressor,0.427695,0.377831,-0.049865,0.049865,49,84
+Donovan Mitchell,Cle,G,Guard,Random Forest Regressor,0.521995,0.503469,-0.018526,0.018526,10,10
+Donte DiVincenzo,Min,G,Guard,Random Forest Regressor,0.336578,0.328543,-0.008036,0.008036,137,141
+Dorian Finney-Smith,Hou,F,Forward,Random Forest Regressor,0.146096,0.150897,0.004801,0.004801,460,437
+Doug McDermott,Sac,F,Forward,Random Forest Regressor,0.176935,0.174091,-0.002844,0.002844,411,398
+Drake Powell,Bro,G-F,Forward,Random Forest Regressor,0.185121,0.188962,0.003841,0.003841,396,371
+Draymond Green,Gol,F,Forward,Random Forest Regressor,0.28872,0.29131,0.002589,0.002589,213,177
+Drew Eubanks,Sac,F-C,Center,Random Forest Regressor,0.209846,0.199903,-0.009942,0.009942,356,358
+Drew Timme,Lal,F,Forward,Random Forest Regressor,0.162871,0.14627,-0.0166,0.0166,439,448
+Dru Smith,Mia,G,Guard,Random Forest Regressor,0.243243,0.195717,-0.047526,0.047526,295,364
+Duncan Robinson,Det,F,Forward,Random Forest Regressor,0.295862,0.278472,-0.01739,0.01739,203,193
+Duop Reath,Por,C,Center,Random Forest Regressor,0.157556,0.137909,-0.019648,0.019648,448,458
+Dwight Powell,Dal,F-C,Center,Random Forest Regressor,0.19747,0.184167,-0.013303,0.013303,375,376
+Dylan Cardwell,Sac,C,Center,Random Forest Regressor,0.298941,0.247552,-0.05139,0.05139,198,257
+Dylan Harper,San,G,Guard,Random Forest Regressor,0.316486,0.280682,-0.035804,0.035804,163,189
+Dyson Daniels,Atl,G,Guard,Random Forest Regressor,0.404183,0.357108,-0.047075,0.047075,68,102
+E.J. Liddell,Bro,F,Forward,Random Forest Regressor,0.204846,0.194113,-0.010733,0.010733,367,366
+Egor Demin,Bro,G,Guard,Random Forest Regressor,0.27195,0.261516,-0.010434,0.010434,247,222
+Elijah Harkless,Uta,G,Guard,Random Forest Regressor,0.226812,0.224387,-0.002425,0.002425,323,295
+Ethan Thompson,Ind,G,Guard,Random Forest Regressor,0.211405,0.207611,-0.003794,0.003794,352,339
+Evan Mobley,Cle,C,Center,Random Forest Regressor,0.471889,0.423762,-0.048127,0.048127,28,38
+Franz Wagner,Orl,F,Forward,Random Forest Regressor,0.41807,0.403797,-0.014273,0.014273,52,55
+GG Jackson,Mem,F,Forward,Random Forest Regressor,0.312759,0.320218,0.007459,0.007459,170,150
+Gabe Vincent,Lal,G,Guard,Random Forest Regressor,0.158717,0.160673,0.001956,0.001956,445,429
+Garrison Mathews,Ind,G,Guard,Random Forest Regressor,0.186964,0.173566,-0.013398,0.013398,389,401
+Gary Harris,Mil,G,Guard,Random Forest Regressor,0.155878,0.140932,-0.014945,0.014945,450,451
+Gary Payton II,Gol,G,Guard,Random Forest Regressor,0.272428,0.234908,-0.03752,0.03752,245,284
+Gary Trent Jr.,Mil,G,Guard,Random Forest Regressor,0.199093,0.207117,0.008024,0.008024,374,340
+Giannis Antetokounmpo,Mil,F,Forward,Random Forest Regressor,0.577591,0.569776,-0.007815,0.007815,5,3
+Goga Bitadze,Orl,C-F,Center,Random Forest Regressor,0.279151,0.226255,-0.052895,0.052895,229,292
+Gradey Dick,Tor,G-F,Forward,Random Forest Regressor,0.192705,0.175965,-0.01674,0.01674,380,393
+Grant Williams,Cha,F,Forward,Random Forest Regressor,0.239908,0.236793,-0.003115,0.003115,303,277
+Grayson Allen,Pho,G,Guard,Random Forest Regressor,0.371662,0.351177,-0.020485,0.020485,97,112
+Guerschon Yabusele,Nyk,F,Forward,Random Forest Regressor,0.134471,0.140269,0.005798,0.005798,471,452
+Gui Santos,Gol,F,Forward,Random Forest Regressor,0.274164,0.251721,-0.022442,0.022442,238,248
+Harrison Barnes,San,F,Forward,Random Forest Regressor,0.259102,0.243504,-0.015598,0.015598,266,266
+Herbert Jones,Nor,F,Forward,Random Forest Regressor,0.283642,0.268349,-0.015293,0.015293,222,208
+Hugo Gonzalez,Bos,G,Guard,Random Forest Regressor,0.187597,0.186329,-0.001268,0.001268,386,373
+Hunter Tyson,Den,F,Forward,Random Forest Regressor,0.114709,0.118834,0.004125,0.004125,489,479
+Immanuel Quickley,Tor,G,Guard,Random Forest Regressor,0.400369,0.367742,-0.032626,0.032626,72,94
+Isaac Okoro,Chi,F-G,Forward,Random Forest Regressor,0.255124,0.248444,-0.00668,0.00668,269,255
+Isaiah Collier,Uta,G,Guard,Random Forest Regressor,0.324931,0.288792,-0.036138,0.036138,150,182
+Isaiah Crawford,Hou,F,Forward,Random Forest Regressor,0.121503,0.115977,-0.005525,0.005525,483,482
+Isaiah Hartenstein,Okc,C-F,Center,Random Forest Regressor,0.366946,0.334172,-0.032774,0.032774,104,130
+Isaiah Jackson,Ind,F,Forward,Random Forest Regressor,0.25944,0.240633,-0.018807,0.018807,265,272
+Isaiah Joe,Okc,G,Guard,Random Forest Regressor,0.284263,0.248458,-0.035805,0.035805,220,254
+Isaiah Livers,Pho,F,Forward,Random Forest Regressor,0.124386,0.111155,-0.013231,0.013231,480,485
+Isaiah Stewart,Det,F-C,Center,Random Forest Regressor,0.30782,0.277717,-0.030103,0.030103,181,195
+Ivica Zubac,Lac,C,Center,Random Forest Regressor,0.394275,0.391072,-0.003203,0.003203,76,66
+JD Davison,Hou,G,Guard,Random Forest Regressor,0.140741,0.130074,-0.010667,0.010667,464,467
+Ja Morant,Mem,G,Guard,Random Forest Regressor,0.400018,0.392313,-0.007706,0.007706,73,65
+Ja'Kobe Walter,Tor,G,Guard,Random Forest Regressor,0.245261,0.221481,-0.02378,0.02378,293,303
+Jabari Smith Jr.,Hou,F,Forward,Random Forest Regressor,0.37233,0.388063,0.015733,0.015733,96,70
+Jabari Walker,Phi,F,Forward,Random Forest Regressor,0.185708,0.190569,0.004861,0.004861,393,369
+Jaden Hardy,Dal,G,Guard,Random Forest Regressor,0.196601,0.199037,0.002436,0.002436,376,361
+Jaden Ivey,Det,G,Guard,Random Forest Regressor,0.233608,0.215997,-0.017612,0.017612,315,313
+Jaden McDaniels,Min,F,Forward,Random Forest Regressor,0.357052,0.35305,-0.004002,0.004002,117,110
+Jae'Sean Tate,Hou,F,Forward,Random Forest Regressor,0.146709,0.138598,-0.008111,0.008111,458,455
+Jahmai Mashack,Mem,G,Guard,Random Forest Regressor,0.21416,0.20985,-0.004309,0.004309,349,329
+Jaime Jaquez Jr.,Mia,G,Guard,Random Forest Regressor,0.360737,0.342351,-0.018385,0.018385,111,120
+Jake LaRavia,Lal,F,Forward,Random Forest Regressor,0.272749,0.254563,-0.018186,0.018186,244,241
+Jakob Poeltl,Tor,C,Center,Random Forest Regressor,0.350303,0.322645,-0.027659,0.027659,124,146
+Jalen Brunson,Nyk,G,Guard,Random Forest Regressor,0.4718,0.461023,-0.010777,0.010777,29,25
+Jalen Duren,Det,C,Center,Random Forest Regressor,0.472726,0.431247,-0.041479,0.041479,27,32
+Jalen Green,Pho,G,Guard,Random Forest Regressor,0.355704,0.377284,0.02158,0.02158,118,85
+Jalen Johnson,Atl,F,Forward,Random Forest Regressor,0.526836,0.483407,-0.04343,0.04343,9,18
+Jalen Pickett,Den,G,Guard,Random Forest Regressor,0.192268,0.181446,-0.010822,0.010822,382,383
+Jalen Slawson,Ind,F,Forward,Random Forest Regressor,0.30365,0.265356,-0.038295,0.038295,191,217
+Jalen Smith,Chi,F-C,Center,Random Forest Regressor,0.318359,0.291324,-0.027035,0.027035,160,176
+Jalen Suggs,Orl,G,Guard,Random Forest Regressor,0.375469,0.353811,-0.021658,0.021658,92,109
+Jalen Williams,Okc,G-F,Forward,Random Forest Regressor,0.406175,0.372081,-0.034094,0.034094,66,90
+Jalen Wilson,Bro,F,Forward,Random Forest Regressor,0.185678,0.178388,-0.00729,0.00729,394,389
+Jamal Cain,Orl,F,Forward,Random Forest Regressor,0.190667,0.173815,-0.016852,0.016852,383,400
+Jamal Murray,Den,G,Guard,Random Forest Regressor,0.501133,0.468423,-0.032709,0.032709,17,23
+Jamal Shead,Tor,G,Guard,Random Forest Regressor,0.237634,0.22403,-0.013604,0.013604,305,298
+Jamaree Bouyea,Pho,G,Guard,Random Forest Regressor,0.207503,0.182773,-0.02473,0.02473,359,381
+James Harden,Lac,G,Guard,Random Forest Regressor,0.492311,0.488867,-0.003444,0.003444,19,15
+Jamir Watkins,Was,F,Forward,Random Forest Regressor,0.259886,0.247715,-0.012171,0.012171,264,256
+Jamison Battle,Tor,F,Forward,Random Forest Regressor,0.152296,0.146429,-0.005867,0.005867,452,446
+Jarace Walker,Ind,F,Forward,Random Forest Regressor,0.293289,0.279514,-0.013775,0.013775,207,190
+Jared McCain,Phi,G,Guard,Random Forest Regressor,0.203598,0.199847,-0.003751,0.003751,369,359
+Jaren Jackson Jr.,Mem,F-C,Center,Random Forest Regressor,0.417216,0.422582,0.005366,0.005366,54,40
+Jarred Vanderbilt,Lal,F,Forward,Random Forest Regressor,0.209953,0.208554,-0.0014,0.0014,354,336
+Jarrett Allen,Cle,C,Center,Random Forest Regressor,0.418835,0.390934,-0.027901,0.027901,51,67
+Jase Richardson,Orl,G,Guard,Random Forest Regressor,0.171219,0.159059,-0.01216,0.01216,426,432
+Javon Small,Mem,G,Guard,Random Forest Regressor,0.285933,0.261014,-0.024918,0.024918,215,224
+Javonte Green,Det,G,Guard,Random Forest Regressor,0.249761,0.222909,-0.026852,0.026852,286,300
+Jaxson Hayes,Lal,C-F,Center,Random Forest Regressor,0.279548,0.251968,-0.02758,0.02758,227,246
+Jay Huff,Ind,C,Center,Random Forest Regressor,0.317757,0.263871,-0.053886,0.053886,161,219
+Jaylen Brown,Bos,G-F,Forward,Random Forest Regressor,0.509038,0.529966,0.020928,0.020928,14,7
+Jaylen Clark,Min,G,Guard,Random Forest Regressor,0.172856,0.155621,-0.017235,0.017235,421,433
+Jaylen Wells,Mem,F,Forward,Random Forest Regressor,0.28513,0.285031,-9.9e-05,9.9e-05,218,186
+Jaylin Williams,Okc,F,Forward,Random Forest Regressor,0.272893,0.278951,0.006057,0.006057,242,191
+Jaylon Tyson,Cle,G-F,Forward,Random Forest Regressor,0.327014,0.343986,0.016972,0.016972,149,119
+Jayson Tatum,Bos,F-G,Forward,Random Forest Regressor,0.504739,0.424678,-0.080061,0.080061,15,37
+Jeff Green,Hou,F,Forward,Random Forest Regressor,0.125297,0.128651,0.003354,0.003354,478,470
+Jerami Grant,Por,F,Forward,Random Forest Regressor,0.351762,0.394408,0.042645,0.042645,122,64
+Jeremiah Fears,Nor,G,Guard,Random Forest Regressor,0.32941,0.34582,0.01641,0.01641,146,117
+Jeremiah Robinson-Earl,Ind,F,Forward,Random Forest Regressor,0.184052,0.202394,0.018342,0.018342,399,352
+Jeremy Sochan,San,F,Forward,Random Forest Regressor,0.176517,0.175122,-0.001396,0.001396,413,395
+Jericho Sims,Mil,C,Center,Random Forest Regressor,0.235325,0.234343,-0.000982,0.000982,313,285
+Jett Howard,Orl,G,Guard,Random Forest Regressor,0.186444,0.175358,-0.011086,0.011086,390,394
+Jevon Carter,Orl,G,Guard,Random Forest Regressor,0.235605,0.219591,-0.016014,0.016014,311,306
+Jimmy Butler,Gol,F,Forward,Random Forest Regressor,0.456048,0.413923,-0.042125,0.042125,34,48
+Joan Beringer,Min,F,Forward,Random Forest Regressor,0.210031,0.168781,-0.04125,0.04125,353,411
+Jock Landale,Mem,C,Center,Random Forest Regressor,0.324762,0.290891,-0.033871,0.033871,151,178
+Joe Ingles,Min,F-G,Forward,Random Forest Regressor,0.146684,0.110946,-0.035739,0.035739,459,487
+Joel Embiid,Phi,C-F,Center,Random Forest Regressor,0.516132,0.523387,0.007255,0.007255,12,8
+John Collins,Lac,F-C,Center,Random Forest Regressor,0.336148,0.349167,0.013019,0.013019,139,114
+John Konchar,Mem,G,Guard,Random Forest Regressor,0.209285,0.179361,-0.029924,0.029924,358,387
+John Poulakidas,Dal,G,Guard,Random Forest Regressor,0.247911,0.221557,-0.026354,0.026354,289,302
+Johni Broome,Phi,F,Forward,Random Forest Regressor,0.077383,0.070938,-0.006445,0.006445,494,495
+Johnny Furphy,Ind,G,Guard,Random Forest Regressor,0.209699,0.212432,0.002732,0.002732,357,324
+Jonas Valanciunas,Den,C,Center,Random Forest Regressor,0.282781,0.265598,-0.017184,0.017184,223,216
+Jonathan Isaac,Orl,F,Forward,Random Forest Regressor,0.16014,0.148336,-0.011804,0.011804,443,442
+Jonathan Kuminga,Gol,F,Forward,Random Forest Regressor,0.284041,0.303185,0.019145,0.019145,221,165
+Jonathan Mogbo,Tor,F,Forward,Random Forest Regressor,0.137817,0.111651,-0.026166,0.026166,467,484
+Jordan Clarkson,Nyk,G,Guard,Random Forest Regressor,0.216404,0.210981,-0.005423,0.005423,345,325
+Jordan Goodwin,Pho,G,Guard,Random Forest Regressor,0.296053,0.262256,-0.033797,0.033797,201,221
+Jordan Hawkins,Nor,G,Guard,Random Forest Regressor,0.164053,0.168281,0.004228,0.004228,437,412
+Jordan McLaughlin,San,G,Guard,Random Forest Regressor,0.138187,0.118067,-0.02012,0.02012,466,480
+Jordan Miller,Lac,G,Guard,Random Forest Regressor,0.27365,0.251593,-0.022057,0.022057,240,249
+Jordan Poole,Nor,G,Guard,Random Forest Regressor,0.285251,0.311862,0.026611,0.026611,217,155
+Jordan Walsh,Bos,G,Guard,Random Forest Regressor,0.231299,0.21007,-0.021228,0.021228,316,327
+Jose Alvarado,Nor,G,Guard,Random Forest Regressor,0.251109,0.224209,-0.026901,0.026901,279,296
+Josh Giddey,Chi,G,Guard,Random Forest Regressor,0.449153,0.415862,-0.033291,0.033291,40,46
+Josh Green,Cha,G,Guard,Random Forest Regressor,0.175992,0.160681,-0.015311,0.015311,416,428
+Josh Hart,Nyk,G,Guard,Random Forest Regressor,0.36812,0.340534,-0.027586,0.027586,101,121
+Josh Minott,Bos,F,Forward,Random Forest Regressor,0.237047,0.20929,-0.027757,0.027757,306,334
+Josh Okogie,Hou,G,Guard,Random Forest Regressor,0.190497,0.184717,-0.005781,0.005781,384,375
+Jrue Holiday,Por,G,Guard,Random Forest Regressor,0.370438,0.35874,-0.011698,0.011698,99,98
+Julian Champagnie,San,F,Forward,Random Forest Regressor,0.314381,0.285133,-0.029247,0.029247,164,185
+Julian Phillips,Chi,F,Forward,Random Forest Regressor,0.148164,0.139743,-0.008421,0.008421,457,453
+Julian Reese,Was,F,Forward,Random Forest Regressor,0.357581,0.346941,-0.01064,0.01064,116,116
+Julian Strawther,Den,G,Guard,Random Forest Regressor,0.214727,0.204011,-0.010716,0.010716,348,346
+Julius Randle,Min,F-C,Center,Random Forest Regressor,0.435448,0.416957,-0.018491,0.018491,48,44
+Justin Champagnie,Was,G-F,Forward,Random Forest Regressor,0.299606,0.278737,-0.020869,0.020869,197,192
+Justin Edwards,Phi,F,Forward,Random Forest Regressor,0.209891,0.183332,-0.026559,0.026559,355,378
+Jusuf Nurkic,Uta,C,Center,Random Forest Regressor,0.387567,0.336604,-0.050962,0.050962,81,127
+KJ Simpson,Cha,G,Guard,Random Forest Regressor,0.194539,0.18279,-0.011748,0.011748,377,380
+Kam Jones,Ind,G,Guard,Random Forest Regressor,0.17366,0.163039,-0.010621,0.010621,420,425
+Karl-Anthony Towns,Nyk,C-F,Center,Random Forest Regressor,0.472862,0.435485,-0.037377,0.037377,26,30
+Karlo Matkovic,Nor,F-C,Center,Random Forest Regressor,0.250106,0.208356,-0.041749,0.041749,283,337
+Kasparas Jakucionis,Mia,G,Guard,Random Forest Regressor,0.221815,0.194734,-0.027081,0.027081,335,365
+Kawhi Leonard,Lac,F,Forward,Random Forest Regressor,0.557412,0.507279,-0.050133,0.050133,7,9
+Keaton Wallace,Atl,G,Guard,Random Forest Regressor,0.168773,0.147777,-0.020996,0.020996,432,443
+Keegan Murray,Sac,F,Forward,Random Forest Regressor,0.366186,0.354229,-0.011957,0.011957,105,108
+Kel'el Ware,Mia,C,Center,Random Forest Regressor,0.374747,0.33535,-0.039397,0.039397,94,129
+Keldon Johnson,San,F-G,Forward,Random Forest Regressor,0.323694,0.320754,-0.00294,0.00294,155,149
+Kelly Olynyk,San,F-C,Center,Random Forest Regressor,0.166856,0.151572,-0.015283,0.015283,434,436
+Kelly Oubre Jr.,Phi,F-G,Forward,Random Forest Regressor,0.344123,0.357058,0.012936,0.012936,129,103
+Kennedy Chandler,Uta,G,Guard,Random Forest Regressor,0.359742,0.33775,-0.021993,0.021993,114,125
+Kenrich Williams,Okc,G-F,Forward,Random Forest Regressor,0.22488,0.208878,-0.016003,0.016003,330,335
+Kentavious Caldwell-Pope,Mem,G,Guard,Random Forest Regressor,0.240552,0.224923,-0.015629,0.015629,301,294
+Keon Ellis,Sac,G,Guard,Random Forest Regressor,0.207008,0.18002,-0.026987,0.026987,361,385
+Keshad Johnson,Mia,F,Forward,Random Forest Regressor,0.192733,0.168015,-0.024717,0.024717,379,413
+Kevin Durant,Hou,F,Forward,Random Forest Regressor,0.477129,0.474184,-0.002945,0.002945,23,20
+Kevin Huerter,Chi,G-F,Forward,Random Forest Regressor,0.305023,0.27521,-0.029814,0.029814,188,201
+Kevin Love,Uta,F-C,Center,Random Forest Regressor,0.252101,0.249087,-0.003014,0.003014,273,253
+Kevin McCullar Jr.,Nyk,G,Guard,Random Forest Regressor,0.1386,0.131929,-0.006671,0.006671,465,466
+Kevin Porter Jr.,Mil,G-F,Forward,Random Forest Regressor,0.453161,0.415268,-0.037892,0.037892,37,47
+Kevon Looney,Nor,F,Forward,Random Forest Regressor,0.199962,0.162445,-0.037517,0.037517,372,426
+Keyonte George,Uta,G,Guard,Random Forest Regressor,0.442222,0.468303,0.026081,0.026081,44,24
+Khaman Maluach,Pho,C,Center,Random Forest Regressor,0.170222,0.169775,-0.000447,0.000447,427,409
+Khris Middleton,Was,F,Forward,Random Forest Regressor,0.27626,0.263099,-0.013161,0.013161,233,220
+Killian Hayes,Sac,G,Guard,Random Forest Regressor,0.206011,0.18315,-0.022861,0.022861,364,379
+Klay Thompson,Dal,G,Guard,Random Forest Regressor,0.266449,0.245761,-0.020688,0.020688,254,262
+Kobe Brown,Lac,F,Forward,Random Forest Regressor,0.144714,0.138165,-0.006549,0.006549,461,457
+Kobe Bufkin,Lal,G,Guard,Random Forest Regressor,0.123174,0.122591,-0.000582,0.000582,482,473
+Kobe Sanders,Lac,G,Guard,Random Forest Regressor,0.212542,0.212436,-0.000105,0.000105,351,323
+Koby Brea,Pho,G,Guard,Random Forest Regressor,0.168977,0.146965,-0.022012,0.022012,431,445
+Kon Knueppel,Cha,G-F,Forward,Random Forest Regressor,0.381611,0.384115,0.002505,0.002505,84,74
+Kris Dunn,Lac,G,Guard,Random Forest Regressor,0.27283,0.256398,-0.016432,0.016432,243,233
+Kris Murray,Por,F,Forward,Random Forest Regressor,0.222138,0.210901,-0.011237,0.011237,334,326
+Kristaps Porzingis,Atl,F-C,Center,Random Forest Regressor,0.416518,0.380347,-0.036171,0.036171,55,80
+Kyle Anderson,Uta,F-G,Forward,Random Forest Regressor,0.27737,0.252517,-0.024852,0.024852,230,244
+Kyle Filipowski,Uta,C,Center,Random Forest Regressor,0.340199,0.312024,-0.028176,0.028176,135,154
+Kyle Kuzma,Mil,F,Forward,Random Forest Regressor,0.312738,0.332687,0.019949,0.019949,171,132
+Kyle Lowry,Phi,G,Guard,Random Forest Regressor,0.068825,0.076154,0.007328,0.007328,495,494
+Kyshawn George,Was,F,Forward,Random Forest Regressor,0.36417,0.358175,-0.005995,0.005995,110,100
+LJ Cryer,Gol,G,Guard,Random Forest Regressor,0.20515,0.205186,3.7e-05,3.7e-05,366,343
+LaMelo Ball,Cha,G,Guard,Random Forest Regressor,0.444299,0.420743,-0.023556,0.023556,42,41
+Lachlan Olbrich,Chi,C,Center,Random Forest Regressor,0.15762,0.150026,-0.007594,0.007594,447,439
+Landry Shamet,Nyk,G,Guard,Random Forest Regressor,0.24098,0.226405,-0.014575,0.014575,298,291
+Larry Nance Jr.,Cle,F-C,Center,Random Forest Regressor,0.17609,0.165768,-0.010323,0.010323,415,417
+Lauri Markkanen,Uta,F-C,Center,Random Forest Regressor,0.502045,0.496183,-0.005862,0.005862,16,13
+LeBron James,Lal,F,Forward,Random Forest Regressor,0.471522,0.452835,-0.018687,0.018687,30,26
+Leaky Black,Was,F,Forward,Random Forest Regressor,0.257844,0.255338,-0.002506,0.002506,267,236
+Leonard Miller,Chi,F,Forward,Random Forest Regressor,0.321795,0.294197,-0.027598,0.027598,156,173
+Liam McNeeley,Cha,F,Forward,Random Forest Regressor,0.171758,0.174082,0.002324,0.002324,425,399
+Lindy Waters III,San,F,Forward,Random Forest Regressor,0.130431,0.129248,-0.001182,0.001182,474,469
+Lonzo Ball,Cle,G,Guard,Random Forest Regressor,0.230076,0.208096,-0.021979,0.021979,318,338
+Luguentz Dort,Okc,G,Guard,Random Forest Regressor,0.245616,0.236741,-0.008875,0.008875,292,278
+Luka Doncic,Lal,F-G,Forward,Random Forest Regressor,0.63625,0.556751,-0.079498,0.079498,2,4
+Luka Garza,Bos,C,Center,Random Forest Regressor,0.265768,0.235863,-0.029905,0.029905,256,280
+Luke Kennard,Atl,G,Guard,Random Forest Regressor,0.251419,0.212692,-0.038727,0.038727,277,320
+Luke Kornet,San,C-F,Center,Random Forest Regressor,0.297406,0.254804,-0.042601,0.042601,200,240
+Luke Travers,Cle,F,Forward,Random Forest Regressor,0.135001,0.120294,-0.014707,0.014707,470,475
+Malachi Smith,Bro,G,Guard,Random Forest Regressor,0.275564,0.238644,-0.03692,0.03692,234,275
+Malaki Branham,Was,F,Forward,Random Forest Regressor,0.183362,0.164767,-0.018595,0.018595,400,418
+Malevy Leons,Gol,F,Forward,Random Forest Regressor,0.167189,0.151887,-0.015302,0.015302,433,435
+Malik Monk,Sac,G,Guard,Random Forest Regressor,0.288984,0.293412,0.004428,0.004428,211,174
+MarJon Beauchamp,Phi,F,Forward,Random Forest Regressor,0.21981,0.203409,-0.016401,0.016401,337,348
+Marcus Sasser,Det,G,Guard,Random Forest Regressor,0.187362,0.174427,-0.012936,0.012936,388,397
+Marcus Smart,Lal,G,Guard,Random Forest Regressor,0.271983,0.265692,-0.006291,0.006291,246,215
+Mark Williams,Pho,C,Center,Random Forest Regressor,0.365435,0.328824,-0.036611,0.036611,107,139
+Marvin Bagley III,Was,F,Forward,Random Forest Regressor,0.311469,0.288159,-0.023311,0.023311,175,184
+Mason Plumlee,Cha,F-C,Center,Random Forest Regressor,0.169108,0.133107,-0.036001,0.036001,429,464
+Matas Buzelis,Chi,F,Forward,Random Forest Regressor,0.380792,0.383326,0.002535,0.002535,85,77
+Matisse Thybulle,Por,G-F,Forward,Random Forest Regressor,0.254034,0.183432,-0.070602,0.070602,271,377
+Max Christie,Dal,G,Guard,Random Forest Regressor,0.284512,0.29085,0.006337,0.006337,219,179
+Max Strus,Cle,G-F,Forward,Random Forest Regressor,0.294226,0.271693,-0.022533,0.022533,206,203
+Maxi Kleber,Lal,F,Forward,Random Forest Regressor,0.136524,0.119341,-0.017183,0.017183,468,478
+Maxime Raynaud,Sac,C,Center,Random Forest Regressor,0.332324,0.348309,0.015984,0.015984,145,115
+Micah Peavy,Nor,G-F,Forward,Random Forest Regressor,0.172484,0.161442,-0.011041,0.011041,423,427
+Micah Potter,Ind,C,Center,Random Forest Regressor,0.288954,0.257149,-0.031805,0.031805,212,231
+Michael Porter Jr.,Bro,F,Forward,Random Forest Regressor,0.469234,0.487722,0.018489,0.018489,31,16
+Mikal Bridges,Nyk,G-F,Forward,Random Forest Regressor,0.380136,0.359527,-0.020609,0.020609,86,96
+Mike Conley,Min,G,Guard,Random Forest Regressor,0.192785,0.170918,-0.021867,0.021867,378,406
+Miles Bridges,Cha,F,Forward,Random Forest Regressor,0.378629,0.377137,-0.001492,0.001492,88,86
+Miles Kelly,Dal,G,Guard,Random Forest Regressor,0.148791,0.145071,-0.00372,0.00372,456,449
+Miles McBride,Nyk,G,Guard,Random Forest Regressor,0.298517,0.284116,-0.014401,0.014401,199,187
+Mitchell Robinson,Nyk,C-F,Center,Random Forest Regressor,0.328456,0.256283,-0.072173,0.072173,147,234
+Mohamed Diawara,Nyk,F,Forward,Random Forest Regressor,0.157839,0.146973,-0.010866,0.010866,446,444
+Moritz Wagner,Orl,F-C,Center,Random Forest Regressor,0.226302,0.214257,-0.012044,0.012044,327,315
+Moses Moody,Gol,G,Guard,Random Forest Regressor,0.310338,0.303333,-0.007005,0.007005,177,164
+Mouhamed Gueye,Atl,F,Forward,Random Forest Regressor,0.215213,0.200643,-0.014569,0.014569,347,357
+Moussa Cisse,Dal,C,Center,Random Forest Regressor,0.241579,0.224108,-0.017471,0.017471,296,297
+Moussa Diabate,Cha,F,Forward,Random Forest Regressor,0.334737,0.330544,-0.004193,0.004193,141,137
+Myles Turner,Mil,C-F,Center,Random Forest Regressor,0.341305,0.324539,-0.016766,0.016766,132,143
+Myron Gardner,Mia,F,Forward,Random Forest Regressor,0.192275,0.171943,-0.020331,0.020331,381,405
+Nae'Qwan Tomlin,Cle,F,Forward,Random Forest Regressor,0.216486,0.199388,-0.017098,0.017098,344,360
+Naji Marshall,Dal,F,Forward,Random Forest Regressor,0.352284,0.337709,-0.014575,0.014575,121,126
+Nate Williams,Gol,G,Guard,Random Forest Regressor,0.205573,0.206324,0.00075,0.00075,365,341
+Naz Reid,Min,C-F,Center,Random Forest Regressor,0.365997,0.356889,-0.009108,0.009108,106,104
+Neemias Queta,Bos,C,Center,Random Forest Regressor,0.37105,0.339846,-0.031204,0.031204,98,123
+Nic Claxton,Bro,C,Center,Random Forest Regressor,0.367969,0.328745,-0.039224,0.039224,102,140
+Nick Richards,Pho,C,Center,Random Forest Regressor,0.157494,0.178443,0.020948,0.020948,449,388
+Nick Smith Jr.,Lal,G,Guard,Random Forest Regressor,0.184168,0.177662,-0.006506,0.006506,398,391
+Nickeil Alexander-Walker,Atl,G,Guard,Random Forest Regressor,0.41323,0.416644,0.003414,0.003414,60,45
+Nicolas Batum,Lac,G-F,Forward,Random Forest Regressor,0.184868,0.172524,-0.012344,0.012344,397,403
+Nigel Hayes-Davis,Pho,F,Forward,Random Forest Regressor,0.092643,0.094044,0.0014,0.0014,493,493
+Nikola Jokic,Den,C,Center,Random Forest Regressor,0.680209,0.585273,-0.094936,0.094936,1,1
+Nikola Jovic,Mia,F,Forward,Random Forest Regressor,0.224918,0.229535,0.004617,0.004617,329,286
+Nikola Topic,Okc,G,Guard,Random Forest Regressor,0.172296,0.178254,0.005958,0.005958,424,390
+Nikola Vucevic,Chi,C,Center,Random Forest Regressor,0.436248,0.398937,-0.037311,0.037311,47,57
+Nique Clifford,Sac,G,Guard,Random Forest Regressor,0.247182,0.242025,-0.005157,0.005157,290,268
+Noah Clowney,Bro,F-C,Center,Random Forest Regressor,0.294827,0.304351,0.009524,0.009524,205,161
+Noah Penda,Orl,G-F,Forward,Random Forest Regressor,0.180572,0.179749,-0.000822,0.000822,406,386
+Nolan Traore,Bro,G,Guard,Random Forest Regressor,0.227444,0.245239,0.017795,0.017795,322,263
+Norman Powell,Mia,G,Guard,Random Forest Regressor,0.402525,0.396211,-0.006314,0.006314,70,60
+O.G. Anunoby,Nyk,F-G,Forward,Random Forest Regressor,0.391358,0.387956,-0.003402,0.003402,79,71
+Obi Toppin,Ind,F,Forward,Random Forest Regressor,0.306227,0.264338,-0.041889,0.041889,183,218
+Ochai Agbaji,Tor,G,Guard,Random Forest Regressor,0.164853,0.163249,-0.001604,0.001604,436,424
+Olivier-Maxence Prosper,Mem,F,Forward,Random Forest Regressor,0.280752,0.249671,-0.03108,0.03108,225,251
+Onyeka Okongwu,Atl,F-C,Center,Random Forest Regressor,0.412211,0.383401,-0.02881,0.02881,61,76
+Oscar Tshiebwe,Uta,F-C,Center,Random Forest Regressor,0.288218,0.266122,-0.022095,0.022095,214,213
+Oso Ighodaro,Pho,F,Forward,Random Forest Regressor,0.27629,0.251922,-0.024368,0.024368,232,247
+Ousmane Dieng,Mil,F,Forward,Random Forest Regressor,0.282013,0.271502,-0.010511,0.010511,224,204
+P.J. Washington,Dal,F,Forward,Random Forest Regressor,0.365019,0.368196,0.003178,0.003178,109,93
+PJ Hall,Cha,C,Center,Random Forest Regressor,0.225394,0.236544,0.01115,0.01115,328,279
+Paolo Banchero,Orl,F,Forward,Random Forest Regressor,0.455225,0.42986,-0.025365,0.025365,36,35
+Pascal Siakam,Ind,F,Forward,Random Forest Regressor,0.473562,0.485458,0.011896,0.011896,25,17
+Pat Connaughton,Cha,G,Guard,Random Forest Regressor,0.148832,0.139469,-0.009363,0.009363,455,454
+Pat Spencer,Gol,G,Guard,Random Forest Regressor,0.230792,0.219262,-0.01153,0.01153,317,307
+Patrick Williams,Chi,F,Forward,Random Forest Regressor,0.218046,0.220915,0.002869,0.002869,341,305
+Paul George,Phi,F,Forward,Random Forest Regressor,0.41519,0.387886,-0.027304,0.027304,57,72
+Paul Reed,Det,F,Forward,Random Forest Regressor,0.304336,0.258731,-0.045605,0.045605,189,227
+Payton Pritchard,Bos,G,Guard,Random Forest Regressor,0.378446,0.356065,-0.02238,0.02238,89,106
+Pelle Larsson,Mia,G,Guard,Random Forest Regressor,0.291097,0.266961,-0.024137,0.024137,209,211
+Pete Nance,Mil,F,Forward,Random Forest Regressor,0.204185,0.193014,-0.011171,0.011171,368,367
+Peyton Watson,Den,G,Guard,Random Forest Regressor,0.353872,0.352473,-0.0014,0.0014,120,111
+Precious Achiuwa,Sac,F,Forward,Random Forest Regressor,0.323742,0.29621,-0.027531,0.027531,154,171
+Quentin Grimes,Phi,G,Guard,Random Forest Regressor,0.31317,0.332031,0.01886,0.01886,168,133
+Quenton Jackson,Ind,G,Guard,Random Forest Regressor,0.249799,0.22925,-0.020549,0.020549,285,287
+Quinten Post,Gol,C,Center,Random Forest Regressor,0.250088,0.235507,-0.014581,0.014581,284,282
+RJ Barrett,Tor,F-G,Forward,Random Forest Regressor,0.397503,0.394762,-0.002741,0.002741,74,63
+Rasheer Fleming,Pho,F,Forward,Random Forest Regressor,0.17521,0.167744,-0.007466,0.007466,418,415
+RayJ Dennis,Ind,G,Guard,Random Forest Regressor,0.160513,0.163651,0.003138,0.003138,442,422
+Rayan Rupert,Por,G-F,Forward,Random Forest Regressor,0.13554,0.136794,0.001254,0.001254,469,461
+Reed Sheppard,Hou,G,Guard,Random Forest Regressor,0.354421,0.339856,-0.014565,0.014565,119,122
+Rob Dillingham,Min,G,Guard,Random Forest Regressor,0.144511,0.133587,-0.010924,0.010924,462,463
+Robert Williams III,Por,C-F,Center,Random Forest Regressor,0.324376,0.303528,-0.020848,0.020848,153,163
+Ron Harper Jr.,Bos,G-F,Forward,Random Forest Regressor,0.179848,0.163762,-0.016086,0.016086,408,421
+Ronald Holland II,Det,F,Forward,Random Forest Regressor,0.254221,0.244552,-0.009669,0.009669,270,264
+Royce O'Neale,Pho,F,Forward,Random Forest Regressor,0.301526,0.276108,-0.025418,0.025418,194,199
+Rudy Gobert,Min,C,Center,Random Forest Regressor,0.410604,0.359262,-0.051342,0.051342,64,97
+Rui Hachimura,Lal,F,Forward,Random Forest Regressor,0.276738,0.257362,-0.019376,0.019376,231,230
+Russell Westbrook,Sac,G,Guard,Random Forest Regressor,0.372383,0.356434,-0.015949,0.015949,95,105
+Ryan Dunn,Pho,F,Forward,Random Forest Regressor,0.235736,0.221234,-0.014502,0.014502,310,304
+Ryan Kalkbrenner,Cha,C,Center,Random Forest Regressor,0.305263,0.290197,-0.015067,0.015067,184,180
+Ryan Nembhard,Dal,G,Guard,Random Forest Regressor,0.224663,0.213818,-0.010846,0.010846,331,316
+Ryan Rollins,Mil,G,Guard,Random Forest Regressor,0.402949,0.38889,-0.014059,0.014059,69,68
+Saddiq Bey,Nor,G-F,Forward,Random Forest Regressor,0.387148,0.381391,-0.005758,0.005758,82,78
+Sam Hauser,Bos,F,Forward,Random Forest Regressor,0.266581,0.239606,-0.026975,0.026975,253,273
+Sam Merrill,Cle,G,Guard,Random Forest Regressor,0.300302,0.289263,-0.011039,0.011039,196,181
+Sandro Mamukelashvili,Tor,F-C,Center,Random Forest Regressor,0.327768,0.276841,-0.050927,0.050927,148,197
+Santi Aldama,Mem,F-C,Center,Random Forest Regressor,0.377833,0.370816,-0.007017,0.007017,91,92
+Scoot Henderson,Por,G,Guard,Random Forest Regressor,0.305102,0.306712,0.00161,0.00161,187,157
+Scottie Barnes,Tor,F-G,Forward,Random Forest Regressor,0.479838,0.437561,-0.042277,0.042277,21,28
+Scotty Pippen Jr.,Mem,G,Guard,Random Forest Regressor,0.317632,0.275846,-0.041786,0.041786,162,200
+Seth Curry,Gol,G,Guard,Random Forest Regressor,0.217788,0.201745,-0.016043,0.016043,342,354
+Shaedon Sharpe,Por,G,Guard,Random Forest Regressor,0.381768,0.395457,0.013689,0.013689,83,61
+Shai Gilgeous-Alexander,Okc,G,Guard,Random Forest Regressor,0.602467,0.550624,-0.051844,0.051844,4,5
+Sharife Cooper,Was,G,Guard,Random Forest Regressor,0.229407,0.213294,-0.016114,0.016114,320,318
+Sidy Cissoko,Por,G,Guard,Random Forest Regressor,0.185194,0.18264,-0.002554,0.002554,395,382
+Simone Fontecchio,Mia,F,Forward,Random Forest Regressor,0.244575,0.217625,-0.026949,0.026949,294,310
+Sion James,Cha,G,Guard,Random Forest Regressor,0.202439,0.202655,0.000216,0.000216,371,349
+Spencer Jones,Den,F,Forward,Random Forest Regressor,0.223835,0.204837,-0.018998,0.018998,332,344
+Stephen Curry,Gol,G,Guard,Random Forest Regressor,0.479698,0.502373,0.022674,0.022674,22,11
+Stephon Castle,San,G,Guard,Random Forest Regressor,0.396481,0.374799,-0.021682,0.021682,75,88
+Steven Adams,Hou,C,Center,Random Forest Regressor,0.27115,0.256439,-0.014711,0.014711,249,232
+Svi Mykhailiuk,Uta,G-F,Forward,Random Forest Regressor,0.24917,0.228154,-0.021016,0.021016,287,288
+T.J. McConnell,Ind,G,Guard,Random Forest Regressor,0.312528,0.255009,-0.057519,0.057519,173,238
+Taelon Peter,Ind,G,Guard,Random Forest Regressor,0.176098,0.163897,-0.012201,0.012201,414,420
+Taj Gibson,Mem,F,Forward,Random Forest Regressor,0.170037,0.16429,-0.005747,0.005747,428,419
+Tari Eason,Hou,F,Forward,Random Forest Regressor,0.308674,0.288413,-0.020262,0.020262,179,183
+Taurean Prince,Mil,F,Forward,Random Forest Regressor,0.248012,0.23523,-0.012782,0.012782,288,283
+Taylor Hendricks,Uta,F,Forward,Random Forest Regressor,0.187381,0.192052,0.004671,0.004671,387,368
+Terance Mann,Bro,G-F,Forward,Random Forest Regressor,0.236484,0.227262,-0.009222,0.009222,307,289
+Terrence Shannon Jr.,Min,G-F,Forward,Random Forest Regressor,0.175465,0.17211,-0.003354,0.003354,417,404
+Thomas Bryant,Cle,C-F,Center,Random Forest Regressor,0.233805,0.204636,-0.029169,0.029169,314,345
+Tidjane Salaun,Cha,F,Forward,Random Forest Regressor,0.21946,0.209324,-0.010135,0.010135,338,333
+Tim Hardaway Jr.,Den,G-F,Forward,Random Forest Regressor,0.2952,0.292427,-0.002773,0.002773,204,175
+Tobias Harris,Det,F,Forward,Random Forest Regressor,0.340611,0.338203,-0.002407,0.002407,134,124
+Tolu Smith,Det,F,Forward,Random Forest Regressor,0.182973,0.189596,0.006622,0.006622,401,370
+Tony Bradley,Ind,C-F,Center,Random Forest Regressor,0.176789,0.185079,0.00829,0.00829,412,374
+Toumani Camara,Por,F,Forward,Random Forest Regressor,0.324629,0.362816,0.038187,0.038187,152,95
+Trae Young,Atl,G,Guard,Random Forest Regressor,0.411689,0.397082,-0.014607,0.014607,63,58
+Trayce Jackson-Davis,Gol,F,Forward,Random Forest Regressor,0.206229,0.197298,-0.008931,0.008931,362,362
+Tre Johnson,Was,G,Guard,Random Forest Regressor,0.269292,0.276511,0.007218,0.007218,250,198
+Tre Jones,Chi,G,Guard,Random Forest Regressor,0.370038,0.334084,-0.035955,0.035955,100,131
+Tre Mann,Cha,G,Guard,Random Forest Regressor,0.180047,0.170181,-0.009866,0.009866,407,408
+Trendon Watford,Phi,G-F,Forward,Random Forest Regressor,0.223753,0.217251,-0.006502,0.006502,333,311
+Trey Jemison,Nyk,C,Center,Random Forest Regressor,0.102301,0.103564,0.001263,0.001263,492,492
+Trey Murphy III,Nor,F,Forward,Random Forest Regressor,0.458487,0.42881,-0.029677,0.029677,33,36
+Tristan Vukcevic,Was,F,Forward,Random Forest Regressor,0.266044,0.24636,-0.019684,0.019684,255,259
+Tristan da Silva,Orl,F,Forward,Random Forest Regressor,0.274353,0.253829,-0.020524,0.020524,236,242
+Ty Jerome,Mem,G-F,Forward,Random Forest Regressor,0.443846,0.413637,-0.030209,0.030209,43,49
+TyTy Washington Jr.,Lac,G,Guard,Random Forest Regressor,0.131922,0.105859,-0.026062,0.026062,473,490
+Tyler Burton,Mem,F,Forward,Random Forest Regressor,0.273852,0.260827,-0.013025,0.013025,239,225
+Tyler Herro,Mia,G,Guard,Random Forest Regressor,0.414875,0.408198,-0.006676,0.006676,58,52
+Tyler Kolek,Nyk,G,Guard,Random Forest Regressor,0.186148,0.165937,-0.020212,0.020212,391,416
+Tyler Smith,Dal,F,Forward,Random Forest Regressor,0.177038,0.186755,0.009717,0.009717,410,372
+Tyrese Martin,Bro,F,Forward,Random Forest Regressor,0.221161,0.212761,-0.0084,0.0084,336,319
+Tyrese Maxey,Phi,G,Guard,Random Forest Regressor,0.562733,0.492813,-0.069919,0.069919,6,14
+Tyrese Proctor,Cle,G,Guard,Random Forest Regressor,0.188833,0.174932,-0.013901,0.013901,385,396
+Tyson Etienne,Bro,G,Guard,Random Forest Regressor,0.218147,0.202599,-0.015548,0.015548,340,350
+Tyus Jones,Orl,G,Guard,Random Forest Regressor,0.161717,0.146317,-0.015399,0.015399,441,447
+VJ Edgecombe,Phi,G,Guard,Random Forest Regressor,0.39159,0.383524,-0.008066,0.008066,78,75
+Victor Wembanyama,San,F-C,Center,Random Forest Regressor,0.625763,0.574771,-0.050992,0.050992,3,2
+Vince Williams Jr.,Mem,G,Guard,Random Forest Regressor,0.260433,0.252394,-0.008039,0.008039,260,245
+Vit Krejci,Atl,G,Guard,Random Forest Regressor,0.256476,0.227133,-0.029343,0.029343,268,290
+Walter Clayton Jr.,Uta,G,Guard,Random Forest Regressor,0.215266,0.209603,-0.005662,0.005662,346,331
+Wendell Carter Jr.,Orl,C-F,Center,Random Forest Regressor,0.338454,0.324441,-0.014013,0.014013,136,144
+Will Richard,Gol,G,Guard,Random Forest Regressor,0.226655,0.201525,-0.02513,0.02513,324,355
+Will Riley,Was,F,Forward,Random Forest Regressor,0.251999,0.24611,-0.005889,0.005889,274,260
+Yang Hansen,Por,C,Center,Random Forest Regressor,0.104769,0.120229,0.01546,0.01546,491,476
+Yanic Konan Niederhauser,Lac,C,Center,Random Forest Regressor,0.199804,0.195842,-0.003962,0.003962,373,363
+Yuki Kawamura,Chi,G,Guard,Random Forest Regressor,0.162875,0.148875,-0.014,0.014,438,441
+Yves Missi,Nor,C,Center,Random Forest Regressor,0.264467,0.241615,-0.022852,0.022852,257,270
+Zaccharie Risacher,Atl,F,Forward,Random Forest Regressor,0.27472,0.258645,-0.016075,0.016075,235,228
+Zach Collins,Chi,F-C,Center,Random Forest Regressor,0.291703,0.277494,-0.014209,0.014209,208,196
+Zach Edey,Mem,C,Center,Random Forest Regressor,0.412082,0.396831,-0.015251,0.015251,62,59
+Zach LaVine,Sac,G,Guard,Random Forest Regressor,0.348041,0.380885,0.032843,0.032843,126,79
+Zeke Nnaji,Den,F-C,Center,Random Forest Regressor,0.173731,0.168862,-0.004869,0.004869,419,410
+Ziaire Williams,Bro,F,Forward,Random Forest Regressor,0.27361,0.254875,-0.018735,0.018735,241,239
+Zion Williamson,Nor,F,Forward,Random Forest Regressor,0.438502,0.423137,-0.015365,0.015365,45,39

@@ -1,0 +1,14 @@
+feature,meaning,usage
+ppg,Points per game,"score, classification, clustering"
+rpg,Rebounds per game,"score, classification, clustering"
+apg,Assists per game,"score, classification, clustering"
+spg,Steals per game,"score, classification, clustering"
+bpg,Blocks per game,"score, classification, clustering"
+tov_pg,Turnovers per game,"score penalty, classification, clustering"
+pts_per_min,Scoring efficiency by playing time,"score, classification, clustering"
+assist_turnover_ratio,Playmaking control proxy,"classification, clustering"
+shooting_efficiency,Effective or field-goal shooting efficiency,"score, classification, clustering"
+three_point_rate,Three-point attempts per game or share of attempts,"classification, clustering"
+position_group,Broad position label derived from raw pos using C > F > G priority,classification target
+best_player_score,Transparent weighted composite score for ranking,ranking only
+elite_player,Top 25 percent by best_player_score,ranking label only

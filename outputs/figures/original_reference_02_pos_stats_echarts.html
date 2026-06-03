@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Position Stats ECharts</title>
+  <script src="https://cdn.jsdelivr.net/npm/echarts/dist/echarts.min.js"></script>
+</head>
+<body>
+  <div id="main" style="width: 100%; height: 600px;"></div>
+  <script type="text/javascript">
+    var chartDom = document.getElementById('main');
+    var myChart = echarts.init(chartDom);
+    var option = {
+    "tooltip": {
+        "trigger": "axis"
+    },
+    "legend": {
+        "data": [
+            "pos_avg_points",
+            "pos_avg_rebounds",
+            "pos_avg_assists"
+        ]
+    },
+    "xAxis": {
+        "type": "category",
+        "data": [
+            "C",
+            "F",
+            "G",
+            "PF",
+            "PG",
+            "SF",
+            "SG",
+            "Unknown"
+        ]
+    },
+    "yAxis": {
+        "type": "value"
+    },
+    "series": [
+        {
+            "name": "pos_avg_points",
+            "type": "bar",
+            "data": [
+                8.5006,
+                5.5412,
+                4.5874,
+                9.74,
+                12.2122,
+                10.7422,
+                11.409,
+                0.0
+            ]
+        },
+        {
+            "name": "pos_avg_rebounds",
+            "type": "bar",
+            "data": [
+                5.5996,
+                2.8008,
+                1.7334,
+                4.8623,
+                2.9792,
+                3.6548,
+                3.0925,
+                1.0
+            ]
+        },
+        {
+            "name": "pos_avg_assists",
+            "type": "bar",
+            "data": [
+                1.2861,
+                1.0173,
+                1.2592,
+                1.7973,
+                4.2415,
+                1.9393,
+                2.6427,
+                0.3
+            ]
+        }
+    ]
+};
+    myChart.setOption(option);
+  </script>
+</body>
+</html>

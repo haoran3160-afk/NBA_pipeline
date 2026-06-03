@@ -1,0 +1,1486 @@
+player,team,pos,position_group,model,actual_position_group,predicted_position_group,correct
+A.J. Green,Mil,G,Guard,Logistic Regression,Guard,Guard,True
+A.J. Lawson,Tor,G,Guard,Logistic Regression,Guard,Forward,False
+AJ Johnson,Was,G,Guard,Logistic Regression,Guard,Guard,True
+Aaron Gordon,Den,F,Forward,Logistic Regression,Forward,Forward,True
+Aaron Holiday,Hou,G,Guard,Logistic Regression,Guard,Guard,True
+Aaron Nesmith,Ind,G-F,Forward,Logistic Regression,Forward,Forward,True
+Aaron Wiggins,Okc,G,Guard,Logistic Regression,Guard,Forward,False
+Ace Bailey,Uta,F,Forward,Logistic Regression,Forward,Forward,True
+Adem Bona,Phi,F,Forward,Logistic Regression,Forward,Center,False
+Adou Thiero,Lal,G,Guard,Logistic Regression,Guard,Forward,False
+Ajay Mitchell,Okc,G,Guard,Logistic Regression,Guard,Guard,True
+Al Horford,Gol,C-F,Center,Logistic Regression,Center,Center,True
+Alex Caruso,Okc,G,Guard,Logistic Regression,Guard,Guard,True
+Alexandre Sarr,Was,C,Center,Logistic Regression,Center,Center,True
+Alijah Martin,Tor,G,Guard,Logistic Regression,Guard,Guard,True
+Alperen Sengun,Hou,C,Center,Logistic Regression,Center,Forward,False
+Amari Williams,Bos,F-C,Center,Logistic Regression,Center,Center,True
+Amen Thompson,Hou,G-F,Forward,Logistic Regression,Forward,Forward,True
+Amir Coffey,Mil,G-F,Forward,Logistic Regression,Forward,Forward,True
+Andre Drummond,Phi,C,Center,Logistic Regression,Center,Center,True
+Andre Jackson Jr.,Mil,G,Guard,Logistic Regression,Guard,Guard,True
+Andrew Nembhard,Ind,G-F,Forward,Logistic Regression,Forward,Guard,False
+Andrew Wiggins,Mia,F,Forward,Logistic Regression,Forward,Forward,True
+Anfernee Simons,Bos,G,Guard,Logistic Regression,Guard,Guard,True
+Anthony Black,Orl,G,Guard,Logistic Regression,Guard,Guard,True
+Anthony Davis,Dal,F-C,Center,Logistic Regression,Center,Center,True
+Anthony Edwards,Min,G,Guard,Logistic Regression,Guard,Forward,False
+Anthony Gill,Was,F,Forward,Logistic Regression,Forward,Forward,True
+Antonio Reeves,Cha,G,Guard,Logistic Regression,Guard,Forward,False
+Ariel Hukporti,Nyk,C,Center,Logistic Regression,Center,Center,True
+Asa Newell,Atl,F,Forward,Logistic Regression,Forward,Forward,True
+Ausar Thompson,Det,G-F,Forward,Logistic Regression,Forward,Forward,True
+Austin Reaves,Lal,G,Guard,Logistic Regression,Guard,Guard,True
+Ayo Dosunmu,Chi,G,Guard,Logistic Regression,Guard,Guard,True
+Bam Adebayo,Mia,C-F,Center,Logistic Regression,Center,Forward,False
+Baylor Scheierman,Bos,G,Guard,Logistic Regression,Guard,Forward,False
+Ben Saraf,Bro,G,Guard,Logistic Regression,Guard,Guard,True
+Ben Sheppard,Ind,G,Guard,Logistic Regression,Guard,Guard,True
+Bennedict Mathurin,Ind,G-F,Forward,Logistic Regression,Forward,Forward,True
+Bez Mbeng,Uta,G,Guard,Logistic Regression,Guard,Guard,True
+Bilal Coulibaly,Was,G,Guard,Logistic Regression,Guard,Forward,False
+Bismack Biyombo,San,C,Center,Logistic Regression,Center,Center,True
+Blake Hinson,Uta,F,Forward,Logistic Regression,Forward,Forward,True
+Blake Wesley,Por,G,Guard,Logistic Regression,Guard,Guard,True
+Bobby Portis,Mil,F,Forward,Logistic Regression,Forward,Forward,True
+Bobi Klintman,Det,F,Forward,Logistic Regression,Forward,Forward,True
+Bogdan Bogdanovic,Lac,G,Guard,Logistic Regression,Guard,Guard,True
+Bones Hyland,Min,G,Guard,Logistic Regression,Guard,Guard,True
+Branden Carlson,Okc,C,Center,Logistic Regression,Center,Center,True
+Brandin Podziemski,Gol,G,Guard,Logistic Regression,Guard,Guard,True
+Brandon Ingram,Tor,F,Forward,Logistic Regression,Forward,Forward,True
+Brandon Miller,Cha,F,Forward,Logistic Regression,Forward,Forward,True
+Brandon Williams,Dal,G,Guard,Logistic Regression,Guard,Guard,True
+Brice Sensabaugh,Uta,F,Forward,Logistic Regression,Forward,Guard,False
+Bronny James,Lal,G,Guard,Logistic Regression,Guard,Guard,True
+Brook Lopez,Lac,C,Center,Logistic Regression,Center,Forward,False
+Brooks Barnhizer,Okc,G,Guard,Logistic Regression,Guard,Forward,False
+Bruce Brown,Den,G-F,Forward,Logistic Regression,Forward,Guard,False
+Bryce McGowens,Nor,G,Guard,Logistic Regression,Guard,Guard,True
+Bub Carrington,Was,G,Guard,Logistic Regression,Guard,Guard,True
+Buddy Hield,Gol,G,Guard,Logistic Regression,Guard,Forward,False
+CJ McCollum,Atl,G,Guard,Logistic Regression,Guard,Guard,True
+Cade Cunningham,Det,G,Guard,Logistic Regression,Guard,Guard,True
+Caleb Love,Por,G,Guard,Logistic Regression,Guard,Guard,True
+Caleb Martin,Dal,F,Forward,Logistic Regression,Forward,Forward,True
+Cam Christie,Lac,G,Guard,Logistic Regression,Guard,Guard,True
+Cam Spencer,Mem,G,Guard,Logistic Regression,Guard,Guard,True
+Cam Thomas,Bro,G,Guard,Logistic Regression,Guard,Guard,True
+Cam Whitmore,Was,F,Forward,Logistic Regression,Forward,Forward,True
+Cameron Johnson,Den,F,Forward,Logistic Regression,Forward,Forward,True
+Cameron Payne,Phi,G,Guard,Logistic Regression,Guard,Guard,True
+Caris LeVert,Det,G,Guard,Logistic Regression,Guard,Guard,True
+Carter Bryant,San,F,Forward,Logistic Regression,Forward,Forward,True
+Cason Wallace,Okc,G,Guard,Logistic Regression,Guard,Guard,True
+Cedric Coward,Mem,G,Guard,Logistic Regression,Guard,Forward,False
+Chaney Johnson,Bro,G-F,Forward,Logistic Regression,Forward,Center,False
+Chaz Lanier,Det,G,Guard,Logistic Regression,Guard,Guard,True
+Chet Holmgren,Okc,C-F,Center,Logistic Regression,Center,Center,True
+Chris Paul,Lac,G,Guard,Logistic Regression,Guard,Guard,True
+Chris Youngblood,Okc,G,Guard,Logistic Regression,Guard,Forward,False
+Christian Braun,Den,G,Guard,Logistic Regression,Guard,Forward,False
+Christian Koloko,Atl,C,Center,Logistic Regression,Center,Center,True
+Clint Capela,Hou,C,Center,Logistic Regression,Center,Center,True
+Coby White,Chi,G,Guard,Logistic Regression,Guard,Guard,True
+Cody Williams,Uta,F,Forward,Logistic Regression,Forward,Guard,False
+Cole Anthony,Mil,G,Guard,Logistic Regression,Guard,Guard,True
+Collin Gillespie,Pho,G,Guard,Logistic Regression,Guard,Guard,True
+Collin Murray-Boyles,Tor,F,Forward,Logistic Regression,Forward,Forward,True
+Collin Sexton,Cha,G,Guard,Logistic Regression,Guard,Guard,True
+Cooper Flagg,Dal,F,Forward,Logistic Regression,Forward,Forward,True
+Corey Kispert,Atl,F,Forward,Logistic Regression,Forward,Forward,True
+Cormac Ryan,Mil,G,Guard,Logistic Regression,Guard,Guard,True
+Craig Porter,Cle,G,Guard,Logistic Regression,Guard,Guard,True
+Curtis Jones,Den,G,Guard,Logistic Regression,Guard,Guard,True
+D'Angelo Russell,Dal,G,Guard,Logistic Regression,Guard,Guard,True
+DaRon Holmes II,Den,F,Forward,Logistic Regression,Forward,Center,False
+Daeqwon Plowden,Sac,G-F,Forward,Logistic Regression,Forward,Forward,True
+Dalen Terry,Chi,F,Forward,Logistic Regression,Forward,Guard,False
+Dalton Knecht,Lal,F,Forward,Logistic Regression,Forward,Forward,True
+Daniel Gafford,Dal,F-C,Center,Logistic Regression,Center,Center,True
+Daniss Jenkins,Det,G,Guard,Logistic Regression,Guard,Guard,True
+Danny Wolf,Bro,F,Forward,Logistic Regression,Forward,Forward,True
+Darius Garland,Cle,G,Guard,Logistic Regression,Guard,Guard,True
+David Jones Garcia,San,F,Forward,Logistic Regression,Forward,Guard,False
+Davion Mitchell,Mia,G,Guard,Logistic Regression,Guard,Guard,True
+Day'Ron Sharpe,Bro,C,Center,Logistic Regression,Center,Center,True
+De'Aaron Fox,San,G,Guard,Logistic Regression,Guard,Guard,True
+De'Andre Hunter,Cle,F-G,Forward,Logistic Regression,Forward,Forward,True
+De'Anthony Melton,Gol,G,Guard,Logistic Regression,Guard,Guard,True
+DeAndre Jordan,Nor,C,Center,Logistic Regression,Center,Center,True
+DeJon Jarreau,Mem,G,Guard,Logistic Regression,Guard,Center,False
+DeMar DeRozan,Sac,G-F,Forward,Logistic Regression,Forward,Guard,False
+Dean Wade,Cle,F-C,Center,Logistic Regression,Center,Forward,False
+Deandre Ayton,Lal,C,Center,Logistic Regression,Center,Center,True
+Dejounte Murray,Nor,G,Guard,Logistic Regression,Guard,Guard,True
+Deni Avdija,Por,F,Forward,Logistic Regression,Forward,Forward,True
+Dennis Schroder,Sac,G,Guard,Logistic Regression,Guard,Guard,True
+Derik Queen,Nor,C,Center,Logistic Regression,Center,Forward,False
+Derrick Jones Jr.,Lac,F,Forward,Logistic Regression,Forward,Forward,True
+Derrick White,Bos,G,Guard,Logistic Regression,Guard,Forward,False
+Desmond Bane,Orl,G,Guard,Logistic Regression,Guard,Guard,True
+Devin Booker,Pho,G,Guard,Logistic Regression,Guard,Guard,True
+Devin Carter,Sac,G,Guard,Logistic Regression,Guard,Guard,True
+Devin Vassell,San,G-F,Forward,Logistic Regression,Forward,Guard,False
+Dillon Brooks,Pho,G-F,Forward,Logistic Regression,Forward,Guard,False
+Domantas Sabonis,Sac,F-C,Center,Logistic Regression,Center,Center,True
+Dominick Barlow,Phi,F,Forward,Logistic Regression,Forward,Forward,True
+Donovan Clingan,Por,C,Center,Logistic Regression,Center,Center,True
+Donovan Mitchell,Cle,G,Guard,Logistic Regression,Guard,Guard,True
+Donte DiVincenzo,Min,G,Guard,Logistic Regression,Guard,Guard,True
+Dorian Finney-Smith,Hou,F,Forward,Logistic Regression,Forward,Forward,True
+Doug McDermott,Sac,F,Forward,Logistic Regression,Forward,Forward,True
+Drake Powell,Bro,G-F,Forward,Logistic Regression,Forward,Guard,False
+Draymond Green,Gol,F,Forward,Logistic Regression,Forward,Forward,True
+Drew Eubanks,Sac,F-C,Center,Logistic Regression,Center,Center,True
+Drew Timme,Lal,F,Forward,Logistic Regression,Forward,Guard,False
+Dru Smith,Mia,G,Guard,Logistic Regression,Guard,Guard,True
+Duncan Robinson,Det,F,Forward,Logistic Regression,Forward,Forward,True
+Duop Reath,Por,C,Center,Logistic Regression,Center,Forward,False
+Dwight Powell,Dal,F-C,Center,Logistic Regression,Center,Center,True
+Dylan Cardwell,Sac,C,Center,Logistic Regression,Center,Center,True
+Dylan Harper,San,G,Guard,Logistic Regression,Guard,Guard,True
+Dyson Daniels,Atl,G,Guard,Logistic Regression,Guard,Guard,True
+E.J. Liddell,Bro,F,Forward,Logistic Regression,Forward,Center,False
+Egor Demin,Bro,G,Guard,Logistic Regression,Guard,Guard,True
+Elijah Harkless,Uta,G,Guard,Logistic Regression,Guard,Guard,True
+Ethan Thompson,Ind,G,Guard,Logistic Regression,Guard,Guard,True
+Evan Mobley,Cle,C,Center,Logistic Regression,Center,Center,True
+Franz Wagner,Orl,F,Forward,Logistic Regression,Forward,Guard,False
+GG Jackson,Mem,F,Forward,Logistic Regression,Forward,Forward,True
+Gabe Vincent,Lal,G,Guard,Logistic Regression,Guard,Guard,True
+Garrison Mathews,Ind,G,Guard,Logistic Regression,Guard,Forward,False
+Gary Harris,Mil,G,Guard,Logistic Regression,Guard,Guard,True
+Gary Payton II,Gol,G,Guard,Logistic Regression,Guard,Forward,False
+Gary Trent Jr.,Mil,G,Guard,Logistic Regression,Guard,Guard,True
+Giannis Antetokounmpo,Mil,F,Forward,Logistic Regression,Forward,Center,False
+Goga Bitadze,Orl,C-F,Center,Logistic Regression,Center,Center,True
+Gradey Dick,Tor,G-F,Forward,Logistic Regression,Forward,Guard,False
+Grant Williams,Cha,F,Forward,Logistic Regression,Forward,Forward,True
+Grayson Allen,Pho,G,Guard,Logistic Regression,Guard,Guard,True
+Guerschon Yabusele,Nyk,F,Forward,Logistic Regression,Forward,Forward,True
+Gui Santos,Gol,F,Forward,Logistic Regression,Forward,Guard,False
+Harrison Barnes,San,F,Forward,Logistic Regression,Forward,Forward,True
+Herbert Jones,Nor,F,Forward,Logistic Regression,Forward,Guard,False
+Hugo Gonzalez,Bos,G,Guard,Logistic Regression,Guard,Forward,False
+Hunter Tyson,Den,F,Forward,Logistic Regression,Forward,Forward,True
+Immanuel Quickley,Tor,G,Guard,Logistic Regression,Guard,Guard,True
+Isaac Okoro,Chi,F-G,Forward,Logistic Regression,Forward,Forward,True
+Isaiah Collier,Uta,G,Guard,Logistic Regression,Guard,Guard,True
+Isaiah Crawford,Hou,F,Forward,Logistic Regression,Forward,Forward,True
+Isaiah Hartenstein,Okc,C-F,Center,Logistic Regression,Center,Center,True
+Isaiah Jackson,Ind,F,Forward,Logistic Regression,Forward,Center,False
+Isaiah Joe,Okc,G,Guard,Logistic Regression,Guard,Guard,True
+Isaiah Livers,Pho,F,Forward,Logistic Regression,Forward,Forward,True
+Isaiah Stewart,Det,F-C,Center,Logistic Regression,Center,Center,True
+Ivica Zubac,Lac,C,Center,Logistic Regression,Center,Center,True
+JD Davison,Hou,G,Guard,Logistic Regression,Guard,Guard,True
+Ja Morant,Mem,G,Guard,Logistic Regression,Guard,Guard,True
+Ja'Kobe Walter,Tor,G,Guard,Logistic Regression,Guard,Guard,True
+Jabari Smith Jr.,Hou,F,Forward,Logistic Regression,Forward,Forward,True
+Jabari Walker,Phi,F,Forward,Logistic Regression,Forward,Forward,True
+Jaden Hardy,Dal,G,Guard,Logistic Regression,Guard,Guard,True
+Jaden Ivey,Det,G,Guard,Logistic Regression,Guard,Guard,True
+Jaden McDaniels,Min,F,Forward,Logistic Regression,Forward,Forward,True
+Jae'Sean Tate,Hou,F,Forward,Logistic Regression,Forward,Forward,True
+Jahmai Mashack,Mem,G,Guard,Logistic Regression,Guard,Guard,True
+Jaime Jaquez Jr.,Mia,G,Guard,Logistic Regression,Guard,Guard,True
+Jake LaRavia,Lal,F,Forward,Logistic Regression,Forward,Forward,True
+Jakob Poeltl,Tor,C,Center,Logistic Regression,Center,Center,True
+Jalen Brunson,Nyk,G,Guard,Logistic Regression,Guard,Guard,True
+Jalen Duren,Det,C,Center,Logistic Regression,Center,Center,True
+Jalen Green,Pho,G,Guard,Logistic Regression,Guard,Guard,True
+Jalen Johnson,Atl,F,Forward,Logistic Regression,Forward,Forward,True
+Jalen Pickett,Den,G,Guard,Logistic Regression,Guard,Guard,True
+Jalen Slawson,Ind,F,Forward,Logistic Regression,Forward,Forward,True
+Jalen Smith,Chi,F-C,Center,Logistic Regression,Center,Center,True
+Jalen Suggs,Orl,G,Guard,Logistic Regression,Guard,Guard,True
+Jalen Williams,Okc,G-F,Forward,Logistic Regression,Forward,Guard,False
+Jalen Wilson,Bro,F,Forward,Logistic Regression,Forward,Guard,False
+Jamal Cain,Orl,F,Forward,Logistic Regression,Forward,Forward,True
+Jamal Murray,Den,G,Guard,Logistic Regression,Guard,Guard,True
+Jamal Shead,Tor,G,Guard,Logistic Regression,Guard,Guard,True
+Jamaree Bouyea,Pho,G,Guard,Logistic Regression,Guard,Guard,True
+James Harden,Lac,G,Guard,Logistic Regression,Guard,Guard,True
+Jamir Watkins,Was,F,Forward,Logistic Regression,Forward,Forward,True
+Jamison Battle,Tor,F,Forward,Logistic Regression,Forward,Forward,True
+Jarace Walker,Ind,F,Forward,Logistic Regression,Forward,Forward,True
+Jared McCain,Phi,G,Guard,Logistic Regression,Guard,Guard,True
+Jaren Jackson Jr.,Mem,F-C,Center,Logistic Regression,Center,Forward,False
+Jarred Vanderbilt,Lal,F,Forward,Logistic Regression,Forward,Forward,True
+Jarrett Allen,Cle,C,Center,Logistic Regression,Center,Center,True
+Jase Richardson,Orl,G,Guard,Logistic Regression,Guard,Guard,True
+Javon Small,Mem,G,Guard,Logistic Regression,Guard,Guard,True
+Javonte Green,Det,G,Guard,Logistic Regression,Guard,Forward,False
+Jaxson Hayes,Lal,C-F,Center,Logistic Regression,Center,Center,True
+Jay Huff,Ind,C,Center,Logistic Regression,Center,Center,True
+Jaylen Brown,Bos,G-F,Forward,Logistic Regression,Forward,Forward,True
+Jaylen Clark,Min,G,Guard,Logistic Regression,Guard,Guard,True
+Jaylen Wells,Mem,F,Forward,Logistic Regression,Forward,Guard,False
+Jaylin Williams,Okc,F,Forward,Logistic Regression,Forward,Center,False
+Jaylon Tyson,Cle,G-F,Forward,Logistic Regression,Forward,Forward,True
+Jayson Tatum,Bos,F-G,Forward,Logistic Regression,Forward,Forward,True
+Jeff Green,Hou,F,Forward,Logistic Regression,Forward,Forward,True
+Jerami Grant,Por,F,Forward,Logistic Regression,Forward,Forward,True
+Jeremiah Fears,Nor,G,Guard,Logistic Regression,Guard,Guard,True
+Jeremiah Robinson-Earl,Ind,F,Forward,Logistic Regression,Forward,Center,False
+Jeremy Sochan,San,F,Forward,Logistic Regression,Forward,Forward,True
+Jericho Sims,Mil,C,Center,Logistic Regression,Center,Center,True
+Jett Howard,Orl,G,Guard,Logistic Regression,Guard,Forward,False
+Jevon Carter,Orl,G,Guard,Logistic Regression,Guard,Guard,True
+Jimmy Butler,Gol,F,Forward,Logistic Regression,Forward,Guard,False
+Joan Beringer,Min,F,Forward,Logistic Regression,Forward,Center,False
+Jock Landale,Mem,C,Center,Logistic Regression,Center,Center,True
+Joe Ingles,Min,F-G,Forward,Logistic Regression,Forward,Center,False
+Joel Embiid,Phi,C-F,Center,Logistic Regression,Center,Center,True
+John Collins,Lac,F-C,Center,Logistic Regression,Center,Forward,False
+John Konchar,Mem,G,Guard,Logistic Regression,Guard,Forward,False
+John Poulakidas,Dal,G,Guard,Logistic Regression,Guard,Forward,False
+Johni Broome,Phi,F,Forward,Logistic Regression,Forward,Forward,True
+Johnny Furphy,Ind,G,Guard,Logistic Regression,Guard,Forward,False
+Jonas Valanciunas,Den,C,Center,Logistic Regression,Center,Center,True
+Jonathan Isaac,Orl,F,Forward,Logistic Regression,Forward,Forward,True
+Jonathan Kuminga,Gol,F,Forward,Logistic Regression,Forward,Center,False
+Jonathan Mogbo,Tor,F,Forward,Logistic Regression,Forward,Center,False
+Jordan Clarkson,Nyk,G,Guard,Logistic Regression,Guard,Guard,True
+Jordan Goodwin,Pho,G,Guard,Logistic Regression,Guard,Guard,True
+Jordan Hawkins,Nor,G,Guard,Logistic Regression,Guard,Forward,False
+Jordan McLaughlin,San,G,Guard,Logistic Regression,Guard,Guard,True
+Jordan Miller,Lac,G,Guard,Logistic Regression,Guard,Guard,True
+Jordan Poole,Nor,G,Guard,Logistic Regression,Guard,Guard,True
+Jordan Walsh,Bos,G,Guard,Logistic Regression,Guard,Forward,False
+Jose Alvarado,Nor,G,Guard,Logistic Regression,Guard,Guard,True
+Josh Giddey,Chi,G,Guard,Logistic Regression,Guard,Guard,True
+Josh Green,Cha,G,Guard,Logistic Regression,Guard,Guard,True
+Josh Hart,Nyk,G,Guard,Logistic Regression,Guard,Forward,False
+Josh Minott,Bos,F,Forward,Logistic Regression,Forward,Forward,True
+Josh Okogie,Hou,G,Guard,Logistic Regression,Guard,Forward,False
+Jrue Holiday,Por,G,Guard,Logistic Regression,Guard,Guard,True
+Julian Champagnie,San,F,Forward,Logistic Regression,Forward,Forward,True
+Julian Phillips,Chi,F,Forward,Logistic Regression,Forward,Forward,True
+Julian Reese,Was,F,Forward,Logistic Regression,Forward,Center,False
+Julian Strawther,Den,G,Guard,Logistic Regression,Guard,Guard,True
+Julius Randle,Min,F-C,Center,Logistic Regression,Center,Guard,False
+Justin Champagnie,Was,G-F,Forward,Logistic Regression,Forward,Forward,True
+Justin Edwards,Phi,F,Forward,Logistic Regression,Forward,Guard,False
+Jusuf Nurkic,Uta,C,Center,Logistic Regression,Center,Center,True
+KJ Simpson,Cha,G,Guard,Logistic Regression,Guard,Guard,True
+Kam Jones,Ind,G,Guard,Logistic Regression,Guard,Guard,True
+Karl-Anthony Towns,Nyk,C-F,Center,Logistic Regression,Center,Center,True
+Karlo Matkovic,Nor,F-C,Center,Logistic Regression,Center,Center,True
+Kasparas Jakucionis,Mia,G,Guard,Logistic Regression,Guard,Guard,True
+Kawhi Leonard,Lac,F,Forward,Logistic Regression,Forward,Forward,True
+Keaton Wallace,Atl,G,Guard,Logistic Regression,Guard,Guard,True
+Keegan Murray,Sac,F,Forward,Logistic Regression,Forward,Forward,True
+Kel'el Ware,Mia,C,Center,Logistic Regression,Center,Center,True
+Keldon Johnson,San,F-G,Forward,Logistic Regression,Forward,Forward,True
+Kelly Olynyk,San,F-C,Center,Logistic Regression,Center,Forward,False
+Kelly Oubre Jr.,Phi,F-G,Forward,Logistic Regression,Forward,Forward,True
+Kennedy Chandler,Uta,G,Guard,Logistic Regression,Guard,Guard,True
+Kenrich Williams,Okc,G-F,Forward,Logistic Regression,Forward,Forward,True
+Kentavious Caldwell-Pope,Mem,G,Guard,Logistic Regression,Guard,Guard,True
+Keon Ellis,Sac,G,Guard,Logistic Regression,Guard,Forward,False
+Keshad Johnson,Mia,F,Forward,Logistic Regression,Forward,Forward,True
+Kevin Durant,Hou,F,Forward,Logistic Regression,Forward,Forward,True
+Kevin Huerter,Chi,G-F,Forward,Logistic Regression,Forward,Forward,True
+Kevin Love,Uta,F-C,Center,Logistic Regression,Center,Center,True
+Kevin McCullar Jr.,Nyk,G,Guard,Logistic Regression,Guard,Guard,True
+Kevin Porter Jr.,Mil,G-F,Forward,Logistic Regression,Forward,Guard,False
+Kevon Looney,Nor,F,Forward,Logistic Regression,Forward,Center,False
+Keyonte George,Uta,G,Guard,Logistic Regression,Guard,Guard,True
+Khaman Maluach,Pho,C,Center,Logistic Regression,Center,Center,True
+Khris Middleton,Was,F,Forward,Logistic Regression,Forward,Guard,False
+Killian Hayes,Sac,G,Guard,Logistic Regression,Guard,Guard,True
+Klay Thompson,Dal,G,Guard,Logistic Regression,Guard,Forward,False
+Kobe Brown,Lac,F,Forward,Logistic Regression,Forward,Forward,True
+Kobe Bufkin,Lal,G,Guard,Logistic Regression,Guard,Guard,True
+Kobe Sanders,Lac,G,Guard,Logistic Regression,Guard,Guard,True
+Koby Brea,Pho,G,Guard,Logistic Regression,Guard,Guard,True
+Kon Knueppel,Cha,G-F,Forward,Logistic Regression,Forward,Guard,False
+Kris Dunn,Lac,G,Guard,Logistic Regression,Guard,Guard,True
+Kris Murray,Por,F,Forward,Logistic Regression,Forward,Forward,True
+Kristaps Porzingis,Atl,F-C,Center,Logistic Regression,Center,Center,True
+Kyle Anderson,Uta,F-G,Forward,Logistic Regression,Forward,Guard,False
+Kyle Filipowski,Uta,C,Center,Logistic Regression,Center,Forward,False
+Kyle Kuzma,Mil,F,Forward,Logistic Regression,Forward,Forward,True
+Kyle Lowry,Phi,G,Guard,Logistic Regression,Guard,Guard,True
+Kyshawn George,Was,F,Forward,Logistic Regression,Forward,Forward,True
+LJ Cryer,Gol,G,Guard,Logistic Regression,Guard,Guard,True
+LaMelo Ball,Cha,G,Guard,Logistic Regression,Guard,Guard,True
+Lachlan Olbrich,Chi,C,Center,Logistic Regression,Center,Forward,False
+Landry Shamet,Nyk,G,Guard,Logistic Regression,Guard,Guard,True
+Larry Nance Jr.,Cle,F-C,Center,Logistic Regression,Center,Forward,False
+Lauri Markkanen,Uta,F-C,Center,Logistic Regression,Center,Forward,False
+LeBron James,Lal,F,Forward,Logistic Regression,Forward,Forward,True
+Leaky Black,Was,F,Forward,Logistic Regression,Forward,Forward,True
+Leonard Miller,Chi,F,Forward,Logistic Regression,Forward,Center,False
+Liam McNeeley,Cha,F,Forward,Logistic Regression,Forward,Forward,True
+Lindy Waters III,San,F,Forward,Logistic Regression,Forward,Guard,False
+Lonzo Ball,Cle,G,Guard,Logistic Regression,Guard,Guard,True
+Luguentz Dort,Okc,G,Guard,Logistic Regression,Guard,Forward,False
+Luka Doncic,Lal,F-G,Forward,Logistic Regression,Forward,Guard,False
+Luka Garza,Bos,C,Center,Logistic Regression,Center,Center,True
+Luke Kennard,Atl,G,Guard,Logistic Regression,Guard,Guard,True
+Luke Kornet,San,C-F,Center,Logistic Regression,Center,Center,True
+Luke Travers,Cle,F,Forward,Logistic Regression,Forward,Forward,True
+Malachi Smith,Bro,G,Guard,Logistic Regression,Guard,Guard,True
+Malaki Branham,Was,F,Forward,Logistic Regression,Forward,Guard,False
+Malevy Leons,Gol,F,Forward,Logistic Regression,Forward,Forward,True
+Malik Monk,Sac,G,Guard,Logistic Regression,Guard,Guard,True
+MarJon Beauchamp,Phi,F,Forward,Logistic Regression,Forward,Forward,True
+Marcus Sasser,Det,G,Guard,Logistic Regression,Guard,Guard,True
+Marcus Smart,Lal,G,Guard,Logistic Regression,Guard,Guard,True
+Mark Williams,Pho,C,Center,Logistic Regression,Center,Center,True
+Marvin Bagley III,Was,F,Forward,Logistic Regression,Forward,Center,False
+Mason Plumlee,Cha,F-C,Center,Logistic Regression,Center,Center,True
+Matas Buzelis,Chi,F,Forward,Logistic Regression,Forward,Forward,True
+Matisse Thybulle,Por,G-F,Forward,Logistic Regression,Forward,Guard,False
+Max Christie,Dal,G,Guard,Logistic Regression,Guard,Forward,False
+Max Strus,Cle,G-F,Forward,Logistic Regression,Forward,Center,False
+Maxi Kleber,Lal,F,Forward,Logistic Regression,Forward,Forward,True
+Maxime Raynaud,Sac,C,Center,Logistic Regression,Center,Center,True
+Micah Peavy,Nor,G-F,Forward,Logistic Regression,Forward,Guard,False
+Micah Potter,Ind,C,Center,Logistic Regression,Center,Center,True
+Michael Porter Jr.,Bro,F,Forward,Logistic Regression,Forward,Forward,True
+Mikal Bridges,Nyk,G-F,Forward,Logistic Regression,Forward,Guard,False
+Mike Conley,Min,G,Guard,Logistic Regression,Guard,Guard,True
+Miles Bridges,Cha,F,Forward,Logistic Regression,Forward,Forward,True
+Miles Kelly,Dal,G,Guard,Logistic Regression,Guard,Guard,True
+Miles McBride,Nyk,G,Guard,Logistic Regression,Guard,Guard,True
+Mitchell Robinson,Nyk,C-F,Center,Logistic Regression,Center,Center,True
+Mohamed Diawara,Nyk,F,Forward,Logistic Regression,Forward,Guard,False
+Moritz Wagner,Orl,F-C,Center,Logistic Regression,Center,Forward,False
+Moses Moody,Gol,G,Guard,Logistic Regression,Guard,Forward,False
+Mouhamed Gueye,Atl,F,Forward,Logistic Regression,Forward,Forward,True
+Moussa Cisse,Dal,C,Center,Logistic Regression,Center,Center,True
+Moussa Diabate,Cha,F,Forward,Logistic Regression,Forward,Center,False
+Myles Turner,Mil,C-F,Center,Logistic Regression,Center,Center,True
+Myron Gardner,Mia,F,Forward,Logistic Regression,Forward,Center,False
+Nae'Qwan Tomlin,Cle,F,Forward,Logistic Regression,Forward,Forward,True
+Naji Marshall,Dal,F,Forward,Logistic Regression,Forward,Guard,False
+Nate Williams,Gol,G,Guard,Logistic Regression,Guard,Guard,True
+Naz Reid,Min,C-F,Center,Logistic Regression,Center,Forward,False
+Neemias Queta,Bos,C,Center,Logistic Regression,Center,Center,True
+Nic Claxton,Bro,C,Center,Logistic Regression,Center,Center,True
+Nick Richards,Pho,C,Center,Logistic Regression,Center,Center,True
+Nick Smith Jr.,Lal,G,Guard,Logistic Regression,Guard,Guard,True
+Nickeil Alexander-Walker,Atl,G,Guard,Logistic Regression,Guard,Guard,True
+Nicolas Batum,Lac,G-F,Forward,Logistic Regression,Forward,Forward,True
+Nigel Hayes-Davis,Pho,F,Forward,Logistic Regression,Forward,Forward,True
+Nikola Jokic,Den,C,Center,Logistic Regression,Center,Center,True
+Nikola Jovic,Mia,F,Forward,Logistic Regression,Forward,Guard,False
+Nikola Topic,Okc,G,Guard,Logistic Regression,Guard,Guard,True
+Nikola Vucevic,Chi,C,Center,Logistic Regression,Center,Center,True
+Nique Clifford,Sac,G,Guard,Logistic Regression,Guard,Guard,True
+Noah Clowney,Bro,F-C,Center,Logistic Regression,Center,Forward,False
+Noah Penda,Orl,G-F,Forward,Logistic Regression,Forward,Forward,True
+Nolan Traore,Bro,G,Guard,Logistic Regression,Guard,Guard,True
+Norman Powell,Mia,G,Guard,Logistic Regression,Guard,Guard,True
+O.G. Anunoby,Nyk,F-G,Forward,Logistic Regression,Forward,Forward,True
+Obi Toppin,Ind,F,Forward,Logistic Regression,Forward,Center,False
+Ochai Agbaji,Tor,G,Guard,Logistic Regression,Guard,Forward,False
+Olivier-Maxence Prosper,Mem,F,Forward,Logistic Regression,Forward,Forward,True
+Onyeka Okongwu,Atl,F-C,Center,Logistic Regression,Center,Forward,False
+Oscar Tshiebwe,Uta,F-C,Center,Logistic Regression,Center,Center,True
+Oso Ighodaro,Pho,F,Forward,Logistic Regression,Forward,Forward,True
+Ousmane Dieng,Mil,F,Forward,Logistic Regression,Forward,Guard,False
+P.J. Washington,Dal,F,Forward,Logistic Regression,Forward,Forward,True
+PJ Hall,Cha,C,Center,Logistic Regression,Center,Center,True
+Paolo Banchero,Orl,F,Forward,Logistic Regression,Forward,Forward,True
+Pascal Siakam,Ind,F,Forward,Logistic Regression,Forward,Forward,True
+Pat Connaughton,Cha,G,Guard,Logistic Regression,Guard,Forward,False
+Pat Spencer,Gol,G,Guard,Logistic Regression,Guard,Guard,True
+Patrick Williams,Chi,F,Forward,Logistic Regression,Forward,Forward,True
+Paul George,Phi,F,Forward,Logistic Regression,Forward,Guard,False
+Paul Reed,Det,F,Forward,Logistic Regression,Forward,Center,False
+Payton Pritchard,Bos,G,Guard,Logistic Regression,Guard,Guard,True
+Pelle Larsson,Mia,G,Guard,Logistic Regression,Guard,Guard,True
+Pete Nance,Mil,F,Forward,Logistic Regression,Forward,Forward,True
+Peyton Watson,Den,G,Guard,Logistic Regression,Guard,Forward,False
+Precious Achiuwa,Sac,F,Forward,Logistic Regression,Forward,Forward,True
+Quentin Grimes,Phi,G,Guard,Logistic Regression,Guard,Guard,True
+Quenton Jackson,Ind,G,Guard,Logistic Regression,Guard,Guard,True
+Quinten Post,Gol,C,Center,Logistic Regression,Center,Forward,False
+RJ Barrett,Tor,F-G,Forward,Logistic Regression,Forward,Forward,True
+Rasheer Fleming,Pho,F,Forward,Logistic Regression,Forward,Forward,True
+RayJ Dennis,Ind,G,Guard,Logistic Regression,Guard,Guard,True
+Rayan Rupert,Por,G-F,Forward,Logistic Regression,Forward,Guard,False
+Reed Sheppard,Hou,G,Guard,Logistic Regression,Guard,Guard,True
+Rob Dillingham,Min,G,Guard,Logistic Regression,Guard,Guard,True
+Robert Williams III,Por,C-F,Center,Logistic Regression,Center,Center,True
+Ron Harper Jr.,Bos,G-F,Forward,Logistic Regression,Forward,Forward,True
+Ronald Holland II,Det,F,Forward,Logistic Regression,Forward,Forward,True
+Royce O'Neale,Pho,F,Forward,Logistic Regression,Forward,Forward,True
+Rudy Gobert,Min,C,Center,Logistic Regression,Center,Center,True
+Rui Hachimura,Lal,F,Forward,Logistic Regression,Forward,Forward,True
+Russell Westbrook,Sac,G,Guard,Logistic Regression,Guard,Guard,True
+Ryan Dunn,Pho,F,Forward,Logistic Regression,Forward,Forward,True
+Ryan Kalkbrenner,Cha,C,Center,Logistic Regression,Center,Center,True
+Ryan Nembhard,Dal,G,Guard,Logistic Regression,Guard,Guard,True
+Ryan Rollins,Mil,G,Guard,Logistic Regression,Guard,Guard,True
+Saddiq Bey,Nor,G-F,Forward,Logistic Regression,Forward,Forward,True
+Sam Hauser,Bos,F,Forward,Logistic Regression,Forward,Forward,True
+Sam Merrill,Cle,G,Guard,Logistic Regression,Guard,Guard,True
+Sandro Mamukelashvili,Tor,F-C,Center,Logistic Regression,Center,Forward,False
+Santi Aldama,Mem,F-C,Center,Logistic Regression,Center,Forward,False
+Scoot Henderson,Por,G,Guard,Logistic Regression,Guard,Guard,True
+Scottie Barnes,Tor,F-G,Forward,Logistic Regression,Forward,Forward,True
+Scotty Pippen Jr.,Mem,G,Guard,Logistic Regression,Guard,Guard,True
+Seth Curry,Gol,G,Guard,Logistic Regression,Guard,Guard,True
+Shaedon Sharpe,Por,G,Guard,Logistic Regression,Guard,Guard,True
+Shai Gilgeous-Alexander,Okc,G,Guard,Logistic Regression,Guard,Guard,True
+Sharife Cooper,Was,G,Guard,Logistic Regression,Guard,Guard,True
+Sidy Cissoko,Por,G,Guard,Logistic Regression,Guard,Guard,True
+Simone Fontecchio,Mia,F,Forward,Logistic Regression,Forward,Forward,True
+Sion James,Cha,G,Guard,Logistic Regression,Guard,Guard,True
+Spencer Jones,Den,F,Forward,Logistic Regression,Forward,Forward,True
+Stephen Curry,Gol,G,Guard,Logistic Regression,Guard,Guard,True
+Stephon Castle,San,G,Guard,Logistic Regression,Guard,Guard,True
+Steven Adams,Hou,C,Center,Logistic Regression,Center,Center,True
+Svi Mykhailiuk,Uta,G-F,Forward,Logistic Regression,Forward,Guard,False
+T.J. McConnell,Ind,G,Guard,Logistic Regression,Guard,Guard,True
+Taelon Peter,Ind,G,Guard,Logistic Regression,Guard,Guard,True
+Taj Gibson,Mem,F,Forward,Logistic Regression,Forward,Center,False
+Tari Eason,Hou,F,Forward,Logistic Regression,Forward,Forward,True
+Taurean Prince,Mil,F,Forward,Logistic Regression,Forward,Forward,True
+Taylor Hendricks,Uta,F,Forward,Logistic Regression,Forward,Forward,True
+Terance Mann,Bro,G-F,Forward,Logistic Regression,Forward,Guard,False
+Terrence Shannon Jr.,Min,G-F,Forward,Logistic Regression,Forward,Guard,False
+Thomas Bryant,Cle,C-F,Center,Logistic Regression,Center,Center,True
+Tidjane Salaun,Cha,F,Forward,Logistic Regression,Forward,Center,False
+Tim Hardaway Jr.,Den,G-F,Forward,Logistic Regression,Forward,Forward,True
+Tobias Harris,Det,F,Forward,Logistic Regression,Forward,Forward,True
+Tolu Smith,Det,F,Forward,Logistic Regression,Forward,Center,False
+Tony Bradley,Ind,C-F,Center,Logistic Regression,Center,Center,True
+Toumani Camara,Por,F,Forward,Logistic Regression,Forward,Forward,True
+Trae Young,Atl,G,Guard,Logistic Regression,Guard,Guard,True
+Trayce Jackson-Davis,Gol,F,Forward,Logistic Regression,Forward,Forward,True
+Tre Johnson,Was,G,Guard,Logistic Regression,Guard,Guard,True
+Tre Jones,Chi,G,Guard,Logistic Regression,Guard,Guard,True
+Tre Mann,Cha,G,Guard,Logistic Regression,Guard,Guard,True
+Trendon Watford,Phi,G-F,Forward,Logistic Regression,Forward,Forward,True
+Trey Jemison,Nyk,C,Center,Logistic Regression,Center,Center,True
+Trey Murphy III,Nor,F,Forward,Logistic Regression,Forward,Guard,False
+Tristan Vukcevic,Was,F,Forward,Logistic Regression,Forward,Forward,True
+Tristan da Silva,Orl,F,Forward,Logistic Regression,Forward,Forward,True
+Ty Jerome,Mem,G-F,Forward,Logistic Regression,Forward,Guard,False
+TyTy Washington Jr.,Lac,G,Guard,Logistic Regression,Guard,Guard,True
+Tyler Burton,Mem,F,Forward,Logistic Regression,Forward,Forward,True
+Tyler Herro,Mia,G,Guard,Logistic Regression,Guard,Guard,True
+Tyler Kolek,Nyk,G,Guard,Logistic Regression,Guard,Guard,True
+Tyler Smith,Dal,F,Forward,Logistic Regression,Forward,Forward,True
+Tyrese Martin,Bro,F,Forward,Logistic Regression,Forward,Guard,False
+Tyrese Maxey,Phi,G,Guard,Logistic Regression,Guard,Guard,True
+Tyrese Proctor,Cle,G,Guard,Logistic Regression,Guard,Guard,True
+Tyson Etienne,Bro,G,Guard,Logistic Regression,Guard,Guard,True
+Tyus Jones,Orl,G,Guard,Logistic Regression,Guard,Guard,True
+VJ Edgecombe,Phi,G,Guard,Logistic Regression,Guard,Guard,True
+Victor Wembanyama,San,F-C,Center,Logistic Regression,Center,Center,True
+Vince Williams Jr.,Mem,G,Guard,Logistic Regression,Guard,Guard,True
+Vit Krejci,Atl,G,Guard,Logistic Regression,Guard,Guard,True
+Walter Clayton Jr.,Uta,G,Guard,Logistic Regression,Guard,Guard,True
+Wendell Carter Jr.,Orl,C-F,Center,Logistic Regression,Center,Forward,False
+Will Richard,Gol,G,Guard,Logistic Regression,Guard,Guard,True
+Will Riley,Was,F,Forward,Logistic Regression,Forward,Guard,False
+Yang Hansen,Por,C,Center,Logistic Regression,Center,Forward,False
+Yanic Konan Niederhauser,Lac,C,Center,Logistic Regression,Center,Center,True
+Yuki Kawamura,Chi,G,Guard,Logistic Regression,Guard,Guard,True
+Yves Missi,Nor,C,Center,Logistic Regression,Center,Center,True
+Zaccharie Risacher,Atl,F,Forward,Logistic Regression,Forward,Forward,True
+Zach Collins,Chi,F-C,Center,Logistic Regression,Center,Center,True
+Zach Edey,Mem,C,Center,Logistic Regression,Center,Center,True
+Zach LaVine,Sac,G,Guard,Logistic Regression,Guard,Guard,True
+Zeke Nnaji,Den,F-C,Center,Logistic Regression,Center,Forward,False
+Ziaire Williams,Bro,F,Forward,Logistic Regression,Forward,Guard,False
+Zion Williamson,Nor,F,Forward,Logistic Regression,Forward,Forward,True
+A.J. Green,Mil,G,Guard,Random Forest,Guard,Guard,True
+A.J. Lawson,Tor,G,Guard,Random Forest,Guard,Forward,False
+AJ Johnson,Was,G,Guard,Random Forest,Guard,Guard,True
+Aaron Gordon,Den,F,Forward,Random Forest,Forward,Forward,True
+Aaron Holiday,Hou,G,Guard,Random Forest,Guard,Guard,True
+Aaron Nesmith,Ind,G-F,Forward,Random Forest,Forward,Forward,True
+Aaron Wiggins,Okc,G,Guard,Random Forest,Guard,Forward,False
+Ace Bailey,Uta,F,Forward,Random Forest,Forward,Forward,True
+Adem Bona,Phi,F,Forward,Random Forest,Forward,Forward,True
+Adou Thiero,Lal,G,Guard,Random Forest,Guard,Forward,False
+Ajay Mitchell,Okc,G,Guard,Random Forest,Guard,Guard,True
+Al Horford,Gol,C-F,Center,Random Forest,Center,Forward,False
+Alex Caruso,Okc,G,Guard,Random Forest,Guard,Guard,True
+Alexandre Sarr,Was,C,Center,Random Forest,Center,Forward,False
+Alijah Martin,Tor,G,Guard,Random Forest,Guard,Guard,True
+Alperen Sengun,Hou,C,Center,Random Forest,Center,Forward,False
+Amari Williams,Bos,F-C,Center,Random Forest,Center,Forward,False
+Amen Thompson,Hou,G-F,Forward,Random Forest,Forward,Forward,True
+Amir Coffey,Mil,G-F,Forward,Random Forest,Forward,Forward,True
+Andre Drummond,Phi,C,Center,Random Forest,Center,Center,True
+Andre Jackson Jr.,Mil,G,Guard,Random Forest,Guard,Guard,True
+Andrew Nembhard,Ind,G-F,Forward,Random Forest,Forward,Guard,False
+Andrew Wiggins,Mia,F,Forward,Random Forest,Forward,Forward,True
+Anfernee Simons,Bos,G,Guard,Random Forest,Guard,Guard,True
+Anthony Black,Orl,G,Guard,Random Forest,Guard,Guard,True
+Anthony Davis,Dal,F-C,Center,Random Forest,Center,Center,True
+Anthony Edwards,Min,G,Guard,Random Forest,Guard,Forward,False
+Anthony Gill,Was,F,Forward,Random Forest,Forward,Forward,True
+Antonio Reeves,Cha,G,Guard,Random Forest,Guard,Forward,False
+Ariel Hukporti,Nyk,C,Center,Random Forest,Center,Center,True
+Asa Newell,Atl,F,Forward,Random Forest,Forward,Forward,True
+Ausar Thompson,Det,G-F,Forward,Random Forest,Forward,Forward,True
+Austin Reaves,Lal,G,Guard,Random Forest,Guard,Guard,True
+Ayo Dosunmu,Chi,G,Guard,Random Forest,Guard,Guard,True
+Bam Adebayo,Mia,C-F,Center,Random Forest,Center,Center,True
+Baylor Scheierman,Bos,G,Guard,Random Forest,Guard,Forward,False
+Ben Saraf,Bro,G,Guard,Random Forest,Guard,Guard,True
+Ben Sheppard,Ind,G,Guard,Random Forest,Guard,Guard,True
+Bennedict Mathurin,Ind,G-F,Forward,Random Forest,Forward,Forward,True
+Bez Mbeng,Uta,G,Guard,Random Forest,Guard,Guard,True
+Bilal Coulibaly,Was,G,Guard,Random Forest,Guard,Forward,False
+Bismack Biyombo,San,C,Center,Random Forest,Center,Forward,False
+Blake Hinson,Uta,F,Forward,Random Forest,Forward,Guard,False
+Blake Wesley,Por,G,Guard,Random Forest,Guard,Guard,True
+Bobby Portis,Mil,F,Forward,Random Forest,Forward,Forward,True
+Bobi Klintman,Det,F,Forward,Random Forest,Forward,Forward,True
+Bogdan Bogdanovic,Lac,G,Guard,Random Forest,Guard,Guard,True
+Bones Hyland,Min,G,Guard,Random Forest,Guard,Guard,True
+Branden Carlson,Okc,C,Center,Random Forest,Center,Center,True
+Brandin Podziemski,Gol,G,Guard,Random Forest,Guard,Guard,True
+Brandon Ingram,Tor,F,Forward,Random Forest,Forward,Forward,True
+Brandon Miller,Cha,F,Forward,Random Forest,Forward,Forward,True
+Brandon Williams,Dal,G,Guard,Random Forest,Guard,Guard,True
+Brice Sensabaugh,Uta,F,Forward,Random Forest,Forward,Guard,False
+Bronny James,Lal,G,Guard,Random Forest,Guard,Guard,True
+Brook Lopez,Lac,C,Center,Random Forest,Center,Forward,False
+Brooks Barnhizer,Okc,G,Guard,Random Forest,Guard,Forward,False
+Bruce Brown,Den,G-F,Forward,Random Forest,Forward,Forward,True
+Bryce McGowens,Nor,G,Guard,Random Forest,Guard,Guard,True
+Bub Carrington,Was,G,Guard,Random Forest,Guard,Guard,True
+Buddy Hield,Gol,G,Guard,Random Forest,Guard,Guard,True
+CJ McCollum,Atl,G,Guard,Random Forest,Guard,Guard,True
+Cade Cunningham,Det,G,Guard,Random Forest,Guard,Guard,True
+Caleb Love,Por,G,Guard,Random Forest,Guard,Guard,True
+Caleb Martin,Dal,F,Forward,Random Forest,Forward,Forward,True
+Cam Christie,Lac,G,Guard,Random Forest,Guard,Forward,False
+Cam Spencer,Mem,G,Guard,Random Forest,Guard,Guard,True
+Cam Thomas,Bro,G,Guard,Random Forest,Guard,Guard,True
+Cam Whitmore,Was,F,Forward,Random Forest,Forward,Forward,True
+Cameron Johnson,Den,F,Forward,Random Forest,Forward,Guard,False
+Cameron Payne,Phi,G,Guard,Random Forest,Guard,Guard,True
+Caris LeVert,Det,G,Guard,Random Forest,Guard,Guard,True
+Carter Bryant,San,F,Forward,Random Forest,Forward,Forward,True
+Cason Wallace,Okc,G,Guard,Random Forest,Guard,Guard,True
+Cedric Coward,Mem,G,Guard,Random Forest,Guard,Forward,False
+Chaney Johnson,Bro,G-F,Forward,Random Forest,Forward,Forward,True
+Chaz Lanier,Det,G,Guard,Random Forest,Guard,Forward,False
+Chet Holmgren,Okc,C-F,Center,Random Forest,Center,Center,True
+Chris Paul,Lac,G,Guard,Random Forest,Guard,Guard,True
+Chris Youngblood,Okc,G,Guard,Random Forest,Guard,Forward,False
+Christian Braun,Den,G,Guard,Random Forest,Guard,Forward,False
+Christian Koloko,Atl,C,Center,Random Forest,Center,Forward,False
+Clint Capela,Hou,C,Center,Random Forest,Center,Center,True
+Coby White,Chi,G,Guard,Random Forest,Guard,Guard,True
+Cody Williams,Uta,F,Forward,Random Forest,Forward,Guard,False
+Cole Anthony,Mil,G,Guard,Random Forest,Guard,Guard,True
+Collin Gillespie,Pho,G,Guard,Random Forest,Guard,Guard,True
+Collin Murray-Boyles,Tor,F,Forward,Random Forest,Forward,Forward,True
+Collin Sexton,Cha,G,Guard,Random Forest,Guard,Guard,True
+Cooper Flagg,Dal,F,Forward,Random Forest,Forward,Forward,True
+Corey Kispert,Atl,F,Forward,Random Forest,Forward,Guard,False
+Cormac Ryan,Mil,G,Guard,Random Forest,Guard,Guard,True
+Craig Porter,Cle,G,Guard,Random Forest,Guard,Guard,True
+Curtis Jones,Den,G,Guard,Random Forest,Guard,Guard,True
+D'Angelo Russell,Dal,G,Guard,Random Forest,Guard,Guard,True
+DaRon Holmes II,Den,F,Forward,Random Forest,Forward,Center,False
+Daeqwon Plowden,Sac,G-F,Forward,Random Forest,Forward,Guard,False
+Dalen Terry,Chi,F,Forward,Random Forest,Forward,Forward,True
+Dalton Knecht,Lal,F,Forward,Random Forest,Forward,Forward,True
+Daniel Gafford,Dal,F-C,Center,Random Forest,Center,Center,True
+Daniss Jenkins,Det,G,Guard,Random Forest,Guard,Guard,True
+Danny Wolf,Bro,F,Forward,Random Forest,Forward,Forward,True
+Darius Garland,Cle,G,Guard,Random Forest,Guard,Guard,True
+David Jones Garcia,San,F,Forward,Random Forest,Forward,Guard,False
+Davion Mitchell,Mia,G,Guard,Random Forest,Guard,Guard,True
+Day'Ron Sharpe,Bro,C,Center,Random Forest,Center,Forward,False
+De'Aaron Fox,San,G,Guard,Random Forest,Guard,Guard,True
+De'Andre Hunter,Cle,F-G,Forward,Random Forest,Forward,Forward,True
+De'Anthony Melton,Gol,G,Guard,Random Forest,Guard,Guard,True
+DeAndre Jordan,Nor,C,Center,Random Forest,Center,Center,True
+DeJon Jarreau,Mem,G,Guard,Random Forest,Guard,Forward,False
+DeMar DeRozan,Sac,G-F,Forward,Random Forest,Forward,Guard,False
+Dean Wade,Cle,F-C,Center,Random Forest,Center,Forward,False
+Deandre Ayton,Lal,C,Center,Random Forest,Center,Center,True
+Dejounte Murray,Nor,G,Guard,Random Forest,Guard,Guard,True
+Deni Avdija,Por,F,Forward,Random Forest,Forward,Forward,True
+Dennis Schroder,Sac,G,Guard,Random Forest,Guard,Guard,True
+Derik Queen,Nor,C,Center,Random Forest,Center,Forward,False
+Derrick Jones Jr.,Lac,F,Forward,Random Forest,Forward,Forward,True
+Derrick White,Bos,G,Guard,Random Forest,Guard,Guard,True
+Desmond Bane,Orl,G,Guard,Random Forest,Guard,Guard,True
+Devin Booker,Pho,G,Guard,Random Forest,Guard,Guard,True
+Devin Carter,Sac,G,Guard,Random Forest,Guard,Guard,True
+Devin Vassell,San,G-F,Forward,Random Forest,Forward,Forward,True
+Dillon Brooks,Pho,G-F,Forward,Random Forest,Forward,Forward,True
+Domantas Sabonis,Sac,F-C,Center,Random Forest,Center,Forward,False
+Dominick Barlow,Phi,F,Forward,Random Forest,Forward,Forward,True
+Donovan Clingan,Por,C,Center,Random Forest,Center,Center,True
+Donovan Mitchell,Cle,G,Guard,Random Forest,Guard,Guard,True
+Donte DiVincenzo,Min,G,Guard,Random Forest,Guard,Guard,True
+Dorian Finney-Smith,Hou,F,Forward,Random Forest,Forward,Forward,True
+Doug McDermott,Sac,F,Forward,Random Forest,Forward,Forward,True
+Drake Powell,Bro,G-F,Forward,Random Forest,Forward,Guard,False
+Draymond Green,Gol,F,Forward,Random Forest,Forward,Forward,True
+Drew Eubanks,Sac,F-C,Center,Random Forest,Center,Forward,False
+Drew Timme,Lal,F,Forward,Random Forest,Forward,Guard,False
+Dru Smith,Mia,G,Guard,Random Forest,Guard,Guard,True
+Duncan Robinson,Det,F,Forward,Random Forest,Forward,Guard,False
+Duop Reath,Por,C,Center,Random Forest,Center,Forward,False
+Dwight Powell,Dal,F-C,Center,Random Forest,Center,Forward,False
+Dylan Cardwell,Sac,C,Center,Random Forest,Center,Center,True
+Dylan Harper,San,G,Guard,Random Forest,Guard,Guard,True
+Dyson Daniels,Atl,G,Guard,Random Forest,Guard,Forward,False
+E.J. Liddell,Bro,F,Forward,Random Forest,Forward,Forward,True
+Egor Demin,Bro,G,Guard,Random Forest,Guard,Guard,True
+Elijah Harkless,Uta,G,Guard,Random Forest,Guard,Guard,True
+Ethan Thompson,Ind,G,Guard,Random Forest,Guard,Guard,True
+Evan Mobley,Cle,C,Center,Random Forest,Center,Center,True
+Franz Wagner,Orl,F,Forward,Random Forest,Forward,Forward,True
+GG Jackson,Mem,F,Forward,Random Forest,Forward,Forward,True
+Gabe Vincent,Lal,G,Guard,Random Forest,Guard,Guard,True
+Garrison Mathews,Ind,G,Guard,Random Forest,Guard,Forward,False
+Gary Harris,Mil,G,Guard,Random Forest,Guard,Guard,True
+Gary Payton II,Gol,G,Guard,Random Forest,Guard,Forward,False
+Gary Trent Jr.,Mil,G,Guard,Random Forest,Guard,Guard,True
+Giannis Antetokounmpo,Mil,F,Forward,Random Forest,Forward,Center,False
+Goga Bitadze,Orl,C-F,Center,Random Forest,Center,Center,True
+Gradey Dick,Tor,G-F,Forward,Random Forest,Forward,Forward,True
+Grant Williams,Cha,F,Forward,Random Forest,Forward,Forward,True
+Grayson Allen,Pho,G,Guard,Random Forest,Guard,Guard,True
+Guerschon Yabusele,Nyk,F,Forward,Random Forest,Forward,Forward,True
+Gui Santos,Gol,F,Forward,Random Forest,Forward,Forward,True
+Harrison Barnes,San,F,Forward,Random Forest,Forward,Guard,False
+Herbert Jones,Nor,F,Forward,Random Forest,Forward,Guard,False
+Hugo Gonzalez,Bos,G,Guard,Random Forest,Guard,Forward,False
+Hunter Tyson,Den,F,Forward,Random Forest,Forward,Forward,True
+Immanuel Quickley,Tor,G,Guard,Random Forest,Guard,Guard,True
+Isaac Okoro,Chi,F-G,Forward,Random Forest,Forward,Forward,True
+Isaiah Collier,Uta,G,Guard,Random Forest,Guard,Guard,True
+Isaiah Crawford,Hou,F,Forward,Random Forest,Forward,Forward,True
+Isaiah Hartenstein,Okc,C-F,Center,Random Forest,Center,Center,True
+Isaiah Jackson,Ind,F,Forward,Random Forest,Forward,Center,False
+Isaiah Joe,Okc,G,Guard,Random Forest,Guard,Guard,True
+Isaiah Livers,Pho,F,Forward,Random Forest,Forward,Forward,True
+Isaiah Stewart,Det,F-C,Center,Random Forest,Center,Center,True
+Ivica Zubac,Lac,C,Center,Random Forest,Center,Center,True
+JD Davison,Hou,G,Guard,Random Forest,Guard,Guard,True
+Ja Morant,Mem,G,Guard,Random Forest,Guard,Guard,True
+Ja'Kobe Walter,Tor,G,Guard,Random Forest,Guard,Guard,True
+Jabari Smith Jr.,Hou,F,Forward,Random Forest,Forward,Forward,True
+Jabari Walker,Phi,F,Forward,Random Forest,Forward,Forward,True
+Jaden Hardy,Dal,G,Guard,Random Forest,Guard,Guard,True
+Jaden Ivey,Det,G,Guard,Random Forest,Guard,Guard,True
+Jaden McDaniels,Min,F,Forward,Random Forest,Forward,Forward,True
+Jae'Sean Tate,Hou,F,Forward,Random Forest,Forward,Forward,True
+Jahmai Mashack,Mem,G,Guard,Random Forest,Guard,Guard,True
+Jaime Jaquez Jr.,Mia,G,Guard,Random Forest,Guard,Guard,True
+Jake LaRavia,Lal,F,Forward,Random Forest,Forward,Forward,True
+Jakob Poeltl,Tor,C,Center,Random Forest,Center,Center,True
+Jalen Brunson,Nyk,G,Guard,Random Forest,Guard,Guard,True
+Jalen Duren,Det,C,Center,Random Forest,Center,Center,True
+Jalen Green,Pho,G,Guard,Random Forest,Guard,Guard,True
+Jalen Johnson,Atl,F,Forward,Random Forest,Forward,Forward,True
+Jalen Pickett,Den,G,Guard,Random Forest,Guard,Guard,True
+Jalen Slawson,Ind,F,Forward,Random Forest,Forward,Forward,True
+Jalen Smith,Chi,F-C,Center,Random Forest,Center,Center,True
+Jalen Suggs,Orl,G,Guard,Random Forest,Guard,Guard,True
+Jalen Williams,Okc,G-F,Forward,Random Forest,Forward,Guard,False
+Jalen Wilson,Bro,F,Forward,Random Forest,Forward,Guard,False
+Jamal Cain,Orl,F,Forward,Random Forest,Forward,Forward,True
+Jamal Murray,Den,G,Guard,Random Forest,Guard,Guard,True
+Jamal Shead,Tor,G,Guard,Random Forest,Guard,Guard,True
+Jamaree Bouyea,Pho,G,Guard,Random Forest,Guard,Guard,True
+James Harden,Lac,G,Guard,Random Forest,Guard,Guard,True
+Jamir Watkins,Was,F,Forward,Random Forest,Forward,Forward,True
+Jamison Battle,Tor,F,Forward,Random Forest,Forward,Forward,True
+Jarace Walker,Ind,F,Forward,Random Forest,Forward,Forward,True
+Jared McCain,Phi,G,Guard,Random Forest,Guard,Guard,True
+Jaren Jackson Jr.,Mem,F-C,Center,Random Forest,Center,Forward,False
+Jarred Vanderbilt,Lal,F,Forward,Random Forest,Forward,Forward,True
+Jarrett Allen,Cle,C,Center,Random Forest,Center,Center,True
+Jase Richardson,Orl,G,Guard,Random Forest,Guard,Guard,True
+Javon Small,Mem,G,Guard,Random Forest,Guard,Guard,True
+Javonte Green,Det,G,Guard,Random Forest,Guard,Forward,False
+Jaxson Hayes,Lal,C-F,Center,Random Forest,Center,Forward,False
+Jay Huff,Ind,C,Center,Random Forest,Center,Forward,False
+Jaylen Brown,Bos,G-F,Forward,Random Forest,Forward,Forward,True
+Jaylen Clark,Min,G,Guard,Random Forest,Guard,Guard,True
+Jaylen Wells,Mem,F,Forward,Random Forest,Forward,Guard,False
+Jaylin Williams,Okc,F,Forward,Random Forest,Forward,Forward,True
+Jaylon Tyson,Cle,G-F,Forward,Random Forest,Forward,Forward,True
+Jayson Tatum,Bos,F-G,Forward,Random Forest,Forward,Forward,True
+Jeff Green,Hou,F,Forward,Random Forest,Forward,Forward,True
+Jerami Grant,Por,F,Forward,Random Forest,Forward,Forward,True
+Jeremiah Fears,Nor,G,Guard,Random Forest,Guard,Guard,True
+Jeremiah Robinson-Earl,Ind,F,Forward,Random Forest,Forward,Forward,True
+Jeremy Sochan,San,F,Forward,Random Forest,Forward,Forward,True
+Jericho Sims,Mil,C,Center,Random Forest,Center,Forward,False
+Jett Howard,Orl,G,Guard,Random Forest,Guard,Forward,False
+Jevon Carter,Orl,G,Guard,Random Forest,Guard,Guard,True
+Jimmy Butler,Gol,F,Forward,Random Forest,Forward,Forward,True
+Joan Beringer,Min,F,Forward,Random Forest,Forward,Center,False
+Jock Landale,Mem,C,Center,Random Forest,Center,Forward,False
+Joe Ingles,Min,F-G,Forward,Random Forest,Forward,Guard,False
+Joel Embiid,Phi,C-F,Center,Random Forest,Center,Center,True
+John Collins,Lac,F-C,Center,Random Forest,Center,Forward,False
+John Konchar,Mem,G,Guard,Random Forest,Guard,Forward,False
+John Poulakidas,Dal,G,Guard,Random Forest,Guard,Forward,False
+Johni Broome,Phi,F,Forward,Random Forest,Forward,Forward,True
+Johnny Furphy,Ind,G,Guard,Random Forest,Guard,Forward,False
+Jonas Valanciunas,Den,C,Center,Random Forest,Center,Center,True
+Jonathan Isaac,Orl,F,Forward,Random Forest,Forward,Forward,True
+Jonathan Kuminga,Gol,F,Forward,Random Forest,Forward,Forward,True
+Jonathan Mogbo,Tor,F,Forward,Random Forest,Forward,Forward,True
+Jordan Clarkson,Nyk,G,Guard,Random Forest,Guard,Guard,True
+Jordan Goodwin,Pho,G,Guard,Random Forest,Guard,Forward,False
+Jordan Hawkins,Nor,G,Guard,Random Forest,Guard,Forward,False
+Jordan McLaughlin,San,G,Guard,Random Forest,Guard,Guard,True
+Jordan Miller,Lac,G,Guard,Random Forest,Guard,Guard,True
+Jordan Poole,Nor,G,Guard,Random Forest,Guard,Guard,True
+Jordan Walsh,Bos,G,Guard,Random Forest,Guard,Forward,False
+Jose Alvarado,Nor,G,Guard,Random Forest,Guard,Guard,True
+Josh Giddey,Chi,G,Guard,Random Forest,Guard,Guard,True
+Josh Green,Cha,G,Guard,Random Forest,Guard,Guard,True
+Josh Hart,Nyk,G,Guard,Random Forest,Guard,Forward,False
+Josh Minott,Bos,F,Forward,Random Forest,Forward,Forward,True
+Josh Okogie,Hou,G,Guard,Random Forest,Guard,Forward,False
+Jrue Holiday,Por,G,Guard,Random Forest,Guard,Guard,True
+Julian Champagnie,San,F,Forward,Random Forest,Forward,Forward,True
+Julian Phillips,Chi,F,Forward,Random Forest,Forward,Forward,True
+Julian Reese,Was,F,Forward,Random Forest,Forward,Center,False
+Julian Strawther,Den,G,Guard,Random Forest,Guard,Guard,True
+Julius Randle,Min,F-C,Center,Random Forest,Center,Forward,False
+Justin Champagnie,Was,G-F,Forward,Random Forest,Forward,Forward,True
+Justin Edwards,Phi,F,Forward,Random Forest,Forward,Guard,False
+Jusuf Nurkic,Uta,C,Center,Random Forest,Center,Forward,False
+KJ Simpson,Cha,G,Guard,Random Forest,Guard,Guard,True
+Kam Jones,Ind,G,Guard,Random Forest,Guard,Guard,True
+Karl-Anthony Towns,Nyk,C-F,Center,Random Forest,Center,Center,True
+Karlo Matkovic,Nor,F-C,Center,Random Forest,Center,Center,True
+Kasparas Jakucionis,Mia,G,Guard,Random Forest,Guard,Guard,True
+Kawhi Leonard,Lac,F,Forward,Random Forest,Forward,Forward,True
+Keaton Wallace,Atl,G,Guard,Random Forest,Guard,Guard,True
+Keegan Murray,Sac,F,Forward,Random Forest,Forward,Forward,True
+Kel'el Ware,Mia,C,Center,Random Forest,Center,Center,True
+Keldon Johnson,San,F-G,Forward,Random Forest,Forward,Forward,True
+Kelly Olynyk,San,F-C,Center,Random Forest,Center,Forward,False
+Kelly Oubre Jr.,Phi,F-G,Forward,Random Forest,Forward,Forward,True
+Kennedy Chandler,Uta,G,Guard,Random Forest,Guard,Guard,True
+Kenrich Williams,Okc,G-F,Forward,Random Forest,Forward,Forward,True
+Kentavious Caldwell-Pope,Mem,G,Guard,Random Forest,Guard,Guard,True
+Keon Ellis,Sac,G,Guard,Random Forest,Guard,Forward,False
+Keshad Johnson,Mia,F,Forward,Random Forest,Forward,Forward,True
+Kevin Durant,Hou,F,Forward,Random Forest,Forward,Forward,True
+Kevin Huerter,Chi,G-F,Forward,Random Forest,Forward,Forward,True
+Kevin Love,Uta,F-C,Center,Random Forest,Center,Forward,False
+Kevin McCullar Jr.,Nyk,G,Guard,Random Forest,Guard,Guard,True
+Kevin Porter Jr.,Mil,G-F,Forward,Random Forest,Forward,Guard,False
+Kevon Looney,Nor,F,Forward,Random Forest,Forward,Forward,True
+Keyonte George,Uta,G,Guard,Random Forest,Guard,Guard,True
+Khaman Maluach,Pho,C,Center,Random Forest,Center,Center,True
+Khris Middleton,Was,F,Forward,Random Forest,Forward,Guard,False
+Killian Hayes,Sac,G,Guard,Random Forest,Guard,Guard,True
+Klay Thompson,Dal,G,Guard,Random Forest,Guard,Forward,False
+Kobe Brown,Lac,F,Forward,Random Forest,Forward,Forward,True
+Kobe Bufkin,Lal,G,Guard,Random Forest,Guard,Guard,True
+Kobe Sanders,Lac,G,Guard,Random Forest,Guard,Guard,True
+Koby Brea,Pho,G,Guard,Random Forest,Guard,Guard,True
+Kon Knueppel,Cha,G-F,Forward,Random Forest,Forward,Forward,True
+Kris Dunn,Lac,G,Guard,Random Forest,Guard,Guard,True
+Kris Murray,Por,F,Forward,Random Forest,Forward,Forward,True
+Kristaps Porzingis,Atl,F-C,Center,Random Forest,Center,Forward,False
+Kyle Anderson,Uta,F-G,Forward,Random Forest,Forward,Guard,False
+Kyle Filipowski,Uta,C,Center,Random Forest,Center,Forward,False
+Kyle Kuzma,Mil,F,Forward,Random Forest,Forward,Forward,True
+Kyle Lowry,Phi,G,Guard,Random Forest,Guard,Guard,True
+Kyshawn George,Was,F,Forward,Random Forest,Forward,Forward,True
+LJ Cryer,Gol,G,Guard,Random Forest,Guard,Guard,True
+LaMelo Ball,Cha,G,Guard,Random Forest,Guard,Guard,True
+Lachlan Olbrich,Chi,C,Center,Random Forest,Center,Forward,False
+Landry Shamet,Nyk,G,Guard,Random Forest,Guard,Guard,True
+Larry Nance Jr.,Cle,F-C,Center,Random Forest,Center,Forward,False
+Lauri Markkanen,Uta,F-C,Center,Random Forest,Center,Forward,False
+LeBron James,Lal,F,Forward,Random Forest,Forward,Forward,True
+Leaky Black,Was,F,Forward,Random Forest,Forward,Forward,True
+Leonard Miller,Chi,F,Forward,Random Forest,Forward,Forward,True
+Liam McNeeley,Cha,F,Forward,Random Forest,Forward,Forward,True
+Lindy Waters III,San,F,Forward,Random Forest,Forward,Forward,True
+Lonzo Ball,Cle,G,Guard,Random Forest,Guard,Guard,True
+Luguentz Dort,Okc,G,Guard,Random Forest,Guard,Forward,False
+Luka Doncic,Lal,F-G,Forward,Random Forest,Forward,Guard,False
+Luka Garza,Bos,C,Center,Random Forest,Center,Forward,False
+Luke Kennard,Atl,G,Guard,Random Forest,Guard,Guard,True
+Luke Kornet,San,C-F,Center,Random Forest,Center,Center,True
+Luke Travers,Cle,F,Forward,Random Forest,Forward,Forward,True
+Malachi Smith,Bro,G,Guard,Random Forest,Guard,Guard,True
+Malaki Branham,Was,F,Forward,Random Forest,Forward,Guard,False
+Malevy Leons,Gol,F,Forward,Random Forest,Forward,Forward,True
+Malik Monk,Sac,G,Guard,Random Forest,Guard,Guard,True
+MarJon Beauchamp,Phi,F,Forward,Random Forest,Forward,Forward,True
+Marcus Sasser,Det,G,Guard,Random Forest,Guard,Guard,True
+Marcus Smart,Lal,G,Guard,Random Forest,Guard,Guard,True
+Mark Williams,Pho,C,Center,Random Forest,Center,Center,True
+Marvin Bagley III,Was,F,Forward,Random Forest,Forward,Center,False
+Mason Plumlee,Cha,F-C,Center,Random Forest,Center,Forward,False
+Matas Buzelis,Chi,F,Forward,Random Forest,Forward,Forward,True
+Matisse Thybulle,Por,G-F,Forward,Random Forest,Forward,Forward,True
+Max Christie,Dal,G,Guard,Random Forest,Guard,Guard,True
+Max Strus,Cle,G-F,Forward,Random Forest,Forward,Forward,True
+Maxi Kleber,Lal,F,Forward,Random Forest,Forward,Forward,True
+Maxime Raynaud,Sac,C,Center,Random Forest,Center,Forward,False
+Micah Peavy,Nor,G-F,Forward,Random Forest,Forward,Guard,False
+Micah Potter,Ind,C,Center,Random Forest,Center,Forward,False
+Michael Porter Jr.,Bro,F,Forward,Random Forest,Forward,Forward,True
+Mikal Bridges,Nyk,G-F,Forward,Random Forest,Forward,Guard,False
+Mike Conley,Min,G,Guard,Random Forest,Guard,Guard,True
+Miles Bridges,Cha,F,Forward,Random Forest,Forward,Forward,True
+Miles Kelly,Dal,G,Guard,Random Forest,Guard,Guard,True
+Miles McBride,Nyk,G,Guard,Random Forest,Guard,Guard,True
+Mitchell Robinson,Nyk,C-F,Center,Random Forest,Center,Center,True
+Mohamed Diawara,Nyk,F,Forward,Random Forest,Forward,Guard,False
+Moritz Wagner,Orl,F-C,Center,Random Forest,Center,Forward,False
+Moses Moody,Gol,G,Guard,Random Forest,Guard,Forward,False
+Mouhamed Gueye,Atl,F,Forward,Random Forest,Forward,Forward,True
+Moussa Cisse,Dal,C,Center,Random Forest,Center,Center,True
+Moussa Diabate,Cha,F,Forward,Random Forest,Forward,Center,False
+Myles Turner,Mil,C-F,Center,Random Forest,Center,Forward,False
+Myron Gardner,Mia,F,Forward,Random Forest,Forward,Forward,True
+Nae'Qwan Tomlin,Cle,F,Forward,Random Forest,Forward,Forward,True
+Naji Marshall,Dal,F,Forward,Random Forest,Forward,Forward,True
+Nate Williams,Gol,G,Guard,Random Forest,Guard,Guard,True
+Naz Reid,Min,C-F,Center,Random Forest,Center,Forward,False
+Neemias Queta,Bos,C,Center,Random Forest,Center,Center,True
+Nic Claxton,Bro,C,Center,Random Forest,Center,Forward,False
+Nick Richards,Pho,C,Center,Random Forest,Center,Center,True
+Nick Smith Jr.,Lal,G,Guard,Random Forest,Guard,Guard,True
+Nickeil Alexander-Walker,Atl,G,Guard,Random Forest,Guard,Guard,True
+Nicolas Batum,Lac,G-F,Forward,Random Forest,Forward,Forward,True
+Nigel Hayes-Davis,Pho,F,Forward,Random Forest,Forward,Guard,False
+Nikola Jokic,Den,C,Center,Random Forest,Center,Forward,False
+Nikola Jovic,Mia,F,Forward,Random Forest,Forward,Forward,True
+Nikola Topic,Okc,G,Guard,Random Forest,Guard,Guard,True
+Nikola Vucevic,Chi,C,Center,Random Forest,Center,Center,True
+Nique Clifford,Sac,G,Guard,Random Forest,Guard,Guard,True
+Noah Clowney,Bro,F-C,Center,Random Forest,Center,Forward,False
+Noah Penda,Orl,G-F,Forward,Random Forest,Forward,Forward,True
+Nolan Traore,Bro,G,Guard,Random Forest,Guard,Guard,True
+Norman Powell,Mia,G,Guard,Random Forest,Guard,Guard,True
+O.G. Anunoby,Nyk,F-G,Forward,Random Forest,Forward,Forward,True
+Obi Toppin,Ind,F,Forward,Random Forest,Forward,Forward,True
+Ochai Agbaji,Tor,G,Guard,Random Forest,Guard,Forward,False
+Olivier-Maxence Prosper,Mem,F,Forward,Random Forest,Forward,Forward,True
+Onyeka Okongwu,Atl,F-C,Center,Random Forest,Center,Forward,False
+Oscar Tshiebwe,Uta,F-C,Center,Random Forest,Center,Center,True
+Oso Ighodaro,Pho,F,Forward,Random Forest,Forward,Forward,True
+Ousmane Dieng,Mil,F,Forward,Random Forest,Forward,Forward,True
+P.J. Washington,Dal,F,Forward,Random Forest,Forward,Forward,True
+PJ Hall,Cha,C,Center,Random Forest,Center,Center,True
+Paolo Banchero,Orl,F,Forward,Random Forest,Forward,Forward,True
+Pascal Siakam,Ind,F,Forward,Random Forest,Forward,Forward,True
+Pat Connaughton,Cha,G,Guard,Random Forest,Guard,Forward,False
+Pat Spencer,Gol,G,Guard,Random Forest,Guard,Guard,True
+Patrick Williams,Chi,F,Forward,Random Forest,Forward,Forward,True
+Paul George,Phi,F,Forward,Random Forest,Forward,Forward,True
+Paul Reed,Det,F,Forward,Random Forest,Forward,Center,False
+Payton Pritchard,Bos,G,Guard,Random Forest,Guard,Guard,True
+Pelle Larsson,Mia,G,Guard,Random Forest,Guard,Guard,True
+Pete Nance,Mil,F,Forward,Random Forest,Forward,Forward,True
+Peyton Watson,Den,G,Guard,Random Forest,Guard,Forward,False
+Precious Achiuwa,Sac,F,Forward,Random Forest,Forward,Forward,True
+Quentin Grimes,Phi,G,Guard,Random Forest,Guard,Guard,True
+Quenton Jackson,Ind,G,Guard,Random Forest,Guard,Guard,True
+Quinten Post,Gol,C,Center,Random Forest,Center,Forward,False
+RJ Barrett,Tor,F-G,Forward,Random Forest,Forward,Forward,True
+Rasheer Fleming,Pho,F,Forward,Random Forest,Forward,Forward,True
+RayJ Dennis,Ind,G,Guard,Random Forest,Guard,Guard,True
+Rayan Rupert,Por,G-F,Forward,Random Forest,Forward,Guard,False
+Reed Sheppard,Hou,G,Guard,Random Forest,Guard,Guard,True
+Rob Dillingham,Min,G,Guard,Random Forest,Guard,Guard,True
+Robert Williams III,Por,C-F,Center,Random Forest,Center,Center,True
+Ron Harper Jr.,Bos,G-F,Forward,Random Forest,Forward,Forward,True
+Ronald Holland II,Det,F,Forward,Random Forest,Forward,Forward,True
+Royce O'Neale,Pho,F,Forward,Random Forest,Forward,Forward,True
+Rudy Gobert,Min,C,Center,Random Forest,Center,Center,True
+Rui Hachimura,Lal,F,Forward,Random Forest,Forward,Forward,True
+Russell Westbrook,Sac,G,Guard,Random Forest,Guard,Guard,True
+Ryan Dunn,Pho,F,Forward,Random Forest,Forward,Forward,True
+Ryan Kalkbrenner,Cha,C,Center,Random Forest,Center,Center,True
+Ryan Nembhard,Dal,G,Guard,Random Forest,Guard,Guard,True
+Ryan Rollins,Mil,G,Guard,Random Forest,Guard,Guard,True
+Saddiq Bey,Nor,G-F,Forward,Random Forest,Forward,Forward,True
+Sam Hauser,Bos,F,Forward,Random Forest,Forward,Forward,True
+Sam Merrill,Cle,G,Guard,Random Forest,Guard,Guard,True
+Sandro Mamukelashvili,Tor,F-C,Center,Random Forest,Center,Forward,False
+Santi Aldama,Mem,F-C,Center,Random Forest,Center,Forward,False
+Scoot Henderson,Por,G,Guard,Random Forest,Guard,Guard,True
+Scottie Barnes,Tor,F-G,Forward,Random Forest,Forward,Forward,True
+Scotty Pippen Jr.,Mem,G,Guard,Random Forest,Guard,Guard,True
+Seth Curry,Gol,G,Guard,Random Forest,Guard,Forward,False
+Shaedon Sharpe,Por,G,Guard,Random Forest,Guard,Guard,True
+Shai Gilgeous-Alexander,Okc,G,Guard,Random Forest,Guard,Guard,True
+Sharife Cooper,Was,G,Guard,Random Forest,Guard,Guard,True
+Sidy Cissoko,Por,G,Guard,Random Forest,Guard,Guard,True
+Simone Fontecchio,Mia,F,Forward,Random Forest,Forward,Forward,True
+Sion James,Cha,G,Guard,Random Forest,Guard,Guard,True
+Spencer Jones,Den,F,Forward,Random Forest,Forward,Forward,True
+Stephen Curry,Gol,G,Guard,Random Forest,Guard,Guard,True
+Stephon Castle,San,G,Guard,Random Forest,Guard,Guard,True
+Steven Adams,Hou,C,Center,Random Forest,Center,Center,True
+Svi Mykhailiuk,Uta,G-F,Forward,Random Forest,Forward,Guard,False
+T.J. McConnell,Ind,G,Guard,Random Forest,Guard,Guard,True
+Taelon Peter,Ind,G,Guard,Random Forest,Guard,Guard,True
+Taj Gibson,Mem,F,Forward,Random Forest,Forward,Forward,True
+Tari Eason,Hou,F,Forward,Random Forest,Forward,Forward,True
+Taurean Prince,Mil,F,Forward,Random Forest,Forward,Guard,False
+Taylor Hendricks,Uta,F,Forward,Random Forest,Forward,Forward,True
+Terance Mann,Bro,G-F,Forward,Random Forest,Forward,Guard,False
+Terrence Shannon Jr.,Min,G-F,Forward,Random Forest,Forward,Guard,False
+Thomas Bryant,Cle,C-F,Center,Random Forest,Center,Center,True
+Tidjane Salaun,Cha,F,Forward,Random Forest,Forward,Forward,True
+Tim Hardaway Jr.,Den,G-F,Forward,Random Forest,Forward,Forward,True
+Tobias Harris,Det,F,Forward,Random Forest,Forward,Forward,True
+Tolu Smith,Det,F,Forward,Random Forest,Forward,Center,False
+Tony Bradley,Ind,C-F,Center,Random Forest,Center,Forward,False
+Toumani Camara,Por,F,Forward,Random Forest,Forward,Forward,True
+Trae Young,Atl,G,Guard,Random Forest,Guard,Guard,True
+Trayce Jackson-Davis,Gol,F,Forward,Random Forest,Forward,Forward,True
+Tre Johnson,Was,G,Guard,Random Forest,Guard,Guard,True
+Tre Jones,Chi,G,Guard,Random Forest,Guard,Guard,True
+Tre Mann,Cha,G,Guard,Random Forest,Guard,Guard,True
+Trendon Watford,Phi,G-F,Forward,Random Forest,Forward,Forward,True
+Trey Jemison,Nyk,C,Center,Random Forest,Center,Center,True
+Trey Murphy III,Nor,F,Forward,Random Forest,Forward,Forward,True
+Tristan Vukcevic,Was,F,Forward,Random Forest,Forward,Forward,True
+Tristan da Silva,Orl,F,Forward,Random Forest,Forward,Forward,True
+Ty Jerome,Mem,G-F,Forward,Random Forest,Forward,Guard,False
+TyTy Washington Jr.,Lac,G,Guard,Random Forest,Guard,Guard,True
+Tyler Burton,Mem,F,Forward,Random Forest,Forward,Forward,True
+Tyler Herro,Mia,G,Guard,Random Forest,Guard,Forward,False
+Tyler Kolek,Nyk,G,Guard,Random Forest,Guard,Guard,True
+Tyler Smith,Dal,F,Forward,Random Forest,Forward,Forward,True
+Tyrese Martin,Bro,F,Forward,Random Forest,Forward,Guard,False
+Tyrese Maxey,Phi,G,Guard,Random Forest,Guard,Guard,True
+Tyrese Proctor,Cle,G,Guard,Random Forest,Guard,Guard,True
+Tyson Etienne,Bro,G,Guard,Random Forest,Guard,Guard,True
+Tyus Jones,Orl,G,Guard,Random Forest,Guard,Guard,True
+VJ Edgecombe,Phi,G,Guard,Random Forest,Guard,Forward,False
+Victor Wembanyama,San,F-C,Center,Random Forest,Center,Center,True
+Vince Williams Jr.,Mem,G,Guard,Random Forest,Guard,Guard,True
+Vit Krejci,Atl,G,Guard,Random Forest,Guard,Guard,True
+Walter Clayton Jr.,Uta,G,Guard,Random Forest,Guard,Guard,True
+Wendell Carter Jr.,Orl,C-F,Center,Random Forest,Center,Forward,False
+Will Richard,Gol,G,Guard,Random Forest,Guard,Guard,True
+Will Riley,Was,F,Forward,Random Forest,Forward,Guard,False
+Yang Hansen,Por,C,Center,Random Forest,Center,Forward,False
+Yanic Konan Niederhauser,Lac,C,Center,Random Forest,Center,Center,True
+Yuki Kawamura,Chi,G,Guard,Random Forest,Guard,Guard,True
+Yves Missi,Nor,C,Center,Random Forest,Center,Center,True
+Zaccharie Risacher,Atl,F,Forward,Random Forest,Forward,Forward,True
+Zach Collins,Chi,F-C,Center,Random Forest,Center,Center,True
+Zach Edey,Mem,C,Center,Random Forest,Center,Center,True
+Zach LaVine,Sac,G,Guard,Random Forest,Guard,Guard,True
+Zeke Nnaji,Den,F-C,Center,Random Forest,Center,Forward,False
+Ziaire Williams,Bro,F,Forward,Random Forest,Forward,Forward,True
+Zion Williamson,Nor,F,Forward,Random Forest,Forward,Forward,True
+A.J. Green,Mil,G,Guard,MLP,Guard,Guard,True
+A.J. Lawson,Tor,G,Guard,MLP,Guard,Forward,False
+AJ Johnson,Was,G,Guard,MLP,Guard,Forward,False
+Aaron Gordon,Den,F,Forward,MLP,Forward,Forward,True
+Aaron Holiday,Hou,G,Guard,MLP,Guard,Guard,True
+Aaron Nesmith,Ind,G-F,Forward,MLP,Forward,Forward,True
+Aaron Wiggins,Okc,G,Guard,MLP,Guard,Forward,False
+Ace Bailey,Uta,F,Forward,MLP,Forward,Forward,True
+Adem Bona,Phi,F,Forward,MLP,Forward,Forward,True
+Adou Thiero,Lal,G,Guard,MLP,Guard,Guard,True
+Ajay Mitchell,Okc,G,Guard,MLP,Guard,Guard,True
+Al Horford,Gol,C-F,Center,MLP,Center,Center,True
+Alex Caruso,Okc,G,Guard,MLP,Guard,Guard,True
+Alexandre Sarr,Was,C,Center,MLP,Center,Forward,False
+Alijah Martin,Tor,G,Guard,MLP,Guard,Forward,False
+Alperen Sengun,Hou,C,Center,MLP,Center,Center,True
+Amari Williams,Bos,F-C,Center,MLP,Center,Center,True
+Amen Thompson,Hou,G-F,Forward,MLP,Forward,Forward,True
+Amir Coffey,Mil,G-F,Forward,MLP,Forward,Forward,True
+Andre Drummond,Phi,C,Center,MLP,Center,Center,True
+Andre Jackson Jr.,Mil,G,Guard,MLP,Guard,Forward,False
+Andrew Nembhard,Ind,G-F,Forward,MLP,Forward,Guard,False
+Andrew Wiggins,Mia,F,Forward,MLP,Forward,Forward,True
+Anfernee Simons,Bos,G,Guard,MLP,Guard,Forward,False
+Anthony Black,Orl,G,Guard,MLP,Guard,Guard,True
+Anthony Davis,Dal,F-C,Center,MLP,Center,Forward,False
+Anthony Edwards,Min,G,Guard,MLP,Guard,Forward,False
+Anthony Gill,Was,F,Forward,MLP,Forward,Forward,True
+Antonio Reeves,Cha,G,Guard,MLP,Guard,Guard,True
+Ariel Hukporti,Nyk,C,Center,MLP,Center,Center,True
+Asa Newell,Atl,F,Forward,MLP,Forward,Forward,True
+Ausar Thompson,Det,G-F,Forward,MLP,Forward,Forward,True
+Austin Reaves,Lal,G,Guard,MLP,Guard,Forward,False
+Ayo Dosunmu,Chi,G,Guard,MLP,Guard,Guard,True
+Bam Adebayo,Mia,C-F,Center,MLP,Center,Forward,False
+Baylor Scheierman,Bos,G,Guard,MLP,Guard,Guard,True
+Ben Saraf,Bro,G,Guard,MLP,Guard,Guard,True
+Ben Sheppard,Ind,G,Guard,MLP,Guard,Guard,True
+Bennedict Mathurin,Ind,G-F,Forward,MLP,Forward,Forward,True
+Bez Mbeng,Uta,G,Guard,MLP,Guard,Guard,True
+Bilal Coulibaly,Was,G,Guard,MLP,Guard,Forward,False
+Bismack Biyombo,San,C,Center,MLP,Center,Center,True
+Blake Hinson,Uta,F,Forward,MLP,Forward,Forward,True
+Blake Wesley,Por,G,Guard,MLP,Guard,Guard,True
+Bobby Portis,Mil,F,Forward,MLP,Forward,Forward,True
+Bobi Klintman,Det,F,Forward,MLP,Forward,Guard,False
+Bogdan Bogdanovic,Lac,G,Guard,MLP,Guard,Forward,False
+Bones Hyland,Min,G,Guard,MLP,Guard,Guard,True
+Branden Carlson,Okc,C,Center,MLP,Center,Forward,False
+Brandin Podziemski,Gol,G,Guard,MLP,Guard,Forward,False
+Brandon Ingram,Tor,F,Forward,MLP,Forward,Forward,True
+Brandon Miller,Cha,F,Forward,MLP,Forward,Center,False
+Brandon Williams,Dal,G,Guard,MLP,Guard,Guard,True
+Brice Sensabaugh,Uta,F,Forward,MLP,Forward,Guard,False
+Bronny James,Lal,G,Guard,MLP,Guard,Guard,True
+Brook Lopez,Lac,C,Center,MLP,Center,Center,True
+Brooks Barnhizer,Okc,G,Guard,MLP,Guard,Forward,False
+Bruce Brown,Den,G-F,Forward,MLP,Forward,Forward,True
+Bryce McGowens,Nor,G,Guard,MLP,Guard,Guard,True
+Bub Carrington,Was,G,Guard,MLP,Guard,Guard,True
+Buddy Hield,Gol,G,Guard,MLP,Guard,Forward,False
+CJ McCollum,Atl,G,Guard,MLP,Guard,Forward,False
+Cade Cunningham,Det,G,Guard,MLP,Guard,Guard,True
+Caleb Love,Por,G,Guard,MLP,Guard,Guard,True
+Caleb Martin,Dal,F,Forward,MLP,Forward,Forward,True
+Cam Christie,Lac,G,Guard,MLP,Guard,Forward,False
+Cam Spencer,Mem,G,Guard,MLP,Guard,Guard,True
+Cam Thomas,Bro,G,Guard,MLP,Guard,Guard,True
+Cam Whitmore,Was,F,Forward,MLP,Forward,Guard,False
+Cameron Johnson,Den,F,Forward,MLP,Forward,Forward,True
+Cameron Payne,Phi,G,Guard,MLP,Guard,Guard,True
+Caris LeVert,Det,G,Guard,MLP,Guard,Forward,False
+Carter Bryant,San,F,Forward,MLP,Forward,Forward,True
+Cason Wallace,Okc,G,Guard,MLP,Guard,Guard,True
+Cedric Coward,Mem,G,Guard,MLP,Guard,Forward,False
+Chaney Johnson,Bro,G-F,Forward,MLP,Forward,Forward,True
+Chaz Lanier,Det,G,Guard,MLP,Guard,Forward,False
+Chet Holmgren,Okc,C-F,Center,MLP,Center,Center,True
+Chris Paul,Lac,G,Guard,MLP,Guard,Guard,True
+Chris Youngblood,Okc,G,Guard,MLP,Guard,Forward,False
+Christian Braun,Den,G,Guard,MLP,Guard,Forward,False
+Christian Koloko,Atl,C,Center,MLP,Center,Forward,False
+Clint Capela,Hou,C,Center,MLP,Center,Center,True
+Coby White,Chi,G,Guard,MLP,Guard,Forward,False
+Cody Williams,Uta,F,Forward,MLP,Forward,Guard,False
+Cole Anthony,Mil,G,Guard,MLP,Guard,Guard,True
+Collin Gillespie,Pho,G,Guard,MLP,Guard,Guard,True
+Collin Murray-Boyles,Tor,F,Forward,MLP,Forward,Forward,True
+Collin Sexton,Cha,G,Guard,MLP,Guard,Guard,True
+Cooper Flagg,Dal,F,Forward,MLP,Forward,Forward,True
+Corey Kispert,Atl,F,Forward,MLP,Forward,Forward,True
+Cormac Ryan,Mil,G,Guard,MLP,Guard,Forward,False
+Craig Porter,Cle,G,Guard,MLP,Guard,Guard,True
+Curtis Jones,Den,G,Guard,MLP,Guard,Guard,True
+D'Angelo Russell,Dal,G,Guard,MLP,Guard,Guard,True
+DaRon Holmes II,Den,F,Forward,MLP,Forward,Center,False
+Daeqwon Plowden,Sac,G-F,Forward,MLP,Forward,Forward,True
+Dalen Terry,Chi,F,Forward,MLP,Forward,Guard,False
+Dalton Knecht,Lal,F,Forward,MLP,Forward,Forward,True
+Daniel Gafford,Dal,F-C,Center,MLP,Center,Center,True
+Daniss Jenkins,Det,G,Guard,MLP,Guard,Guard,True
+Danny Wolf,Bro,F,Forward,MLP,Forward,Forward,True
+Darius Garland,Cle,G,Guard,MLP,Guard,Guard,True
+David Jones Garcia,San,F,Forward,MLP,Forward,Guard,False
+Davion Mitchell,Mia,G,Guard,MLP,Guard,Guard,True
+Day'Ron Sharpe,Bro,C,Center,MLP,Center,Center,True
+De'Aaron Fox,San,G,Guard,MLP,Guard,Guard,True
+De'Andre Hunter,Cle,F-G,Forward,MLP,Forward,Forward,True
+De'Anthony Melton,Gol,G,Guard,MLP,Guard,Guard,True
+DeAndre Jordan,Nor,C,Center,MLP,Center,Center,True
+DeJon Jarreau,Mem,G,Guard,MLP,Guard,Center,False
+DeMar DeRozan,Sac,G-F,Forward,MLP,Forward,Forward,True
+Dean Wade,Cle,F-C,Center,MLP,Center,Forward,False
+Deandre Ayton,Lal,C,Center,MLP,Center,Center,True
+Dejounte Murray,Nor,G,Guard,MLP,Guard,Forward,False
+Deni Avdija,Por,F,Forward,MLP,Forward,Center,False
+Dennis Schroder,Sac,G,Guard,MLP,Guard,Guard,True
+Derik Queen,Nor,C,Center,MLP,Center,Forward,False
+Derrick Jones Jr.,Lac,F,Forward,MLP,Forward,Forward,True
+Derrick White,Bos,G,Guard,MLP,Guard,Guard,True
+Desmond Bane,Orl,G,Guard,MLP,Guard,Forward,False
+Devin Booker,Pho,G,Guard,MLP,Guard,Guard,True
+Devin Carter,Sac,G,Guard,MLP,Guard,Guard,True
+Devin Vassell,San,G-F,Forward,MLP,Forward,Forward,True
+Dillon Brooks,Pho,G-F,Forward,MLP,Forward,Forward,True
+Domantas Sabonis,Sac,F-C,Center,MLP,Center,Center,True
+Dominick Barlow,Phi,F,Forward,MLP,Forward,Forward,True
+Donovan Clingan,Por,C,Center,MLP,Center,Center,True
+Donovan Mitchell,Cle,G,Guard,MLP,Guard,Guard,True
+Donte DiVincenzo,Min,G,Guard,MLP,Guard,Forward,False
+Dorian Finney-Smith,Hou,F,Forward,MLP,Forward,Guard,False
+Doug McDermott,Sac,F,Forward,MLP,Forward,Forward,True
+Drake Powell,Bro,G-F,Forward,MLP,Forward,Forward,True
+Draymond Green,Gol,F,Forward,MLP,Forward,Forward,True
+Drew Eubanks,Sac,F-C,Center,MLP,Center,Forward,False
+Drew Timme,Lal,F,Forward,MLP,Forward,Guard,False
+Dru Smith,Mia,G,Guard,MLP,Guard,Guard,True
+Duncan Robinson,Det,F,Forward,MLP,Forward,Forward,True
+Duop Reath,Por,C,Center,MLP,Center,Forward,False
+Dwight Powell,Dal,F-C,Center,MLP,Center,Forward,False
+Dylan Cardwell,Sac,C,Center,MLP,Center,Center,True
+Dylan Harper,San,G,Guard,MLP,Guard,Guard,True
+Dyson Daniels,Atl,G,Guard,MLP,Guard,Forward,False
+E.J. Liddell,Bro,F,Forward,MLP,Forward,Forward,True
+Egor Demin,Bro,G,Guard,MLP,Guard,Guard,True
+Elijah Harkless,Uta,G,Guard,MLP,Guard,Guard,True
+Ethan Thompson,Ind,G,Guard,MLP,Guard,Guard,True
+Evan Mobley,Cle,C,Center,MLP,Center,Center,True
+Franz Wagner,Orl,F,Forward,MLP,Forward,Forward,True
+GG Jackson,Mem,F,Forward,MLP,Forward,Forward,True
+Gabe Vincent,Lal,G,Guard,MLP,Guard,Guard,True
+Garrison Mathews,Ind,G,Guard,MLP,Guard,Forward,False
+Gary Harris,Mil,G,Guard,MLP,Guard,Guard,True
+Gary Payton II,Gol,G,Guard,MLP,Guard,Forward,False
+Gary Trent Jr.,Mil,G,Guard,MLP,Guard,Guard,True
+Giannis Antetokounmpo,Mil,F,Forward,MLP,Forward,Forward,True
+Goga Bitadze,Orl,C-F,Center,MLP,Center,Center,True
+Gradey Dick,Tor,G-F,Forward,MLP,Forward,Forward,True
+Grant Williams,Cha,F,Forward,MLP,Forward,Forward,True
+Grayson Allen,Pho,G,Guard,MLP,Guard,Forward,False
+Guerschon Yabusele,Nyk,F,Forward,MLP,Forward,Forward,True
+Gui Santos,Gol,F,Forward,MLP,Forward,Forward,True
+Harrison Barnes,San,F,Forward,MLP,Forward,Forward,True
+Herbert Jones,Nor,F,Forward,MLP,Forward,Guard,False
+Hugo Gonzalez,Bos,G,Guard,MLP,Guard,Forward,False
+Hunter Tyson,Den,F,Forward,MLP,Forward,Forward,True
+Immanuel Quickley,Tor,G,Guard,MLP,Guard,Guard,True
+Isaac Okoro,Chi,F-G,Forward,MLP,Forward,Forward,True
+Isaiah Collier,Uta,G,Guard,MLP,Guard,Guard,True
+Isaiah Crawford,Hou,F,Forward,MLP,Forward,Forward,True
+Isaiah Hartenstein,Okc,C-F,Center,MLP,Center,Center,True
+Isaiah Jackson,Ind,F,Forward,MLP,Forward,Center,False
+Isaiah Joe,Okc,G,Guard,MLP,Guard,Forward,False
+Isaiah Livers,Pho,F,Forward,MLP,Forward,Guard,False
+Isaiah Stewart,Det,F-C,Center,MLP,Center,Center,True
+Ivica Zubac,Lac,C,Center,MLP,Center,Center,True
+JD Davison,Hou,G,Guard,MLP,Guard,Guard,True
+Ja Morant,Mem,G,Guard,MLP,Guard,Guard,True
+Ja'Kobe Walter,Tor,G,Guard,MLP,Guard,Guard,True
+Jabari Smith Jr.,Hou,F,Forward,MLP,Forward,Forward,True
+Jabari Walker,Phi,F,Forward,MLP,Forward,Forward,True
+Jaden Hardy,Dal,G,Guard,MLP,Guard,Guard,True
+Jaden Ivey,Det,G,Guard,MLP,Guard,Forward,False
+Jaden McDaniels,Min,F,Forward,MLP,Forward,Forward,True
+Jae'Sean Tate,Hou,F,Forward,MLP,Forward,Forward,True
+Jahmai Mashack,Mem,G,Guard,MLP,Guard,Guard,True
+Jaime Jaquez Jr.,Mia,G,Guard,MLP,Guard,Guard,True
+Jake LaRavia,Lal,F,Forward,MLP,Forward,Forward,True
+Jakob Poeltl,Tor,C,Center,MLP,Center,Forward,False
+Jalen Brunson,Nyk,G,Guard,MLP,Guard,Guard,True
+Jalen Duren,Det,C,Center,MLP,Center,Center,True
+Jalen Green,Pho,G,Guard,MLP,Guard,Guard,True
+Jalen Johnson,Atl,F,Forward,MLP,Forward,Forward,True
+Jalen Pickett,Den,G,Guard,MLP,Guard,Guard,True
+Jalen Slawson,Ind,F,Forward,MLP,Forward,Forward,True
+Jalen Smith,Chi,F-C,Center,MLP,Center,Center,True
+Jalen Suggs,Orl,G,Guard,MLP,Guard,Guard,True
+Jalen Williams,Okc,G-F,Forward,MLP,Forward,Guard,False
+Jalen Wilson,Bro,F,Forward,MLP,Forward,Guard,False
+Jamal Cain,Orl,F,Forward,MLP,Forward,Forward,True
+Jamal Murray,Den,G,Guard,MLP,Guard,Guard,True
+Jamal Shead,Tor,G,Guard,MLP,Guard,Guard,True
+Jamaree Bouyea,Pho,G,Guard,MLP,Guard,Guard,True
+James Harden,Lac,G,Guard,MLP,Guard,Guard,True
+Jamir Watkins,Was,F,Forward,MLP,Forward,Forward,True
+Jamison Battle,Tor,F,Forward,MLP,Forward,Forward,True
+Jarace Walker,Ind,F,Forward,MLP,Forward,Forward,True
+Jared McCain,Phi,G,Guard,MLP,Guard,Guard,True
+Jaren Jackson Jr.,Mem,F-C,Center,MLP,Center,Forward,False
+Jarred Vanderbilt,Lal,F,Forward,MLP,Forward,Forward,True
+Jarrett Allen,Cle,C,Center,MLP,Center,Forward,False
+Jase Richardson,Orl,G,Guard,MLP,Guard,Guard,True
+Javon Small,Mem,G,Guard,MLP,Guard,Guard,True
+Javonte Green,Det,G,Guard,MLP,Guard,Forward,False
+Jaxson Hayes,Lal,C-F,Center,MLP,Center,Forward,False
+Jay Huff,Ind,C,Center,MLP,Center,Forward,False
+Jaylen Brown,Bos,G-F,Forward,MLP,Forward,Forward,True
+Jaylen Clark,Min,G,Guard,MLP,Guard,Guard,True
+Jaylen Wells,Mem,F,Forward,MLP,Forward,Guard,False
+Jaylin Williams,Okc,F,Forward,MLP,Forward,Forward,True
+Jaylon Tyson,Cle,G-F,Forward,MLP,Forward,Forward,True
+Jayson Tatum,Bos,F-G,Forward,MLP,Forward,Forward,True
+Jeff Green,Hou,F,Forward,MLP,Forward,Forward,True
+Jerami Grant,Por,F,Forward,MLP,Forward,Forward,True
+Jeremiah Fears,Nor,G,Guard,MLP,Guard,Guard,True
+Jeremiah Robinson-Earl,Ind,F,Forward,MLP,Forward,Forward,True
+Jeremy Sochan,San,F,Forward,MLP,Forward,Guard,False
+Jericho Sims,Mil,C,Center,MLP,Center,Center,True
+Jett Howard,Orl,G,Guard,MLP,Guard,Forward,False
+Jevon Carter,Orl,G,Guard,MLP,Guard,Guard,True
+Jimmy Butler,Gol,F,Forward,MLP,Forward,Forward,True
+Joan Beringer,Min,F,Forward,MLP,Forward,Center,False
+Jock Landale,Mem,C,Center,MLP,Center,Forward,False
+Joe Ingles,Min,F-G,Forward,MLP,Forward,Guard,False
+Joel Embiid,Phi,C-F,Center,MLP,Center,Forward,False
+John Collins,Lac,F-C,Center,MLP,Center,Forward,False
+John Konchar,Mem,G,Guard,MLP,Guard,Forward,False
+John Poulakidas,Dal,G,Guard,MLP,Guard,Forward,False
+Johni Broome,Phi,F,Forward,MLP,Forward,Forward,True
+Johnny Furphy,Ind,G,Guard,MLP,Guard,Forward,False
+Jonas Valanciunas,Den,C,Center,MLP,Center,Center,True
+Jonathan Isaac,Orl,F,Forward,MLP,Forward,Forward,True
+Jonathan Kuminga,Gol,F,Forward,MLP,Forward,Forward,True
+Jonathan Mogbo,Tor,F,Forward,MLP,Forward,Center,False
+Jordan Clarkson,Nyk,G,Guard,MLP,Guard,Forward,False
+Jordan Goodwin,Pho,G,Guard,MLP,Guard,Guard,True
+Jordan Hawkins,Nor,G,Guard,MLP,Guard,Forward,False
+Jordan McLaughlin,San,G,Guard,MLP,Guard,Guard,True
+Jordan Miller,Lac,G,Guard,MLP,Guard,Guard,True
+Jordan Poole,Nor,G,Guard,MLP,Guard,Guard,True
+Jordan Walsh,Bos,G,Guard,MLP,Guard,Forward,False
+Jose Alvarado,Nor,G,Guard,MLP,Guard,Guard,True
+Josh Giddey,Chi,G,Guard,MLP,Guard,Guard,True
+Josh Green,Cha,G,Guard,MLP,Guard,Guard,True
+Josh Hart,Nyk,G,Guard,MLP,Guard,Forward,False
+Josh Minott,Bos,F,Forward,MLP,Forward,Forward,True
+Josh Okogie,Hou,G,Guard,MLP,Guard,Forward,False
+Jrue Holiday,Por,G,Guard,MLP,Guard,Forward,False
+Julian Champagnie,San,F,Forward,MLP,Forward,Forward,True
+Julian Phillips,Chi,F,Forward,MLP,Forward,Guard,False
+Julian Reese,Was,F,Forward,MLP,Forward,Forward,True
+Julian Strawther,Den,G,Guard,MLP,Guard,Guard,True
+Julius Randle,Min,F-C,Center,MLP,Center,Forward,False
+Justin Champagnie,Was,G-F,Forward,MLP,Forward,Forward,True
+Justin Edwards,Phi,F,Forward,MLP,Forward,Guard,False
+Jusuf Nurkic,Uta,C,Center,MLP,Center,Forward,False
+KJ Simpson,Cha,G,Guard,MLP,Guard,Guard,True
+Kam Jones,Ind,G,Guard,MLP,Guard,Guard,True
+Karl-Anthony Towns,Nyk,C-F,Center,MLP,Center,Center,True
+Karlo Matkovic,Nor,F-C,Center,MLP,Center,Forward,False
+Kasparas Jakucionis,Mia,G,Guard,MLP,Guard,Guard,True
+Kawhi Leonard,Lac,F,Forward,MLP,Forward,Forward,True
+Keaton Wallace,Atl,G,Guard,MLP,Guard,Guard,True
+Keegan Murray,Sac,F,Forward,MLP,Forward,Forward,True
+Kel'el Ware,Mia,C,Center,MLP,Center,Center,True
+Keldon Johnson,San,F-G,Forward,MLP,Forward,Forward,True
+Kelly Olynyk,San,F-C,Center,MLP,Center,Forward,False
+Kelly Oubre Jr.,Phi,F-G,Forward,MLP,Forward,Forward,True
+Kennedy Chandler,Uta,G,Guard,MLP,Guard,Guard,True
+Kenrich Williams,Okc,G-F,Forward,MLP,Forward,Forward,True
+Kentavious Caldwell-Pope,Mem,G,Guard,MLP,Guard,Guard,True
+Keon Ellis,Sac,G,Guard,MLP,Guard,Guard,True
+Keshad Johnson,Mia,F,Forward,MLP,Forward,Forward,True
+Kevin Durant,Hou,F,Forward,MLP,Forward,Forward,True
+Kevin Huerter,Chi,G-F,Forward,MLP,Forward,Forward,True
+Kevin Love,Uta,F-C,Center,MLP,Center,Center,True
+Kevin McCullar Jr.,Nyk,G,Guard,MLP,Guard,Guard,True
+Kevin Porter Jr.,Mil,G-F,Forward,MLP,Forward,Guard,False
+Kevon Looney,Nor,F,Forward,MLP,Forward,Center,False
+Keyonte George,Uta,G,Guard,MLP,Guard,Guard,True
+Khaman Maluach,Pho,C,Center,MLP,Center,Forward,False
+Khris Middleton,Was,F,Forward,MLP,Forward,Forward,True
+Killian Hayes,Sac,G,Guard,MLP,Guard,Guard,True
+Klay Thompson,Dal,G,Guard,MLP,Guard,Forward,False
+Kobe Brown,Lac,F,Forward,MLP,Forward,Forward,True
+Kobe Bufkin,Lal,G,Guard,MLP,Guard,Guard,True
+Kobe Sanders,Lac,G,Guard,MLP,Guard,Guard,True
+Koby Brea,Pho,G,Guard,MLP,Guard,Forward,False
+Kon Knueppel,Cha,G-F,Forward,MLP,Forward,Forward,True
+Kris Dunn,Lac,G,Guard,MLP,Guard,Guard,True
+Kris Murray,Por,F,Forward,MLP,Forward,Forward,True
+Kristaps Porzingis,Atl,F-C,Center,MLP,Center,Forward,False
+Kyle Anderson,Uta,F-G,Forward,MLP,Forward,Guard,False
+Kyle Filipowski,Uta,C,Center,MLP,Center,Forward,False
+Kyle Kuzma,Mil,F,Forward,MLP,Forward,Forward,True
+Kyle Lowry,Phi,G,Guard,MLP,Guard,Forward,False
+Kyshawn George,Was,F,Forward,MLP,Forward,Center,False
+LJ Cryer,Gol,G,Guard,MLP,Guard,Forward,False
+LaMelo Ball,Cha,G,Guard,MLP,Guard,Guard,True
+Lachlan Olbrich,Chi,C,Center,MLP,Center,Forward,False
+Landry Shamet,Nyk,G,Guard,MLP,Guard,Forward,False
+Larry Nance Jr.,Cle,F-C,Center,MLP,Center,Forward,False
+Lauri Markkanen,Uta,F-C,Center,MLP,Center,Forward,False
+LeBron James,Lal,F,Forward,MLP,Forward,Forward,True
+Leaky Black,Was,F,Forward,MLP,Forward,Forward,True
+Leonard Miller,Chi,F,Forward,MLP,Forward,Forward,True
+Liam McNeeley,Cha,F,Forward,MLP,Forward,Forward,True
+Lindy Waters III,San,F,Forward,MLP,Forward,Guard,False
+Lonzo Ball,Cle,G,Guard,MLP,Guard,Guard,True
+Luguentz Dort,Okc,G,Guard,MLP,Guard,Forward,False
+Luka Doncic,Lal,F-G,Forward,MLP,Forward,Guard,False
+Luka Garza,Bos,C,Center,MLP,Center,Forward,False
+Luke Kennard,Atl,G,Guard,MLP,Guard,Guard,True
+Luke Kornet,San,C-F,Center,MLP,Center,Center,True
+Luke Travers,Cle,F,Forward,MLP,Forward,Guard,False
+Malachi Smith,Bro,G,Guard,MLP,Guard,Forward,False
+Malaki Branham,Was,F,Forward,MLP,Forward,Forward,True
+Malevy Leons,Gol,F,Forward,MLP,Forward,Guard,False
+Malik Monk,Sac,G,Guard,MLP,Guard,Guard,True
+MarJon Beauchamp,Phi,F,Forward,MLP,Forward,Guard,False
+Marcus Sasser,Det,G,Guard,MLP,Guard,Guard,True
+Marcus Smart,Lal,G,Guard,MLP,Guard,Forward,False
+Mark Williams,Pho,C,Center,MLP,Center,Center,True
+Marvin Bagley III,Was,F,Forward,MLP,Forward,Center,False
+Mason Plumlee,Cha,F-C,Center,MLP,Center,Center,True
+Matas Buzelis,Chi,F,Forward,MLP,Forward,Forward,True
+Matisse Thybulle,Por,G-F,Forward,MLP,Forward,Guard,False
+Max Christie,Dal,G,Guard,MLP,Guard,Forward,False
+Max Strus,Cle,G-F,Forward,MLP,Forward,Forward,True
+Maxi Kleber,Lal,F,Forward,MLP,Forward,Forward,True
+Maxime Raynaud,Sac,C,Center,MLP,Center,Forward,False
+Micah Peavy,Nor,G-F,Forward,MLP,Forward,Guard,False
+Micah Potter,Ind,C,Center,MLP,Center,Forward,False
+Michael Porter Jr.,Bro,F,Forward,MLP,Forward,Forward,True
+Mikal Bridges,Nyk,G-F,Forward,MLP,Forward,Forward,True
+Mike Conley,Min,G,Guard,MLP,Guard,Guard,True
+Miles Bridges,Cha,F,Forward,MLP,Forward,Forward,True
+Miles Kelly,Dal,G,Guard,MLP,Guard,Forward,False
+Miles McBride,Nyk,G,Guard,MLP,Guard,Guard,True
+Mitchell Robinson,Nyk,C-F,Center,MLP,Center,Center,True
+Mohamed Diawara,Nyk,F,Forward,MLP,Forward,Guard,False
+Moritz Wagner,Orl,F-C,Center,MLP,Center,Center,True
+Moses Moody,Gol,G,Guard,MLP,Guard,Forward,False
+Mouhamed Gueye,Atl,F,Forward,MLP,Forward,Forward,True
+Moussa Cisse,Dal,C,Center,MLP,Center,Center,True
+Moussa Diabate,Cha,F,Forward,MLP,Forward,Forward,True
+Myles Turner,Mil,C-F,Center,MLP,Center,Forward,False
+Myron Gardner,Mia,F,Forward,MLP,Forward,Forward,True
+Nae'Qwan Tomlin,Cle,F,Forward,MLP,Forward,Forward,True
+Naji Marshall,Dal,F,Forward,MLP,Forward,Forward,True
+Nate Williams,Gol,G,Guard,MLP,Guard,Forward,False
+Naz Reid,Min,C-F,Center,MLP,Center,Forward,False
+Neemias Queta,Bos,C,Center,MLP,Center,Center,True
+Nic Claxton,Bro,C,Center,MLP,Center,Forward,False
+Nick Richards,Pho,C,Center,MLP,Center,Center,True
+Nick Smith Jr.,Lal,G,Guard,MLP,Guard,Guard,True
+Nickeil Alexander-Walker,Atl,G,Guard,MLP,Guard,Forward,False
+Nicolas Batum,Lac,G-F,Forward,MLP,Forward,Forward,True
+Nigel Hayes-Davis,Pho,F,Forward,MLP,Forward,Forward,True
+Nikola Jokic,Den,C,Center,MLP,Center,Center,True
+Nikola Jovic,Mia,F,Forward,MLP,Forward,Forward,True
+Nikola Topic,Okc,G,Guard,MLP,Guard,Guard,True
+Nikola Vucevic,Chi,C,Center,MLP,Center,Center,True
+Nique Clifford,Sac,G,Guard,MLP,Guard,Guard,True
+Noah Clowney,Bro,F-C,Center,MLP,Center,Forward,False
+Noah Penda,Orl,G-F,Forward,MLP,Forward,Forward,True
+Nolan Traore,Bro,G,Guard,MLP,Guard,Guard,True
+Norman Powell,Mia,G,Guard,MLP,Guard,Forward,False
+O.G. Anunoby,Nyk,F-G,Forward,MLP,Forward,Forward,True
+Obi Toppin,Ind,F,Forward,MLP,Forward,Center,False
+Ochai Agbaji,Tor,G,Guard,MLP,Guard,Forward,False
+Olivier-Maxence Prosper,Mem,F,Forward,MLP,Forward,Forward,True
+Onyeka Okongwu,Atl,F-C,Center,MLP,Center,Forward,False
+Oscar Tshiebwe,Uta,F-C,Center,MLP,Center,Center,True
+Oso Ighodaro,Pho,F,Forward,MLP,Forward,Forward,True
+Ousmane Dieng,Mil,F,Forward,MLP,Forward,Forward,True
+P.J. Washington,Dal,F,Forward,MLP,Forward,Forward,True
+PJ Hall,Cha,C,Center,MLP,Center,Center,True
+Paolo Banchero,Orl,F,Forward,MLP,Forward,Forward,True
+Pascal Siakam,Ind,F,Forward,MLP,Forward,Forward,True
+Pat Connaughton,Cha,G,Guard,MLP,Guard,Forward,False
+Pat Spencer,Gol,G,Guard,MLP,Guard,Guard,True
+Patrick Williams,Chi,F,Forward,MLP,Forward,Forward,True
+Paul George,Phi,F,Forward,MLP,Forward,Forward,True
+Paul Reed,Det,F,Forward,MLP,Forward,Forward,True
+Payton Pritchard,Bos,G,Guard,MLP,Guard,Guard,True
+Pelle Larsson,Mia,G,Guard,MLP,Guard,Guard,True
+Pete Nance,Mil,F,Forward,MLP,Forward,Forward,True
+Peyton Watson,Den,G,Guard,MLP,Guard,Forward,False
+Precious Achiuwa,Sac,F,Forward,MLP,Forward,Forward,True
+Quentin Grimes,Phi,G,Guard,MLP,Guard,Forward,False
+Quenton Jackson,Ind,G,Guard,MLP,Guard,Guard,True
+Quinten Post,Gol,C,Center,MLP,Center,Forward,False
+RJ Barrett,Tor,F-G,Forward,MLP,Forward,Forward,True
+Rasheer Fleming,Pho,F,Forward,MLP,Forward,Forward,True
+RayJ Dennis,Ind,G,Guard,MLP,Guard,Guard,True
+Rayan Rupert,Por,G-F,Forward,MLP,Forward,Guard,False
+Reed Sheppard,Hou,G,Guard,MLP,Guard,Guard,True
+Rob Dillingham,Min,G,Guard,MLP,Guard,Guard,True
+Robert Williams III,Por,C-F,Center,MLP,Center,Center,True
+Ron Harper Jr.,Bos,G-F,Forward,MLP,Forward,Forward,True
+Ronald Holland II,Det,F,Forward,MLP,Forward,Forward,True
+Royce O'Neale,Pho,F,Forward,MLP,Forward,Forward,True
+Rudy Gobert,Min,C,Center,MLP,Center,Center,True
+Rui Hachimura,Lal,F,Forward,MLP,Forward,Forward,True
+Russell Westbrook,Sac,G,Guard,MLP,Guard,Forward,False
+Ryan Dunn,Pho,F,Forward,MLP,Forward,Forward,True
+Ryan Kalkbrenner,Cha,C,Center,MLP,Center,Center,True
+Ryan Nembhard,Dal,G,Guard,MLP,Guard,Guard,True
+Ryan Rollins,Mil,G,Guard,MLP,Guard,Guard,True
+Saddiq Bey,Nor,G-F,Forward,MLP,Forward,Forward,True
+Sam Hauser,Bos,F,Forward,MLP,Forward,Forward,True
+Sam Merrill,Cle,G,Guard,MLP,Guard,Forward,False
+Sandro Mamukelashvili,Tor,F-C,Center,MLP,Center,Forward,False
+Santi Aldama,Mem,F-C,Center,MLP,Center,Forward,False
+Scoot Henderson,Por,G,Guard,MLP,Guard,Guard,True
+Scottie Barnes,Tor,F-G,Forward,MLP,Forward,Forward,True
+Scotty Pippen Jr.,Mem,G,Guard,MLP,Guard,Guard,True
+Seth Curry,Gol,G,Guard,MLP,Guard,Forward,False
+Shaedon Sharpe,Por,G,Guard,MLP,Guard,Guard,True
+Shai Gilgeous-Alexander,Okc,G,Guard,MLP,Guard,Guard,True
+Sharife Cooper,Was,G,Guard,MLP,Guard,Guard,True
+Sidy Cissoko,Por,G,Guard,MLP,Guard,Guard,True
+Simone Fontecchio,Mia,F,Forward,MLP,Forward,Forward,True
+Sion James,Cha,G,Guard,MLP,Guard,Guard,True
+Spencer Jones,Den,F,Forward,MLP,Forward,Forward,True
+Stephen Curry,Gol,G,Guard,MLP,Guard,Forward,False
+Stephon Castle,San,G,Guard,MLP,Guard,Guard,True
+Steven Adams,Hou,C,Center,MLP,Center,Center,True
+Svi Mykhailiuk,Uta,G-F,Forward,MLP,Forward,Forward,True
+T.J. McConnell,Ind,G,Guard,MLP,Guard,Guard,True
+Taelon Peter,Ind,G,Guard,MLP,Guard,Guard,True
+Taj Gibson,Mem,F,Forward,MLP,Forward,Center,False
+Tari Eason,Hou,F,Forward,MLP,Forward,Forward,True
+Taurean Prince,Mil,F,Forward,MLP,Forward,Forward,True
+Taylor Hendricks,Uta,F,Forward,MLP,Forward,Forward,True
+Terance Mann,Bro,G-F,Forward,MLP,Forward,Guard,False
+Terrence Shannon Jr.,Min,G-F,Forward,MLP,Forward,Guard,False
+Thomas Bryant,Cle,C-F,Center,MLP,Center,Forward,False
+Tidjane Salaun,Cha,F,Forward,MLP,Forward,Forward,True
+Tim Hardaway Jr.,Den,G-F,Forward,MLP,Forward,Forward,True
+Tobias Harris,Det,F,Forward,MLP,Forward,Forward,True
+Tolu Smith,Det,F,Forward,MLP,Forward,Center,False
+Tony Bradley,Ind,C-F,Center,MLP,Center,Forward,False
+Toumani Camara,Por,F,Forward,MLP,Forward,Forward,True
+Trae Young,Atl,G,Guard,MLP,Guard,Guard,True
+Trayce Jackson-Davis,Gol,F,Forward,MLP,Forward,Center,False
+Tre Johnson,Was,G,Guard,MLP,Guard,Guard,True
+Tre Jones,Chi,G,Guard,MLP,Guard,Guard,True
+Tre Mann,Cha,G,Guard,MLP,Guard,Guard,True
+Trendon Watford,Phi,G-F,Forward,MLP,Forward,Guard,False
+Trey Jemison,Nyk,C,Center,MLP,Center,Center,True
+Trey Murphy III,Nor,F,Forward,MLP,Forward,Forward,True
+Tristan Vukcevic,Was,F,Forward,MLP,Forward,Forward,True
+Tristan da Silva,Orl,F,Forward,MLP,Forward,Forward,True
+Ty Jerome,Mem,G-F,Forward,MLP,Forward,Guard,False
+TyTy Washington Jr.,Lac,G,Guard,MLP,Guard,Guard,True
+Tyler Burton,Mem,F,Forward,MLP,Forward,Forward,True
+Tyler Herro,Mia,G,Guard,MLP,Guard,Forward,False
+Tyler Kolek,Nyk,G,Guard,MLP,Guard,Guard,True
+Tyler Smith,Dal,F,Forward,MLP,Forward,Guard,False
+Tyrese Martin,Bro,F,Forward,MLP,Forward,Guard,False
+Tyrese Maxey,Phi,G,Guard,MLP,Guard,Guard,True
+Tyrese Proctor,Cle,G,Guard,MLP,Guard,Guard,True
+Tyson Etienne,Bro,G,Guard,MLP,Guard,Guard,True
+Tyus Jones,Orl,G,Guard,MLP,Guard,Guard,True
+VJ Edgecombe,Phi,G,Guard,MLP,Guard,Forward,False
+Victor Wembanyama,San,F-C,Center,MLP,Center,Center,True
+Vince Williams Jr.,Mem,G,Guard,MLP,Guard,Guard,True
+Vit Krejci,Atl,G,Guard,MLP,Guard,Forward,False
+Walter Clayton Jr.,Uta,G,Guard,MLP,Guard,Guard,True
+Wendell Carter Jr.,Orl,C-F,Center,MLP,Center,Forward,False
+Will Richard,Gol,G,Guard,MLP,Guard,Guard,True
+Will Riley,Was,F,Forward,MLP,Forward,Guard,False
+Yang Hansen,Por,C,Center,MLP,Center,Forward,False
+Yanic Konan Niederhauser,Lac,C,Center,MLP,Center,Forward,False
+Yuki Kawamura,Chi,G,Guard,MLP,Guard,Guard,True
+Yves Missi,Nor,C,Center,MLP,Center,Center,True
+Zaccharie Risacher,Atl,F,Forward,MLP,Forward,Forward,True
+Zach Collins,Chi,F-C,Center,MLP,Center,Forward,False
+Zach Edey,Mem,C,Center,MLP,Center,Center,True
+Zach LaVine,Sac,G,Guard,MLP,Guard,Forward,False
+Zeke Nnaji,Den,F-C,Center,MLP,Center,Forward,False
+Ziaire Williams,Bro,F,Forward,MLP,Forward,Forward,True
+Zion Williamson,Nor,F,Forward,MLP,Forward,Forward,True

@@ -1,0 +1,3 @@
+relationship,r2,rmse,coefficient,intercept
+reb_to_w,0.434449,10.891601,0.052552,13.599952
+ast_to_tov,0.778116,27.426697,0.396737,15.459393

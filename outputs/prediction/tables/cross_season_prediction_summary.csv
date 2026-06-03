@@ -1,0 +1,4 @@
+task,best_model,primary_metric,primary_value,secondary_metric,secondary_value,top10_overlap_rate,interpretation
+ppg_prediction,Ridge Regression,rmse,2.535414,spearman_rank_corr,0.941354,0.3,Historical scoring patterns are evaluated against actual 2025-26 PPG; lower RMSE and higher rank correlation indicate stronger transfer.
+score_prediction,Ridge Regression,rmse,0.00743,spearman_rank_corr,0.999786,0.9,"This validates transfer of the project-defined best_player_score, not an official NBA quality label."
+position_group_transfer,Logistic Regression,f1_weighted,0.743815,accuracy,0.745455,,Cross-season classification measures whether box-score profiles preserve positional signals from 2022-23 to 2025-26.

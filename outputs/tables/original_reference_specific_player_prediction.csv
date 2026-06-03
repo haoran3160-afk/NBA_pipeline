@@ -1,0 +1,2 @@
+player,actual_pts,predicted_pts,model,pdf_step
+Nikola Jokic,1690,1690.0,Linear Regression,5.3 predict_points example

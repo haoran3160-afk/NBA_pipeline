@@ -1,0 +1,35 @@
+pdf_section,pdf_code_block,stage_a_output
+3.1,"read CSV, df.info(), df.head()",original_reference_dataset_info.csv; original_reference_dataset_head.csv
+3.2,"drop missing values, remove duplicates, filter non-negative numeric fields, lowercase columns",clean_featured_original_2022_23.csv; original_reference_cleaned_data.csv
+3.2,position value counts,original_reference_pos_counts.csv
+3.2,add pts_per_minute and save cleaned data,original_reference_processed_data.csv
+3.3,HDFS mkdir/put/ls storage commands,original_reference_hdfs_command_equivalents.txt
+4.1,read cleaned data from HDFS/Spark,original_reference_processed_data.csv
+4.2,"team average points, rebounds, assists, FG%, 3P%, win/loss rates",original_reference_team_stats.csv
+4.3,"position average points, rebounds, assists, FG%, 3P%",original_reference_pos_stats.csv
+4.4,"age average points, rebounds, assists, FG%, 3P%",original_reference_age_stats.csv
+4.5,top scorer per team,original_reference_team_top_scorers.csv
+4.6,top scorer per position,original_reference_pos_top_scorers.csv
+4.7,top scorer per age,original_reference_age_top_scorers.csv
+4.8,top 10 scorers,original_reference_top_10_scorers.csv
+4.9,player average rebounds,original_reference_player_avg_rebounds.csv
+4.10,player average assists,original_reference_player_avg_assists.csv
+4.11,player points per minute,original_reference_player_pts_per_min.csv
+4.12,player FG% and 3P% analysis,original_reference_player_shooting.csv
+4.13,team win rate and lose rate,original_reference_team_win_lose_rate.csv
+5.1,linear regression: rebounds vs victories and assists vs turnovers,original_reference_linear_relationship_metrics.csv; original_reference_15_linear_relationships.png
+5.2,correlation matrix heatmap,original_reference_correlation_matrix.csv; original_reference_16_correlation_heatmap.png
+5.3,"linear prediction model for points, metrics, actual vs predicted, specific player prediction",original_reference_prediction_metrics.csv; original_reference_specific_player_prediction.csv; original_reference_17_actual_vs_predicted_points.png
+6.1,team stats distribution KDE,original_reference_01_team_stats_distribution.png
+6.2,position stats bar chart and ECharts HTML,original_reference_02_pos_stats_bar.png; original_reference_02_pos_stats_echarts.html
+6.3,age stats bar chart,original_reference_03_age_stats_bar.png
+6.4,top scorers per team chart,original_reference_04_team_top_scorers.png
+6.5,top scorers per position chart,original_reference_05_pos_top_scorers.png
+6.6,top scorers per age chart,original_reference_06_age_top_scorers.png
+6.7,top 10 scorers chart,original_reference_07_top_10_scorers.png
+6.8,average rebounds distribution pie,original_reference_08_rebounds_distribution.png
+6.9,average assists distribution pie,original_reference_09_assists_distribution.png
+6.10,points per minute distribution pie,original_reference_10_pts_per_min_distribution.png
+6.11,team win/loss rate bar chart,original_reference_11_team_win_lose_rate.png
+6.12,KMeans clusters on points/rebounds and points/assists,original_reference_12_kmeans_points_rebounds.png; original_reference_13_kmeans_points_assists.png; original_reference_style_clusters.csv
+6.13,KMeans clusters on FG% and 3P%,original_reference_14_kmeans_fg_3p.png; original_reference_shooting_clusters.csv

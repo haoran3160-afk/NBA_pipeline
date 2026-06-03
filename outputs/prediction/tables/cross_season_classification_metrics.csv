@@ -1,0 +1,4 @@
+task,model,accuracy,precision_weighted,recall_weighted,f1_weighted,n_train,n_test,feature_count
+position_group_transfer,Logistic Regression,0.745455,0.743176,0.745455,0.743815,470,495,17
+position_group_transfer,Random Forest,0.737374,0.753552,0.737374,0.734894,470,495,17
+position_group_transfer,MLP,0.666667,0.696441,0.666667,0.668581,470,495,17

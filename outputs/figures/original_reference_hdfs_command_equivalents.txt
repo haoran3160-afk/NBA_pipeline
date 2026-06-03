@@ -1,0 +1,19 @@
+07NBA.pdf HDFS/Spark storage code and local reproduction note
+
+The reference document stores cleaned_data.csv in HDFS with commands such as:
+
+cd /usr/local/hadoop
+./sbin/start-dfs.sh
+./bin/hdfs dfs -mkdir -p /usr/local/hadoop
+./bin/hdfs dfs -put cleaned_data.csv /usr/local/hadoop/clean_data_final.csv
+./bin/hdfs dfs -ls /usr/local/hadoop/clean_data_final.csv
+
+This course package reproduces the analytical code path locally because the NBA
+player table is small. The local equivalents are:
+
+data/raw/original_2022_23_kaggle.csv
+outputs/tables/original_reference_cleaned_data.csv
+outputs/tables/original_reference_processed_data.csv
+
+The Spark DataFrame groupBy/agg/window/model operations in the PDF are reproduced
+with Pandas groupby/rank and scikit-learn LinearRegression/KMeans outputs.

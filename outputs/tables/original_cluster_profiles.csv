@@ -1,0 +1,5 @@
+cluster,ppg,rpg,apg,spg,bpg,tov_pg,pts_per_min,assist_turnover_ratio,shooting_efficiency,three_point_rate,count,cluster_role
+0,12.239,3.923,3.226,0.969,0.378,1.457,0.444,2.218,45.342,0.425,108,Balanced rotation players
+1,5.292,2.231,1.139,0.427,0.216,0.629,0.357,1.825,42.735,0.494,212,Role or low-usage players
+2,8.374,5.669,1.119,0.482,0.83,1.015,0.422,1.08,58.74,0.132,88,Interior rebound/defense players
+3,23.408,6.25,5.517,1.036,0.519,2.773,0.684,1.998,48.366,0.329,62,Star scorers and creators
